@@ -1,0 +1,14 @@
+Welcome to the ufs-srweather-app wiki!
+======================================
+
+Getting Started
+---------------
+
+#. Checkout the code:
+
+.. code-block:: console
+
+   git clone https://github.com/ufs-community/ufs-srweather-app.git
+   cd ufs-srweather-app
+   git checkout master
+   ./manage_externals/checkout_externals

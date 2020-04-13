@@ -31,7 +31,7 @@ If this step is successful, there should be fourteen executables in ``ufs-srweat
   
 Edit ``config.sh`` to use an account you can charge to ``ACCOUNT``, and the name of the experiment ``EXPT_SUBDIR``.
    
-.. code-block::console
+.. code-block:: console
 
    ./generate_FV3SAR_wflow.sh
 

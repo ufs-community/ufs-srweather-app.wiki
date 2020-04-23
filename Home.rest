@@ -1,50 +1,12 @@
-Welcome to the ufs-srweather-app wiki!
-======================================
+# Welcome to the UFS Short-Range Weather Application wiki!
 
-Getting Started
----------------
+**This repository and wiki is not yet ready for general community use. The first release of this application is expected later in 2020.**
 
-1. Check out the code:
+This repository contains the model code and external links needed to build the UFS Short-Range Weather Application, which  focuses on predictions of atmospheric behavior from less than an hour to several days. This application includes a user-friendly workflow, with pre-processing (preparation of inputs), a forecast model, and post-processing. The forecast model used in this application is the UFS Weather Model: https://github.com/ufs-community/ufs-weather-model/wiki
 
-```
-   git clone https://github.com/ufs-community/ufs-srweather-app.git
-   cd ufs-srweather-app
-   git checkout master
-   ./manage_externals/checkout_externals
-```
+## Documentation and User Support
+A UFS Short-Range Weather Application Users Guide is being developed. It will have more comprehensive information than this wiki, including links to scientific descriptions of the code and more thorough technical instructions.
 
-2. Build the executables:
+You can also get expert help through a community forum.
 
-```
-   cd ufs-srweather-app/src
-   ./build_all.sh >& build.out &
-```
-
-If this step is successful, there should be fourteen executables in ``ufs-srweather-app/exec`` and an executable for the model ``ufs-srweather-app/src/ufs_weather_model/tests/fv3.exe``.
-
-3. Generate the workflow experiment:
-
-```
-   cd ufs-srweather-app/regional_workflow/ush
-   cp config.community.sh config.sh
-```
-  
-Edit ``config.sh`` to use an account you can charge to ``ACCOUNT``, and the name of the experiment ``EXPT_SUBDIR``.
-   
-```
-   ./generate_FV3SAR_wflow.sh
-```
-
-4. Run the workflow:
-
-```
-   cd ufs-srweather-app/../expt_dirs/$EXPT_SUBDIR
-   rocotorun -w FV3SAR_wflow.xml -d FV3SAR_wflow.db -v 10
-   rocotostat -w FV3SAR_wflow.xml -d FV3SAR_wflow.db -v 10
-```
-
-For automatic resubmission of the workflow (every 3 minutes), the following line can be added to the user's crontab (use "crontab -e" to edit the cron table):
-
-```
-   */3 * * * * cd /scratch1/BMC/gmtb/Julie.Schramm/expt_dirs/trash_it && rocotorun -w FV3SAR_wflow.xml -d FV3SAR_wflow.db -v 10
-```
+<a href="https://forums.ufscommunity.org/forum/medium-range-weather-application"><img width="700" alt="image_2002_mrw_support_forum" src="https://user-images.githubusercontent.com/3519281/74349054-e876d800-4d70-11ea-96cf-11c61047eaa5.png"></a>

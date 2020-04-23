@@ -3,11 +3,10 @@
 **[[Creating a GitHub Account for Development Work|https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work]]**
 
 **[[Getting Started]]**<br>
-&nbsp;&nbsp;[[1 Download the Code|Getting-Started#1-download-the-code]]<br>
-&nbsp;&nbsp;[[2 Prepare to Build|Getting Started#2-prepare-to-build]]<br>
-&nbsp;&nbsp;[[3 Create a Case|Getting Started#3-create-a-case]]<br>
-&nbsp;&nbsp;[[4 Run the Test Case|Getting Started#4-run-the-test-case]]<br>
-&nbsp;&nbsp;[[5 Check Your Results|Getting Started#5-check-your-results]]<br>
+&nbsp;&nbsp;[[1 Check out the code|Getting-Started#1-check-out-the-code]]<br>
+&nbsp;&nbsp;[[2 Build the executables|Getting Started#2-build-the-executables]]<br>
+&nbsp;&nbsp;[[3 Generate the experiment|Getting Started#3-generate-the-workflow-experiment]]<br>
+&nbsp;&nbsp;[[4 Run the workflow|Getting Started#4-run-the-workflow]]<br>
 
 **[[Supported Platforms and Compilers|https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers]]**
 

@@ -12,7 +12,7 @@ A UFS Short-Range Weather Application Users Guide is being developed that will h
 
 You can also get expert help through a community forum.
 
-<a href="https://forums.ufscommunity.org/forum/short-range-weather-application"><img width="700" alt="image_2004_srw_support_forum" src="https://user-images.githubusercontent.com/3519281/80047749-830b3a00-84cb-11ea-93f7-0d58d8e397c9.png"></a>
+<a href="https://forums.ufscommunity.org/forum/short-range-weatherconvection-allowing-application"><img width="700" alt="image_2004_srw_support_forum" src="https://user-images.githubusercontent.com/3519281/80047749-830b3a00-84cb-11ea-93f7-0d58d8e397c9.png"></a>
 
 
 

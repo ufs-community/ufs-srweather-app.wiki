@@ -1,6 +1,7 @@
 # Welcome to the UFS Short-Range Weather Application wiki!
 
-**This repository and wiki is not yet ready for general community use. The first release of this application is expected later in 2020.**
+This repository and wiki is not yet ready for general community use. 
+The first release of this application is expected later in 2020.
 
 This repository contains the model code and external links needed to build the UFS Short-Range Weather Application, which  focuses on predictions of atmospheric behavior from less than an hour to several days. This application includes a user-friendly workflow, with pre-processing (preparation of inputs), a forecast model, and post-processing. The forecast model used in this application is the UFS Weather Model: https://github.com/ufs-community/ufs-weather-model/wiki
 

@@ -57,5 +57,5 @@ Then generate the workflow:
 For automatic resubmission of the workflow (every 3 minutes), the following line can be added to the user's crontab (use "crontab -e" to edit the cron table):
 
 ```
-   */3 * * * * cd /scratch1/BMC/gmtb/Julie.Schramm/expt_dirs/trash_it && rocotorun -w FV3SAR_wflow.xml -d FV3SAR_wflow.db -v 10
+   */3 * * * * cd /glade/p/ral/jntp/$USER/expt_dirs/test_community && /glade/p/ral/jntp/tools/rocoto/rocoto-1.3.1/bin/rocotorun -w FV3SAR_wflow.xml -d FV3SAR_wflow.db -v 10
 ```

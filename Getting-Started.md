@@ -23,7 +23,24 @@ If this step is successful, there should be fourteen executables in ``ufs-srweat
    cp config.community.sh config.sh
 ```
   
-Edit ``config.sh`` to use an account you can charge to ``ACCOUNT``, and the name of the experiment ``EXPT_SUBDIR``.
+Edit ``config.sh`` to use an account you can charge to ``ACCOUNT``, and the name of the experiment ``EXPT_SUBDIR``.  For Cheyenne, the following parameters should be set:
+
+```
+MACHINE="cheyenne"
+QUEUE_DEFAULT="regular"
+QUEUE_HPSS="regular"
+QUEUE_FCST="regular"
+DATE_FIRST_CYCL="20190901"
+DATE_LAST_CYCL="20190901"
+CYCL_HRS=( "18" )
+```
+and the following should be added to your path on Cheyenne:
+
+```
+PATH=$PATH:/glade/p/ral/jntp/tools/rocoto/rocoto-1.3.1/bin:/glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v1.0.0/intel-19.0.5/mpt-2.19/bin
+```
+
+Then generate the workflow:
    
 ```
    ./generate_FV3SAR_wflow.sh

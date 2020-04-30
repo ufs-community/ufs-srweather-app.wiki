@@ -11,6 +11,16 @@
 
 ```
    cd ufs-srweather-app/src
+```
+**Note:  On Jet and Hera miniconda3 CAN NOT be loaded for this step, or the forecast model will fail to build.**
+
+```
+   **module unload miniconda3**
+```
+
+Run the build script:
+
+```
    ./build_all.sh >& build.out &
 ```
 
@@ -39,7 +49,20 @@ and the following should be added to your path on Cheyenne:
 ```
 PATH=$PATH:/glade/p/ral/jntp/tools/rocoto/rocoto-1.3.1/bin:/glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v1.0.0/intel-19.0.5/mpt-2.19/bin
 ```
+Load the appropriate python environment for the workflow.  The workflow requires python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. On Jet, Hera, and Cheyenne, this python environment has already been set up, and can be activated in the following way on Jet and Hera:
 
+```
+   module load contrib miniconda3
+   conda activate regional_workflow
+
+```
+
+On Cheyenne:
+
+```
+   module load ncarenv
+   ncar_pylib /glade/p/ral/jntp/UFS_CAM/ncar_pylib_20200427
+```
 Then generate the workflow:
    
 ```

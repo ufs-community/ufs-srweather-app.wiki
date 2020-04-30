@@ -12,10 +12,10 @@
 ```
    cd ufs-srweather-app/src
 ```
-**Note:  On Jet and Hera miniconda3 CAN NOT be loaded for this step, or the forecast model will fail to build.**
+**Note:  On Jet and Hera miniconda3 CAN NOT be loaded for this step, or the forecast model will fail to build.  Unload this module:**
 
 ```
-   **module unload miniconda3**
+   module unload miniconda3
 ```
 
 Run the build script:

@@ -57,9 +57,9 @@ PATH=$PATH:/glade/p/ral/jntp/tools/rocoto/rocoto-1.3.1/bin:/glade/p/ral/jntp/GMT
 Load the appropriate python environment for the workflow.  The workflow requires python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. On Jet, Hera, and Cheyenne, this python environment has already been set up, and can be activated in the following way on Jet and Hera:
 
 ```
-   module load contrib miniconda3
+   module use -a /contrib/miniconda3/modulefiles
+   module load miniconda3
    conda activate regional_workflow
-
 ```
 
 On Cheyenne:

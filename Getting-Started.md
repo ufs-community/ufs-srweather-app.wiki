@@ -3,7 +3,17 @@
 ```
    git clone https://github.com/ufs-community/ufs-srweather-app.git
    cd ufs-srweather-app
-   git checkout master
+```
+
+**Note:  On Jet and Hera miniconda3 CAN NOT be loaded for running manage_externals or building the executables in Step 2.  On Hera and Jet, unload this module:**
+
+```
+   module unload miniconda3
+```
+
+On cheyenne, use ``deactivate`` to remove NPL (NCAR Package Library) from your environment.
+
+```
    ./manage_externals/checkout_externals
 ```
 
@@ -11,11 +21,6 @@
 
 ```
    cd ufs-srweather-app/src
-```
-**Note:  On Jet and Hera miniconda3 CAN NOT be loaded for this step, or the forecast model will fail to build.  Unload this module:**
-
-```
-   module unload miniconda3
 ```
 
 Run the build script:

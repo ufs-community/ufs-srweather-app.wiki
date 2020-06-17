@@ -20,7 +20,7 @@ On cheyenne, use ``deactivate`` to remove NPL (NCAR Package Library) from your e
 2. Build the executables:
 
 ```
-   cd ufs-srweather-app/src
+   cd src
 ```
 
 Run the build script:

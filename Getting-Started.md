@@ -11,7 +11,7 @@
    module unload miniconda3
 ```
 
-**Note: On cheyenne, use ``deactivate`` to remove NPL (NCAR Package Library) from your environment.**
+**Note: On Cheyenne, use ``deactivate`` to remove NPL (NCAR Package Library) from your environment.**
 
 Check out the submodules for the SRW application. 
 

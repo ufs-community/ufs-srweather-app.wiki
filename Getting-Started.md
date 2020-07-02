@@ -64,7 +64,7 @@ Load the appropriate python environment for the workflow.  The workflow requires
    conda activate regional_workflow
 ```
 
-On Cheyenne:
+Or on Cheyenne:
 
 ```
    module load ncarenv

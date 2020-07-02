@@ -5,7 +5,7 @@
    cd ufs-srweather-app
 ```
 
-**Note:  On Jet and Hera miniconda3 CAN NOT be loaded for running manage_externals or building the executables in Step 2.  On Hera and Jet, unload this module:**
+**Note:  On Jet and Hera miniconda3 CANNOT be loaded when running manage_externals or building the executables in Step 2.  On Hera and Jet, unload this module:**
 
 ```
    module unload miniconda3
@@ -13,7 +13,7 @@
 
 **Note: On Cheyenne, use ``deactivate`` to remove NPL (NCAR Package Library) from your environment.**
 
-Check out the submodules for the SRW application. 
+Then, check out the submodules for the SRW application. 
 
 ```
    ./manage_externals/checkout_externals
@@ -56,7 +56,7 @@ and the following should be added to your path on Cheyenne:
 ```
 PATH=$PATH:/glade/p/ral/jntp/tools/rocoto/rocoto-1.3.1/bin:/glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v1.0.0/intel-19.0.5/mpt-2.19/bin
 ```
-Load the appropriate python environment for the workflow.  The workflow requires python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. On Jet, Hera, and Cheyenne, this python environment has already been set up, and can be activated in the following way on Jet and Hera:
+Load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up, and can be activated in the following way on Jet and Hera:
 
 ```
    module use -a /contrib/miniconda3/modulefiles
@@ -64,7 +64,7 @@ Load the appropriate python environment for the workflow.  The workflow requires
    conda activate regional_workflow
 ```
 
-Or on Cheyenne:
+Or as follows on Cheyenne:
 
 ```
    module load ncarenv

@@ -16,7 +16,7 @@ You can also get expert help through a community forum.
 
 <a href="https://forums.ufscommunity.org/forum/short-range-weatherconvection-allowing-application"><img width="700" alt="image_2004_srw_support_forum" src="https://user-images.githubusercontent.com/3519281/80047749-830b3a00-84cb-11ea-93f7-0d58d8e397c9.png"></a>
 
-## For code developers and reviewers:
+## Information for Code Developers and Reviewers
 
 A description of how to contribute, test and review code for the regional_workflow repository can be found [here](https://github.com/NOAA-EMC/regional_workflow/wiki/Code-development-and-review-in-the-regional_workflow-repository).
 

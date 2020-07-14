@@ -8,7 +8,7 @@
 &nbsp;&nbsp;[[3 Generate the experiment|Getting Started#3-generate-the-workflow-experiment]]<br>
 &nbsp;&nbsp;[[4 Run the workflow|Getting Started#4-run-the-workflow]]<br>
 
-**[[Supported Platforms and Compilers|https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers]]**
+**[[Supported Platforms and Compilers|https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers]]**
 
 ---
 **Wiki Links**

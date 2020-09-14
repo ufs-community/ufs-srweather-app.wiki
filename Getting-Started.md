@@ -73,19 +73,19 @@ Or as follows on Cheyenne:
 Then generate the workflow:
    
 ```
-   ./generate_FV3SAR_wflow.sh
+   ./generate_FV3LAM_wflow.sh
 ```
 
 4. Run the workflow:
 
 ```
    cd ufs-srweather-app/../expt_dirs/$EXPT_SUBDIR
-   rocotorun -w FV3SAR_wflow.xml -d FV3SAR_wflow.db -v 10
-   rocotostat -w FV3SAR_wflow.xml -d FV3SAR_wflow.db -v 10
+   rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
+   rocotostat -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
 ```
 
 For automatic resubmission of the workflow (every 3 minutes), the following line can be added to the user's crontab (use "crontab -e" to edit the cron table):
 
 ```
-   */3 * * * * cd /glade/p/ral/jntp/$USER/expt_dirs/test_community && /glade/p/ral/jntp/tools/rocoto/rocoto-1.3.1/bin/rocotorun -w FV3SAR_wflow.xml -d FV3SAR_wflow.db -v 10
+   */3 * * * * cd /glade/p/ral/jntp/$USER/expt_dirs/test_community && /glade/p/ral/jntp/tools/rocoto/rocoto-1.3.1/bin/rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
 ```

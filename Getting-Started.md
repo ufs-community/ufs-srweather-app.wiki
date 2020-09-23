@@ -51,10 +51,12 @@ DATE_FIRST_CYCL="20190901"
 DATE_LAST_CYCL="20190901"
 CYCL_HRS=( "18" )
 ```
-and the following should be added to your path on Cheyenne:
+and the proper rocoto environment should be set up; on Cheyenne you can load the module like this:
 
 ```
-PATH=$PATH:/glade/p/ral/jntp/tools/rocoto/rocoto-1.3.1/bin:/glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v1.0.0/intel-19.0.5/mpt-2.19/bin
+module use -a /glade/p/ral/jntp/UFS_SRW_app/modules/
+module load rocoto
+PATH=$PATH:/glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v1.0.0/intel-19.0.5/mpt-2.19/bin
 ```
 Load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up, and can be activated in the following way on Jet and Hera:
 

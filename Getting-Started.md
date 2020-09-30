@@ -56,7 +56,6 @@ and the proper rocoto environment should be set up; on Cheyenne you can load the
 ```
 module use -a /glade/p/ral/jntp/UFS_SRW_app/modules/
 module load rocoto
-PATH=$PATH:/glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v1.0.0/intel-19.0.5/mpt-2.19/bin
 ```
 Load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up, and can be activated in the following way on Jet and Hera:
 

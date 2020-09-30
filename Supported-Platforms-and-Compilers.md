@@ -15,6 +15,9 @@ Pre-configured platforms are platforms where all of the required libraries for b
 | Hera                | Intel-18.0.5            | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
 | Jet (k-jet)         | Intel-18.0.5            | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
 | Orion               | Intel-19.1.0            | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       
+| Gaea                | Intel-18.0.3            | 
+https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
+|
 | WCOSS - Phase3/3/5  |                         |                                                                     |
 | WCOSS - Cray        |                         |                                                                     |
 
@@ -24,7 +27,6 @@ Configurable platforms are platforms where all of the required libraries for bui
 
 | Platform            | Compilers used          | System Documentation                                                |
 |---------------------|-------------------------|---------------------------------------------------------------------|
-| Gaea                | Intel-18.0.3            | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
 | Stampede2           | Intel-18.0.2            | https://www.tacc.utexas.edu/systems/stampede2                       |                            
 | Odin                | Intel-19.0.5            |                                                                     |
 
@@ -37,7 +39,6 @@ On limited-test platforms, the required libraries build and the model builds, bu
 | MacOS Mojave/Catalina	    | GNU-9.2.0                             |
 | MacOS Mojave/Catalina	    | LLVM clang-9.0.0 + GNU gfortran 9.2.0 |
 | Redhat/CentOS Linux 8.x.y | GNU-8.3.1                             |
-| Redhat/CentOS Linux 7.x.y | GNU-8.2.0	                            |
 | Ubuntu Linux 18.04 LTS    | GNU-8.3.0                             |
 
 ## Support Level 4:  Build Only Platforms

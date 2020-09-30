@@ -15,8 +15,7 @@ Pre-configured platforms are platforms where all of the required libraries for b
 | Hera                | Intel-18.0.5            | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
 | Jet (k-jet)         | Intel-18.0.5            | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
 | Orion               | Intel-19.1.0            | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       
-| Gaea                | Intel-18.0.3            | 
-https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
+| Gaea                | Intel-18.0.3            | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs
 |
 | WCOSS - Phase3/3/5  |                         |                                                                     |
 | WCOSS - Cray        |                         |                                                                     |

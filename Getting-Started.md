@@ -31,7 +31,7 @@ Run the build script:
    ./build_all.sh >& build.out &
 ```
 
-If this step is successful, there should be fourteen executables in ``ufs-srweather-app/exec`` and an executable for the model ``ufs-srweather-app/src/ufs_weather_model/tests/fv3.exe``.
+If this step is successful, there should be eleven executables in ``ufs-srweather-app/exec`` and an executable for the model ``ufs-srweather-app/src/ufs_weather_model/tests/fv3.exe``.
 
 3. Generate the workflow experiment:
 

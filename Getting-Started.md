@@ -50,6 +50,11 @@ QUEUE_FCST="regular"
 DATE_FIRST_CYCL="20190901"
 DATE_LAST_CYCL="20190901"
 CYCL_HRS=( "18" )
+USE_USER_STAGED_EXTRN_FILES="TRUE"
+EXTRN_MDL_SOURCE_BASEDIR_ICS="/glade/p/ral/jntp/UFS_CAM/staged_extrn_mdl_files/FV3GFS"
+EXTRN_MDL_FILES_ICS=( "gfs.atmanl.nemsio" "gfs.sfcanl.nemsio" )
+EXTRN_MDL_SOURCE_BASEDIR_LBCS="/glade/p/ral/jntp/UFS_CAM/staged_extrn_mdl_files/FV3GFS"
+EXTRN_MDL_FILES_LBCS=( "gfs.atmf003.nemsio" "gfs.atmf006.nemsio" )
 ```
 and the proper rocoto environment should be set up; on Cheyenne you can load the module like this:
 

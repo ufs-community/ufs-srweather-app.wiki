@@ -19,24 +19,39 @@ Then, check out the submodules for the SRW application.
    ./manage_externals/checkout_externals
 ```
 
-2. Build the executables:
+2. Set up the build environment:
+
+Instructions for loading the proper modules and/or setting the correct environment variables for can be found in the `docs/` directory in files named README_<platform>_<compiler>.txt. For the most part the commands in those files can be directly copy-pasted, but you may need to modify certain variables such as the path to NCEP libraries for your individual platform:
 
 ```
-   cd src
+   $ ls -l docs/
+   -rw-rw-r-- 1 user ral 1228 Oct  9 10:09 README_cheyenne_intel.txt
+   -rw-rw-r-- 1 user ral 1134 Oct  9 10:09 README_hera_intel.txt
+   -rw-rw-r-- 1 user ral 1228 Oct  9 10:09 README_jet_intel.txt
+   ...
+```
+Note that these readme files also contain instructions on cloning the repository and checking out the submodules; you can skip these steps as they were already completed above.
+
+3. Build the executables:
+
+```
+   mkdir build
+   cd build
 ```
 
-Run the build script:
+Run cmake to set up the Makefile, then run make
 
 ```
-   ./build_all.sh >& build.out &
+   cmake .. -DCMAKE_INSTALL_PREFIX=..
+   make
 ```
 
 If this step is successful, there should be eleven executables in ``ufs-srweather-app/exec`` and an executable for the model ``ufs-srweather-app/src/ufs_weather_model/tests/fv3.exe``.
 
-3. Generate the workflow experiment:
+4. Generate the workflow experiment:
 
 ```
-   cd ufs-srweather-app/regional_workflow/ush
+   cd ../regional_workflow/ush
    cp config.community.sh config.sh
 ```
   
@@ -82,7 +97,7 @@ Then generate the workflow:
    ./generate_FV3LAM_wflow.sh
 ```
 
-4. Run the workflow:
+5. Run the workflow:
 
 ```
    cd ufs-srweather-app/../expt_dirs/$EXPT_SUBDIR

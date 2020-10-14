@@ -3,6 +3,7 @@
 ```
    git clone https://github.com/ufs-community/ufs-srweather-app.git
    cd ufs-srweather-app
+   git checkout release/public-v1
 ```
 
 **Note:  On Jet and Hera miniconda3 CANNOT be loaded when running manage_externals or building the executables in Step 2.  On Hera and Jet, unload this module:**

@@ -6,14 +6,6 @@
    git checkout release/public-v1
 ```
 
-**Note:  On Jet and Hera miniconda3 CANNOT be loaded when running manage_externals or building the executables in Step 2.  On Hera and Jet, unload this module:**
-
-```
-   module unload miniconda3
-```
-
-**Note: On Cheyenne, use ``deactivate`` to remove NPL (NCAR Package Library) from your environment.**
-
 Then, check out the submodules for the SRW application. 
 
 ```

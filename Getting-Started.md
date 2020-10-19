@@ -36,7 +36,7 @@ Run cmake to set up the Makefile, then run make
 
 ```
    cmake .. -DCMAKE_INSTALL_PREFIX=..
-   make
+   make -j 4
 ```
 
 If this step is successful, there should be twenty-five executables in ``ufs-srweather-app/bin`` including an executable for the model ``NEMS.exe``.

@@ -1,9 +1,8 @@
 1. Check out the code:
 
 ```
-   git clone https://github.com/ufs-community/ufs-srweather-app.git
+   git clone -b release/public-v1 https://github.com/ufs-community/ufs-srweather-app.git
    cd ufs-srweather-app
-   git checkout release/public-v1
 ```
 
 Then, check out the submodules for the SRW application. 

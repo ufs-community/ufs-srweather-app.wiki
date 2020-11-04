@@ -77,6 +77,13 @@ Load the appropriate python environment for the workflow.  The workflow requires
    conda activate regional_workflow
 ```
 
+On Orion, the python environment is activated by:
+```
+module use -a /apps/contrib/miniconda3-noaa-gsl/modulefiles
+module load miniconda3
+conda activate regional_workflow
+```
+
 Or as follows on Cheyenne:
 
 ```

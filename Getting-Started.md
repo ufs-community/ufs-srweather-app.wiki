@@ -51,12 +51,8 @@ Edit ``config.sh`` to use an account you can charge to ``ACCOUNT``, and the name
 
 ```
 MACHINE="cheyenne"
-QUEUE_DEFAULT="regular"
-QUEUE_HPSS="regular"
-QUEUE_FCST="regular"
-DATE_FIRST_CYCL="20190901"
-DATE_LAST_CYCL="20190901"
-CYCL_HRS=( "18" )
+ACCOUNT="my_account"
+EXPT_SUBDIR="my_expt_name"
 USE_USER_STAGED_EXTRN_FILES="TRUE"
 EXTRN_MDL_SOURCE_BASEDIR_ICS="/glade/p/ral/jntp/UFS_CAM/staged_extrn_mdl_files/FV3GFS"
 EXTRN_MDL_FILES_ICS=( "gfs.atmanl.nemsio" "gfs.sfcanl.nemsio" )

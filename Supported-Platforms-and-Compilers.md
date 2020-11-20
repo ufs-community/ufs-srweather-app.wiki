@@ -13,7 +13,8 @@ Pre-configured platforms are platforms where all of the required libraries for b
 |---------------------|-------------------------|----------------------------------|-----------------------------------|
 | Cheyenne            | Intel-19.0.5 | /glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v2.0.0/intel-19.1.1/mpt-2.19 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
 | Cheyenne            | GNU-8.3.0 | /glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v2.0.0/gnu-9.1.0/mpt-2.19 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
-| Hera                | Intel-18.0.5            | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
+| Hera                | Intel-18.0.5  | 
+/scratch1/BMC/gmtb/software/NCEPLIBS-ufs-v2.0.0/intel-18.0.5.274/impi-2018.0.4          | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
 | Jet (k-jet)         | Intel-18.0.5            | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
 | Orion               | Intel-19.1.0            | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       
 | WCOSS - Phase3/3/5  |                         |                                                                     |

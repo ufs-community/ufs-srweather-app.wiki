@@ -16,7 +16,7 @@ Pre-configured platforms are platforms where all of the required libraries for b
 | Hera                | Intel-18.0.5  | /scratch1/BMC/gmtb/software/NCEPLIBS-ufs-v2.0.0/intel-18.0.5.274/impi-2018.0.4 | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
 | Jet (k-jet)         | Intel-18.0.5  | /lfs4/HFIP/hfv3gfs/software/NCEPLIBS-ufs-v2.0.0/intel-18.0.5.274/impi-2018.4.274 | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
 | Orion               | Intel-19.1.0  | /apps/contrib/NCEP/libs/NCEPLIBS-ufs-v2.0.0/intel-19.1.0.166/impi-2020.0.166          | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       
-| WCOSS - Phase3/3/5  |                         |                                                                     |
+| WCOSS - Phase3/3/5  | Intel 18.0.1.163 | /usrx/local/nceplibs/dev/NCEPLIBS/cmake/install/NCEPLIBS                                                                   |
 | WCOSS - Cray        |                         |                                                                     |
 
 ## Support Level 2:  Configurable Platforms

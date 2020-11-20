@@ -21,7 +21,7 @@ Pre-configured platforms are platforms where all of the required libraries for b
 
 ## Support Level 2:  Configurable Platforms
 
-Configurable platforms are platforms where all of the required libraries for building community releases of UFS models and applications are expected to install successfully, but are not available in a central place. Applications and models are expected to build and run once the required bundled libraries (NCEPLIBS) and third-party libraries (NCEP-external) are built.
+Configurable platforms are platforms where all of the required libraries for building community releases of UFS models and applications are expected to install successfully, but are not available in a central place. Applications and models are expected to build and run once the required bundled libraries (NCEPLIBS) and third-party libraries (NCEPLIBS-external) are built.
 
 | Platform            | Compilers used          | System Documentation                                                |
 |---------------------|-------------------------|---------------------------------------------------------------------|

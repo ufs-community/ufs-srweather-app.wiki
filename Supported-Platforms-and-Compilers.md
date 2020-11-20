@@ -13,9 +13,9 @@ Pre-configured platforms are platforms where all of the required libraries for b
 |---------------------|-------------------------|----------------------------------|-----------------------------------|
 | Cheyenne            | Intel 19.1.1  | /glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v2.0.0/intel-19.1.1/mpt-2.19 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
 | Cheyenne            | GNU 9.1.0     | /glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v2.0.0/gnu-9.1.0/mpt-2.19    | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
-| Hera                | Intel-18.0.5  | /scratch1/BMC/gmtb/software/NCEPLIBS-ufs-v2.0.0/intel-18.0.5.274/impi-2018.0.4 | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
-| Jet (k-jet)         | Intel-18.0.5  | /lfs4/HFIP/hfv3gfs/software/NCEPLIBS-ufs-v2.0.0/intel-18.0.5.274/impi-2018.4.274 | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
-| Orion               | Intel-19.1.0  | /apps/contrib/NCEP/libs/NCEPLIBS-ufs-v2.0.0/intel-19.1.0.166/impi-2020.0.166          | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       
+| Hera                | Intel 18.0.5.274  | /scratch1/BMC/gmtb/software/NCEPLIBS-ufs-v2.0.0/intel-18.0.5.274/impi-2018.0.4 | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
+| Jet (k-jet)         | Intel 18.0.5.274  | /lfs4/HFIP/hfv3gfs/software/NCEPLIBS-ufs-v2.0.0/intel-18.0.5.274/impi-2018.4.274 | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
+| Orion               | Intel 19.1.0.166  | /apps/contrib/NCEP/libs/NCEPLIBS-ufs-v2.0.0/intel-19.1.0.166/impi-2020.0.166          | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       
 | WCOSS - Phase3/3/5  | Intel 18.0.1.163 | /usrx/local/nceplibs/dev/NCEPLIBS/cmake/install/NCEPLIBS                                                                   |
 | WCOSS - Cray        | Intel 19.0.5.281 | /usrx/local/nceplibs/NCEPLIBS/NCEPLIBS-ufs-v2.0.0/intel-19.0.5.281/impi-2019                        |                                                                     |
 
@@ -26,7 +26,7 @@ Configurable platforms are platforms where all of the required libraries for bui
 | Platform            | Compilers used          | System Documentation                                                |
 |---------------------|-------------------------|---------------------------------------------------------------------|
 | Stampede2           | Intel-18.0.2            | https://www.tacc.utexas.edu/systems/stampede2                       |                            
-| Odin                | Intel-19.0.5            |                                                                     |
+| Odin                | Intel 19.0.5.281        |                                                                     |
 
 ## Support Level 3:  Limited Test Platforms
 
@@ -34,10 +34,12 @@ On limited-test platforms, the required libraries build and the model builds, bu
  
 | Platform                  | Compilers used                        |
 |---------------------------|---------------------------------------|
-| MacOS Mojave/Catalina	    | GNU-9.2.0                             |
-| MacOS Mojave/Catalina	    | LLVM clang-9.0.0 + GNU gfortran 9.2.0 |
-| Redhat/CentOS Linux 8.x.y | GNU-8.3.1                             |
-| Ubuntu Linux 18.04 LTS    | GNU-8.3.0                             |
+| MacOS Mojave 10.14.6	    | clang 9.0.0 + gfortran 9.x.y          |
+| MacOS Mojave 10.14.6	    | gcc 9.x.y + gfortran 9.x.y            |
+| MacOS Catalina 10.15.6    | clang 10.0.0 + gfortran 10.2.0        |
+| MacOS Catalina 10.15.6    | gcc 10.2.0 + gfortran 10.2.0          |
+| Redhat/CentOS Linux 8.2   | GNU 9.2.1                             |
+| Ubuntu Linux 20.04 LTS    | GNU 9.3.0                             |
 
 ## Support Level 4:  Build Only Platforms
 

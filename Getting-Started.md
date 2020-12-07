@@ -38,7 +38,7 @@ Run cmake to set up the Makefile, then run make
    make -j 8
 ```
 
-If this step is successful, there should be twenty-five executables in ``ufs-srweather-app/bin`` including an executable for the model ``NEMS.exe``.
+If this step is successful, there should be twelve executables in ``ufs-srweather-app/bin`` including an executable for the model ``NEMS.exe``.
 
 4. Generate the workflow experiment:
 

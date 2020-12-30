@@ -95,7 +95,7 @@ Then generate the workflow:
 5. Run the workflow:
 
 ```
-   cd ufs-srweather-app/../expt_dirs/$EXPT_SUBDIR
+   cd $EXPTDIR
    rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
    rocotostat -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
 ```

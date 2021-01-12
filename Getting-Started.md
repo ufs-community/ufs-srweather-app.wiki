@@ -54,9 +54,9 @@ MACHINE="cheyenne"
 ACCOUNT="my_account"
 EXPT_SUBDIR="my_expt_name"
 USE_USER_STAGED_EXTRN_FILES="TRUE"
-EXTRN_MDL_SOURCE_BASEDIR_ICS="/glade/p/ral/jntp/UFS_CAM/staged_extrn_mdl_files/FV3GFS"
+EXTRN_MDL_SOURCE_BASEDIR_ICS="/glade/p/ral/jntp/UFS_SRW_app/staged_extrn_mdl_files/FV3GFS"
 EXTRN_MDL_FILES_ICS=( "gfs.atmanl.nemsio" "gfs.sfcanl.nemsio" )
-EXTRN_MDL_SOURCE_BASEDIR_LBCS="/glade/p/ral/jntp/UFS_CAM/staged_extrn_mdl_files/FV3GFS"
+EXTRN_MDL_SOURCE_BASEDIR_LBCS="/glade/p/ral/jntp/UFS_SRW_app/staged_extrn_mdl_files/FV3GFS"
 EXTRN_MDL_FILES_LBCS=( "gfs.atmf003.nemsio" "gfs.atmf006.nemsio" )
 ```
 and the proper rocoto environment should be set up; on Cheyenne you can load the module like this:
@@ -84,7 +84,7 @@ Or as follows on Cheyenne:
 
 ```
    module load ncarenv
-   ncar_pylib /glade/p/ral/jntp/UFS_CAM/ncar_pylib_20200427
+   ncar_pylib /glade/p/ral/jntp/UFS_SRW_app/ncar_pylib_20200427
 ```
 Then generate the workflow:
    

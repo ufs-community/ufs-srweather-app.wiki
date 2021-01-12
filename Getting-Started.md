@@ -84,7 +84,7 @@ Or as follows on Cheyenne:
 
 ```
    module load ncarenv
-   ncar_pylib /glade/p/ral/jntp/UFS_SRW_app/ncar_pylib_20200427
+   ncar_pylib /glade/p/ral/jntp/UFS_SRW_app/ncar_pylib/regional_workflow
 ```
 Then generate the workflow:
    

@@ -11,6 +11,7 @@ Then, check out the submodules for the SRW application.
    ./manage_externals/checkout_externals
 ```
 
+
 2. Set up the build environment:
 
 Instructions for loading the proper modules and/or setting the correct environment variables for can be found in the `docs/` directory in files named README_\<platform>_\<compiler>.txt. For the most part the commands in those files can be directly copy-pasted, but you may need to modify certain variables such as the path to NCEP libraries for your individual platform:
@@ -22,7 +23,7 @@ Instructions for loading the proper modules and/or setting the correct environme
    -rw-rw-r-- 1 user ral 1228 Oct  9 10:09 README_jet_intel.txt
    ...
 ```
-Note that these readme files also contain instructions on cloning the repository and checking out the submodules; you can skip these steps as they were already completed above.
+
 
 3. Build the executables:
 
@@ -40,6 +41,7 @@ Run cmake to set up the Makefile, then run make
 
 If this step is successful, there should be twelve executables in ``ufs-srweather-app/bin`` including an executable for the model ``NEMS.exe``.
 
+
 4. Generate the workflow experiment:
 
 ```
@@ -47,24 +49,9 @@ If this step is successful, there should be twelve executables in ``ufs-srweathe
    cp config.community.sh config.sh
 ```
   
-Edit ``config.sh`` to use an account you can charge to ``ACCOUNT``, and the name of the experiment ``EXPT_SUBDIR``.  For Cheyenne, the following parameters should be set:
+Edit ``config.sh`` to use an account you can charge to ``ACCOUNT``, and the name of the experiment ``EXPT_SUBDIR``.  
 
-```
-MACHINE="cheyenne"
-ACCOUNT="my_account"
-EXPT_SUBDIR="my_expt_name"
-USE_USER_STAGED_EXTRN_FILES="TRUE"
-EXTRN_MDL_SOURCE_BASEDIR_ICS="/glade/p/ral/jntp/UFS_SRW_app/staged_extrn_mdl_files/FV3GFS"
-EXTRN_MDL_FILES_ICS=( "gfs.atmanl.nemsio" "gfs.sfcanl.nemsio" )
-EXTRN_MDL_SOURCE_BASEDIR_LBCS="/glade/p/ral/jntp/UFS_SRW_app/staged_extrn_mdl_files/FV3GFS"
-EXTRN_MDL_FILES_LBCS=( "gfs.atmf003.nemsio" "gfs.atmf006.nemsio" )
-```
-and the proper rocoto environment should be set up; on Cheyenne you can load the module like this:
 
-```
-module use -a /glade/p/ral/jntp/UFS_SRW_app/modules/
-module load rocoto
-```
 Load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up, and can be activated in the following way: 
 
 On Jet or Hera:

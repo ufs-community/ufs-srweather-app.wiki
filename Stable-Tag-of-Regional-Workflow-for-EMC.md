@@ -31,7 +31,7 @@
    source env/build_[machine]_[compiler].env
 ```
 
-where the supported `machine` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`, and `compiler` is `intel`.
+where the `machine` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`, and `compiler` is `intel`.
 
 
 5. Build the executables:

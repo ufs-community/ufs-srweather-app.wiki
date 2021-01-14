@@ -67,4 +67,4 @@ where the supported `machine` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`, and `
 ```
 
 ### Reference
-[FV3-LAM Users' Guide](https://drive.google.com/file/d/12r9mSHSYgI5O3Whgeit9pIGmfIcoRm7T/view?usp=sharing) for the master/develop branch of SRW App and Regional Workflow (Chan-Hoo Jeon, NOAA/NCEP/EMC).
+[FV3-LAM Users' Guide](https://drive.google.com/file/d/12r9mSHSYgI5O3Whgeit9pIGmfIcoRm7T/view?usp=sharing) for the master/develop branch of the UFS SRW App and Regional Workflow (Chan-Hoo Jeon, NOAA/NCEP/EMC).

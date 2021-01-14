@@ -65,27 +65,42 @@ and the proper rocoto environment should be set up; on Cheyenne you can load the
 module use -a /glade/p/ral/jntp/UFS_SRW_app/modules/
 module load rocoto
 ```
-Load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up, and can be activated in the following way on Jet and Hera:
+Load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up, and can be activated in the following way: 
 
+On Jet or Hera:
 ```
    module use -a /contrib/miniconda3/modulefiles
    module load miniconda3
    conda activate regional_workflow
 ```
 
-On Orion, the python environment is activated by:
+On Orion:
 ```
-module use -a /apps/contrib/miniconda3-noaa-gsl/modulefiles
-module load miniconda3
-conda activate regional_workflow
+   module use -a /apps/contrib/miniconda3-noaa-gsl/modulefiles
+   module load miniconda3
+   conda activate regional_workflow
 ```
 
-Or as follows on Cheyenne:
-
+On Cheyenne:
 ```
    module load ncarenv
    ncar_pylib /glade/p/ral/jntp/UFS_SRW_app/ncar_pylib/regional_workflow
 ```
+
+On WCOSS Dell:
+```
+   module load python/3.6.3
+   module use /usrx/local/nceplibs/dev/modulefiles 
+   module load srw-app-python/1.0.0
+```
+
+On WCOSS Cray:
+```
+   module load python/3.6.3
+   module use /usrx/local/nceplibs/modulefiles 
+   module load srw-app-python/1.0.0
+```
+
 Then generate the workflow:
    
 ```
@@ -94,6 +109,13 @@ Then generate the workflow:
 
 5. Run the workflow:
 
+Using the script:
+```
+   cd $EXPTDIR
+   ./launch_FV3LAM_wflow.sh
+```
+
+Or manually:
 ```
    cd $EXPTDIR
    rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10

@@ -5,6 +5,7 @@
    cd ufs-srweather-app
 ```
 
+
 2. Specify the stable hashes of the external components in `Externals.cfg`:
 ```
    vim Externals.cfg
@@ -18,13 +19,49 @@
         | ufs_weather_model |  |
         | EMC_post | |
 
+
 3. Check out the external components:
 ```
    ./manage_externals/checkout_externals
 ```
+
  
 4. Load the necessary modules and set the environment variables:
 ```
-   cd env
-   source build_[machine]_[compiler].env
+   source env/build_[machine]_[compiler].env
+```
+
+where the supported `machine` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`, and `compiler` is `intel`.
+
+
+5. Build the executables:
+```
+   mkdir build
+   cd build
+   cmake .. -DCMAKE_INSTALL_PREFIX=..
+   make -j 8 >& build.out &
+```
+
+
+6. Set up the user-specific configuration:
+```
+   cd ../regional_workflow/ush
+   cp config.community.sh config.sh (or, cp config.nco.sh config.sh)
+```
+
+
+7. Load the python environment for the workflow:
+```
+   source ../../env/wflow_[machine].env
+```
+
+8. Generate the workflow:
+```
+   ./generate_FV3LAM_wflow.sh
+```
+
+9. Run the workflow:
+```
+   cd ../../../expt_dirs/[EXPT_SUBDIR]
+   ./launch_FV3LAM_wflow.sh
 ```

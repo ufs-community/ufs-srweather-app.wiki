@@ -55,6 +55,9 @@ where the supported `machine` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`, and `
    source ../../env/wflow_[machine].env
 ```
 
+where the `machine` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`.
+
+
 8. Generate the workflow:
 ```
    ./generate_FV3LAM_wflow.sh

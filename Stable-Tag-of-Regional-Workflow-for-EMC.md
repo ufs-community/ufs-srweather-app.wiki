@@ -1,4 +1,4 @@
-### Quick Start Guide
+### Quick Start Guide (under development)
 1. Retrieve the **master** branch of the UFS Short Range Weather Application (SRW App) repository: 
 ```
    git clone -b master https://github.com/ufs-community/ufs-srweather-app.git

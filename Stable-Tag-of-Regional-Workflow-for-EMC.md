@@ -15,9 +15,9 @@
         | Component   |  Hash        |
         | ----------- | ------------ |
         | regional_workflow | |
-        | ufs_utils |  |
-        | ufs_weather_model |  |
-        | EMC_post | |
+        | ufs_utils | 005f9a0a |
+        | ufs_weather_model | 63591b6 |
+        | EMC_post | 9fa1e088 |
 
 
 3. Check out the external components:

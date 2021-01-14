@@ -10,6 +10,8 @@
 
 **[[Supported Platforms and Compilers|https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers]]**
 
+**[[Stable Tag of Regional Workflow for EMC]]**
+
 ---
 **Wiki Links**
 * [[UFS|https://github.com/ufs-community/ufs/wiki]]

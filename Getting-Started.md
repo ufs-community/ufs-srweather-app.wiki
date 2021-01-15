@@ -49,7 +49,19 @@ If this step is successful, there should be twelve executables in ``ufs-srweathe
    cp config.community.sh config.sh
 ```
   
-Edit ``config.sh`` to use an account you can charge to ``ACCOUNT``, and the name of the experiment ``EXPT_SUBDIR``.  
+Edit ``config.sh`` to use an account you can charge to ``ACCOUNT``, and the name of the experiment ``EXPT_SUBDIR``. On Hera those changes should be sufficient; for Cheyenne, the following parameters should be set:  
+
+
+```	
+MACHINE="cheyenne"	
+ACCOUNT="an_account_you_can_charge"	
+EXPT_SUBDIR="my_expt_name"	
+USE_USER_STAGED_EXTRN_FILES="TRUE"	
+EXTRN_MDL_SOURCE_BASEDIR_ICS="/glade/p/ral/jntp/UFS_SRW_app/staged_extrn_mdl_files/FV3GFS"	
+EXTRN_MDL_FILES_ICS=( "gfs.atmanl.nemsio" "gfs.sfcanl.nemsio" )	
+EXTRN_MDL_SOURCE_BASEDIR_LBCS="/glade/p/ral/jntp/UFS_SRW_app/staged_extrn_mdl_files/FV3GFS"	
+EXTRN_MDL_FILES_LBCS=( "gfs.atmf003.nemsio" "gfs.atmf006.nemsio" )	
+```
 
 
 Load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up, and can be activated in the following way: 
@@ -72,6 +84,8 @@ On Cheyenne:
 ```
    module load ncarenv
    ncar_pylib /glade/p/ral/jntp/UFS_SRW_app/ncar_pylib/regional_workflow
+   module use -a /glade/p/ral/jntp/UFS_SRW_app/modules/
+   module load rocoto
 ```
 
 On WCOSS Dell:

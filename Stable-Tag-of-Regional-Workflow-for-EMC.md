@@ -31,7 +31,7 @@
    source env/build_[machine]_[compiler].env
 ```
 
-where the `machine` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`, and `compiler` is `intel`.
+where `[machine]` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`, and `compiler` is `intel`.
 
 
 5. Build the executables:
@@ -48,6 +48,7 @@ where the `machine` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`, and `compiler` 
    cd ../regional_workflow/ush
    cp config.community.sh config.sh (or, cp config.nco.sh config.sh)
 ```
+Edit `config.sh' as needed.
 
 
 7. Load the python environment for the workflow:
@@ -55,7 +56,7 @@ where the `machine` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`, and `compiler` 
    source ../../env/wflow_[machine].env
 ```
 
-where the `machine` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`.
+where `[machine]` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`.
 
 
 8. Generate the workflow:

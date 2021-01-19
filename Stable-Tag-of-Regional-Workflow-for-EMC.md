@@ -48,7 +48,7 @@ where `[machine]` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`, and `[compiler]` 
    cd ../regional_workflow/ush
    cp config.community.sh config.sh (or, cp config.nco.sh config.sh)
 ```
-Edit `config.sh' as needed.
+Edit `config.sh` as needed.
 
 
 7. Load the python environment for the workflow:

@@ -71,7 +71,7 @@ ACCOUNT="your account"
 EXPT_SUBDIR="my_expt_name"
 ```
 
-If you have access to the NOAA HPSS from the machine you are running on, those changes should be sufficient; however, if that is not the case (for example, on Cheyenne), **or** if you have pre-staged the data, the following parameters should also be set: 
+If you have access to the NOAA HPSS from the machine you are running on, those changes should be sufficient; however, if that is not the case (for example, on Cheyenne), **or** if you have pre-staged the initialization data, the following parameters should also be set: 
 
 ```		
 USE_USER_STAGED_EXTRN_FILES="TRUE"	

@@ -63,19 +63,30 @@ If this step is successful, there should be twelve executables in ``ufs-srweathe
    cp config.community.sh config.sh
 ```
   
-Edit ``config.sh`` to use an account you can charge to ``ACCOUNT``, and the name of the experiment ``EXPT_SUBDIR``. On Hera those changes should be sufficient; for Cheyenne, the following parameters should be set:  
+Edit ``config.sh`` to set the machine you are running on to ``MACHINE``, use an account you can charge for ``ACCOUNT``, and set the name of the experiment ``EXPT_SUBDIR``.  
 
+```
+MACHINE="your machine eg hera, cheyenne"	
+ACCOUNT="your account"	
+EXPT_SUBDIR="my_expt_name"
+```
 
-```	
-MACHINE="cheyenne"	
-ACCOUNT="an_account_you_can_charge"	
-EXPT_SUBDIR="my_expt_name"	
+If you have access to the NOAA HPSS from the machine you are running on, those changes should be sufficient; however, if that is not the case (for example, on Cheyenne), the following parameters should also be set: 
+
+```		
 USE_USER_STAGED_EXTRN_FILES="TRUE"	
-EXTRN_MDL_SOURCE_BASEDIR_ICS="/glade/p/ral/jntp/UFS_SRW_app/staged_extrn_mdl_files/FV3GFS"	
+EXTRN_MDL_SOURCE_BASEDIR_ICS="/path-to/model_data/FV3GFS"	
 EXTRN_MDL_FILES_ICS=( "gfs.atmanl.nemsio" "gfs.sfcanl.nemsio" )	
-EXTRN_MDL_SOURCE_BASEDIR_LBCS="/glade/p/ral/jntp/UFS_SRW_app/staged_extrn_mdl_files/FV3GFS"	
+EXTRN_MDL_SOURCE_BASEDIR_LBCS="/path-to/model_data/FV3GFS"	
 EXTRN_MDL_FILES_LBCS=( "gfs.atmf003.nemsio" "gfs.atmf006.nemsio" )	
 ```
+
+The path-to/model_data used for the initial and lateral boundary conditions (ICs/LBCs) for the GST case can be set to: 
+
+Cheyenne: /glade/p/ral/jntp/UFS_SRW_app/staged_extrn_mdl_files
+
+Hera: /scratch2/BMC/det/UFS_SRW_app/v1p0/model_data
+
 
 
 Load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up, and can be activated in the following way: 

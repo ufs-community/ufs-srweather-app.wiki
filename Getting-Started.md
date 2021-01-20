@@ -13,13 +13,15 @@ Then, check out the submodules for the SRW application.
 
 2. Prepare to Build
 
-See this to determine the level of support for your platform and compiler. You will need to know if your platform is pre-configured, configurable, limited-test, or build-only.
+See this [link](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) to determine the level of support for your platform and compiler. You will need to know if your platform is pre-configured, configurable, limited-test, or build-only.
 
 **Build Libraries** (if not on a pre-configured platform)
-There are a number of prerequisite libraries that must be installed before building and running this application. If you are running on a pre-configured platform, those libraries are already installed on your system and this step may be skipped.
-If you are not running on a pre-configured platform, you will need to build the required libraries. The NCEPLIBS-external wiki page is the starting point for building the libraries.
 
-Upon successful compilation of the NCEPLIBS, three files will be created: a loadable tcl modulefile, a sourceable bash file and a sourceable tcsh file. Depending on your environment, you will either load the modulefile or source one of the other files. On some systems (Stampede2, for example), if you are sourcing a file you MUST source it in your .bashrc or equivalent script in order for compute nodes to find it. For example, you would add the following to your .bashrc:
+There are a number of prerequisite libraries that must be installed before building and running this application. If you are running on a pre-configured platform, those libraries are already installed on your system and this step may be skipped.
+
+If you are not running on a pre-configured platform, you will need to build the required libraries. The [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) is the starting point for building the libraries.
+
+Once you have the prerequisite libraries built, the workflow must be able to find them, via the environment variable `NCEPLIBS_DIR`. If you followed the instructions on the NCEPLIBS-external wiki page, the `NCEPLIBS_DIR` should be set to `$WORK/NCEPLIBS-ufs-v1.1.0`. On some systems (Stampede2, for example), you MUST source this file in your .bashrc or equivalent script in order for compute nodes to find it. For example, you would add the following to your .bashrc:
 ```
 source $WORK/NCEPLIBS-ufs-v1.1.0/bin/setenv_nceplibs.sh
 ```

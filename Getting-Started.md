@@ -89,7 +89,7 @@ Hera: /scratch2/BMC/det/UFS_SRW_app/v1p0/model_data
 
 
 
-Load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up, and can be activated in the following way: 
+You will need to load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up, and can be activated in the following way: 
 
 On Jet or Hera:
 ```

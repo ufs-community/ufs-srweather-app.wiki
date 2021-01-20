@@ -122,7 +122,7 @@ Then generate the workflow:
    ./generate_FV3LAM_wflow.sh
 ```
 
-5. Run the workflow:
+# 6. Run the workflow:
 
 Using the script:
 ```

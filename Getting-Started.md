@@ -83,10 +83,15 @@ EXTRN_MDL_FILES_LBCS=( "gfs.atmf003.nemsio" "gfs.atmf006.nemsio" )
 
 The path-to/model_data used for the initial and lateral boundary conditions (ICs/LBCs) for the GST case can be set to: 
 
-Cheyenne: /glade/p/ral/jntp/UFS_SRW_app/staged_extrn_mdl_files
+Cheyenne: 
+```
+/glade/p/ral/jntp/UFS_SRW_app/staged_extrn_mdl_files
+```
 
-Hera: /scratch2/BMC/det/UFS_SRW_app/v1p0/model_data
-
+Hera: 
+```
+/scratch2/BMC/det/UFS_SRW_app/v1p0/model_data
+```
 
 
 You will need to load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up, and can be activated in the following way: 

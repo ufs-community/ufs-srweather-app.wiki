@@ -1,4 +1,4 @@
-1. Check out the code:
+# 1. Check out the code:
 
 ```
    git clone -b release/public-v1 https://github.com/ufs-community/ufs-srweather-app.git
@@ -11,11 +11,11 @@ Then, check out the submodules for the SRW application.
    ./manage_externals/checkout_externals
 ```
 
-2. Prepare to Build
+# 2. Prepare to Build
 
 See this [link](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) to determine the level of support for your platform and compiler. You will need to know if your platform is pre-configured, configurable, limited-test, or build-only.
 
-**Build Libraries** (if not on a pre-configured platform)
+## Build Libraries (if not on a pre-configured platform)
 
 There are a number of prerequisite libraries that must be installed before building and running this application. If you are running on a pre-configured platform, those libraries are already installed on your system and this step may be skipped.
 
@@ -26,7 +26,7 @@ Once you have the prerequisite libraries built, the workflow must be able to fin
 source $WORK/NCEPLIBS-ufs-v1.1.0/bin/setenv_nceplibs.sh
 ```
 
-3. Set up the build environment:
+# 3. Set up the build environment:
 
 Instructions for loading the proper modules and/or setting the correct environment variables for can be found in the `docs/` directory in files named README_\<platform>_\<compiler>.txt. For the most part the commands in those files can be directly copy-pasted, but you may need to modify certain variables such as the path to NCEP libraries for your individual platform or the use of _setenv_ rather than _export_ depending on your environment:
 
@@ -39,7 +39,7 @@ Instructions for loading the proper modules and/or setting the correct environme
 ```
 
 
-3. Build the executables:
+# 4. Build the executables:
 
 ```
    mkdir build
@@ -56,7 +56,7 @@ Run cmake to set up the Makefile, then run make
 If this step is successful, there should be twelve executables in ``ufs-srweather-app/bin`` including an executable for the model ``NEMS.exe``.
 
 
-4. Generate the workflow experiment:
+# 5. Generate the workflow experiment:
 
 ```
    cd ../regional_workflow/ush

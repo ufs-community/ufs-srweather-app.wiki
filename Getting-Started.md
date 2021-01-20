@@ -14,7 +14,7 @@ Then, check out the submodules for the SRW application.
 
 2. Set up the build environment:
 
-Instructions for loading the proper modules and/or setting the correct environment variables for can be found in the `docs/` directory in files named README_\<platform>_\<compiler>.txt. For the most part the commands in those files can be directly copy-pasted, but you may need to modify certain variables such as the path to NCEP libraries for your individual platform:
+Instructions for loading the proper modules and/or setting the correct environment variables for can be found in the `docs/` directory in files named README_\<platform>_\<compiler>.txt. For the most part the commands in those files can be directly copy-pasted, but you may need to modify certain variables such as the path to NCEP libraries for your individual platform or the use of setenv rather than export depending on your environment:
 
 ```
    $ ls -l docs/

@@ -140,15 +140,17 @@ Then generate the workflow:
 
 # 6. Run the workflow:
 
-Using the script:
+Go to the experiment directory
 ```
    cd $EXPTDIR
+```
+And run the workflow using the script:
+```
    ./launch_FV3LAM_wflow.sh
 ```
 
-Or manually:
+Or manually calling Rocoto:
 ```
-   cd $EXPTDIR
    rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
    rocotostat -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
 ```

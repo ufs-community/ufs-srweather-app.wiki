@@ -28,13 +28,13 @@ source $WORK/NCEPLIBS-ufs-v1.1.0/bin/setenv_nceplibs.sh
 
 # 3. Set up the build environment:
 
-Instructions for loading the proper modules and/or setting the correct environment variables for can be found in the `docs/` directory in files named README_\<platform>_\<compiler>.txt. For the most part the commands in those files can be directly copy-pasted, but you may need to modify certain variables such as the path to NCEP libraries for your individual platform or the use of _setenv_ rather than _export_ depending on your environment:
+Instructions for loading the proper modules and/or setting the correct environment variables for can be found in the `env/` directory in files named build_\<platform>_\<compiler>.env. The commands in those files can be directly copy-pasted to the command line or the file can sourced. You may need to modify certain variables such as the path to NCEP libraries for your individual platform or the use of _setenv_ rather than _export_ depending on your environment:
 
 ```
-   $ ls -l docs/
-   -rw-rw-r-- 1 user ral 1228 Oct  9 10:09 README_cheyenne_intel.txt
-   -rw-rw-r-- 1 user ral 1134 Oct  9 10:09 README_hera_intel.txt
-   -rw-rw-r-- 1 user ral 1228 Oct  9 10:09 README_jet_intel.txt
+   $ ls -l env/
+   -rw-rw-r-- 1 user ral 466 Jan 21 08:41 build_cheyenne_intel.env
+   -rw-rw-r-- 1 user ral 461 Jan 21 08:41 build_hera_intel.env
+   -rw-rw-r-- 1 user ral 543 Jan 21 08:41 build_jet_intel.env
    ...
 ```
 

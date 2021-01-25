@@ -121,7 +121,6 @@ And run the workflow using the script:
 Or manually calling Rocoto:
 ```
    rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
-   rocotostat -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
 ```
 
 To check the progress of the workflow using Rocoto:

@@ -134,6 +134,6 @@ For automatic resubmission of the workflow (every 3 minutes), the following line
 ```
    */3 * * * * cd /glade/p/ral/jntp/$USER/expt_dirs/test_CONUS_25km_GFSv15p2 && /glade/p/ral/jntp/tools/rocoto/rocoto-1.3.1/bin/rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
 ```
-If you want to turn off the cron, you can comment it out using a "#" at the beginning of the line.
+If you want to turn off the cron you can comment it out using a "#" at the beginning of the line.
 
 For more information see the [UFS Short-Range Weather App Users Guide](https://ufs-srweather-app.readthedocs.io/en/latest/).

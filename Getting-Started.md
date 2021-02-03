@@ -243,4 +243,4 @@ export FCST_INC=6
 The output files (.png format) will be located in the experiment directory (EXPT_DIR) under the ``YYYYMMDDHH/postprd`` directory.
 
 
-For more information see the [UFS Short-Range Weather App Users Guide](https://ufs-srweather-app.readthedocs.io/en/latest/).
+For more detailed information on the application, see the [UFS Short-Range Weather App Users Guide](https://ufs-srweather-app.readthedocs.io/en/latest/).

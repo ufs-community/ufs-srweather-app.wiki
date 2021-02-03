@@ -233,7 +233,7 @@ For differencing two runs:
     setenv EXPTDIR2 /path-to/EXPTDIR2 or export EXPTDIR2=/path-to/EXPTDIR2
 ```
 
-In addition, the follow can be modified in the batch script depending on your needs (for example, if you want to plot hourly forecast hout frequency FCST_INC should be set to 1, or if you just want to plot a subset of your model output you can set the FCST_START/END/INC accordingly):
+In addition, the follow can be modified in the batch script depending on your needs (for example, if you want to plot hourly forecast output, FCST_INC should be set to 1; if you just want to plot a subset of your model output you can set the FCST_START/END/INC accordingly):
 ```
 export CDATE=${DATE_FIRST_CYCL}${CYCL_HRS}
 export FCST_START=6

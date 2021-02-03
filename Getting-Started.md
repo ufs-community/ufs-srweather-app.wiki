@@ -137,7 +137,7 @@ For automatic resubmission of the workflow (every 3 minutes), the following line
 ```
 If you want to turn off the cron you can comment it out using a "#" at the beginning of the line.
 
-# 6. Plotting the output:
+# 7. Plotting the output:
 The Python plotting scripts are located under ``ufs-srweather-app/regional_workflow/ush/Python`` directory. The ``plot_allvars.py`` script plots the output from a single run, while the ``plot_allvars_diff.py`` script plots the difference between two runs. If you are plotting the difference, the runs must be on the same domain and available for the same forecast hours.
 
 Generate the python plots:
@@ -214,7 +214,7 @@ On Hera, Jet, Orion, Gaea:
 ```
 
 On Cheyenne:
-````
+```
     qsub qsub_job.sh
 ```
 

@@ -187,6 +187,7 @@ python plot_allvars.py 2019061500 6 48 6 /path-to/expt_dirs/test_CONUS_25km_GFSv
 ```
 
 The Cartopy shape files are available for use on on a number of Tier 1 platforms in the following locations:
+
 On Cheyenne:
 ```
 /glade/p/ral/jntp/UFS_SRW_app/tools/NaturalEarth
@@ -206,7 +207,7 @@ On Orion:
 
 On Gaea:
 	
-If the Python scripts are being used to create plots of multiple forecast lead times and forecast variables, then they should be submitted through the batch system using one of the following scripts 
+If the Python scripts are being used to create plots of multiple forecast lead times and forecast variables, then they should be submitted through the batch system using one of the following scripts. 
 
 On Hera, Jet, Orion, Gaea: 
 ```

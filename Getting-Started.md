@@ -137,4 +137,109 @@ For automatic resubmission of the workflow (every 3 minutes), the following line
 ```
 If you want to turn off the cron you can comment it out using a "#" at the beginning of the line.
 
+# 6. Plotting the output:
+The Python plotting scripts are located under ``ufs-srweather-app/regional_workflow/ush/Python`` directory. The ``plot_allvars.py`` script plots the output from a single run, while the ``plot_allvars_diff.py`` script plots the difference between two runs. If you are plotting the difference, the runs must be on the same domain and available for the same forecast hours.
+
+Generate the python plots:
+```
+   cd ufs-srweather-app/regional_workflow/ush/Python
+```
+
+The appropriate environment will need to be loaded to run the scripts, which require Python 3 with the pygrib and cartopy package. This Python environment has already been set up on Level 1 platforms, and can be activated in the following way (Note: if you are using the batch submission scripts the environments are set for you and you do not need set them on the command line prior to running the script - see further instructions below):
+
+On Cheyenne:
+```
+   ncar_pylib /glade/p/ral/jntp/UFS_SRW_app/ncar_pylib/python_graphics
+```
+
+On Hera and Jet, 
+```
+   module use -a /contrib/miniconda3/modulefiles
+   module load miniconda3
+   conda activate pygraf
+```
+
+On Orion:
+```
+   module use -a /apps/contrib/miniconda3-noaa-gsl/modulefiles
+   module load miniconda3
+   conda activate pygraf
+```
+
+On Gaea:
+```
+   module use -a /apps/contrib/miniconda3-noaa-gsl/modulefiles
+   module load miniconda3
+   conda activate pygraf
+```
+
+To run the Python plotting script for a single run, six command line arguments are required, including
+   1. Cycle date/time in YYYYMMDDHH format
+   2. Starting forecast hour in HHH format
+   3. Ending forecast hour in HHH format
+   4. Forecast hour increment in HHH format
+   5. EXPT_DIR: Experiment directory where post-processed data are found EXPT_DIR/YYYYMMDDHH/postprd
+   6. CARTOPY_DIR:  Base directory of cartopy shapefiles with a file structure of CARTOPY_DIR/shapefiles/natural_earth/cultural/*.shp
+
+An example for plotting output from the default config.sh settings (using the GFSv15p2 suite definition file) is as follows: 
+```
+python plot_allvars.py 2019061500 6 48 6 /path-to/expt_dirs/test_CONUS_25km_GFSv15p2 /path-to/NaturalEarth
+```
+
+The Cartopy shape files are available for use on on a number of Tier 1 platforms in the following locations:
+On Cheyenne:
+```
+/glade/p/ral/jntp/UFS_SRW_app/tools/NaturalEarth
+```
+
+On Hera:
+```
+/scratch2/NCEPDEV/fv3-cam/Chan-hoo.Jeon/tools/NaturalEarth
+```
+
+On Jet:
+	
+On Orion: 
+```
+/home/chjeon/tools/NaturalEarth
+```
+
+On Gaea:
+	
+If the Python scripts are being used to create plots of multiple forecast lead times and forecast variables, then they should be submitted through the batch system using one of the following scripts 
+
+On Hera, Jet, Orion, Gaea: 
+```
+    sbatch sq_job.sh
+```
+
+On Cheyenne:
+````
+    qsub qsub_job.sh
+```
+
+If the batch script is being used, multiple environment variables (HOMErrfs and EXPTDIR(#)) need to be set prior to submitting the script:
+For a single run:
+```
+    setenv HOMErrfs /path-to/ufs-srweather-app/regional_workflow or export HOMErrfs=/path-to/ufs-srweather-app/regional_workflow
+    setenv EXPTDIR /path-to/EXPTDIR or export EXPTDIR=/path-to/EXPTDIR
+```
+
+For differencing two runs:
+``` 
+    setenv HOMErrfs /path-to/ufs-srweather-app/regional_workflow or export HOMErrfs=/path-to/ufs-srweather-app/regional_workflow
+    setenv EXPTDIR1 /path-to/EXPTDIR1 or export EXPTDIR1=/path-to/EXPTDIR1
+    setenv EXPTDIR2 /path-to/EXPTDIR2 or export EXPTDIR2=/path-to/EXPTDIR2
+```
+
+In addition, the follow can be modified in the batch script depending on your needs (for example, if you want to plot hourly forecast hout frequency FCST_INC should be set to 1, or if you just want to plot a subset of your model output you can set the FCST_START/END/INC accordingly):
+```
+export CDATE=${DATE_FIRST_CYCL}${CYCL_HRS}
+export FCST_START=6
+export FCST_END=${FCST_LEN_HRS}
+export FCST_INC=6
+```
+The output files (.png format) will be located in the experiment directory (EXPT_DIR) under the ``YYYYMMDDHH/postprd`` directory.
+
+
 For more information see the [UFS Short-Range Weather App Users Guide](https://ufs-srweather-app.readthedocs.io/en/latest/).

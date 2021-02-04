@@ -199,6 +199,9 @@ On Hera:
 ```
 
 On Jet:
+```
+/lfs4/BMC/wrfruc/FV3-LAM/NaturalEarth
+```
 	
 On Orion: 
 ```

@@ -145,7 +145,7 @@ Generate the python plots:
    cd ufs-srweather-app/regional_workflow/ush/Python
 ```
 
-The appropriate environment will need to be loaded to run the scripts, which require Python 3 with the pygrib and cartopy package. This Python environment has already been set up on Level 1 platforms, and can be activated in the following way (Note: if you are using the batch submission scripts the environments are set for you and you do not need set them on the command line prior to running the script - see further instructions below):
+The appropriate environment will need to be loaded to run the scripts, which require Python 3 with the pygrib and cartopy packages. This Python environment has already been set up on Level 1 platforms, and can be activated in the following way (Note: if you are using the batch submission scripts the environments are set for you and you do not need to set them on the command line prior to running the script - see further instructions below):
 
 On Cheyenne:
 ```
@@ -239,7 +239,7 @@ For differencing two runs:
     setenv EXPTDIR2 /path-to/EXPTDIR2 or export EXPTDIR2=/path-to/EXPTDIR2
 ```
 
-In addition, the follow can be modified in the batch script depending on your needs (for example, if you want to plot hourly forecast output, FCST_INC should be set to 1; if you just want to plot a subset of your model output you can set the FCST_START/END/INC accordingly):
+In addition, the following variables can be modified in the batch script depending on your needs (for example, if you want to plot hourly forecast output, FCST_INC should be set to 1; if you just want to plot a subset of your model output you can set the FCST_START/END/INC accordingly):
 ```
 export CDATE=${DATE_FIRST_CYCL}${CYCL_HRS}
 export FCST_START=6

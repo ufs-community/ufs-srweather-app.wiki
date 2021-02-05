@@ -14,7 +14,7 @@
 
 **[[Developer Information]]**
 * [[Announcements|Developer Information#Announcements]]
-* [[All Releases: Release Notes and Known Bugs]]
+* [[Release Notes and Known Bugs]]
 
 **[[Stable Tag of Regional Workflow for EMC]]**
 

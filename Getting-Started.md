@@ -41,7 +41,7 @@ On Hera:
 
 On Jet: 
 ```
-/lfs4/BMC/wrfruc/FV3-LAM/model_data/
+/lfs4/BMC/wrfruc/FV3-LAM/model_data
 ```
 	
 On Orion:

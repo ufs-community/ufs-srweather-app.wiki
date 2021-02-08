@@ -133,6 +133,8 @@ Then generate the workflow:
 
 # 6. Run the workflow:
 
+If the Rocoto software is available on your platform, you can follow the steps in this section to run the workflow.  If Rocoto is not available, the workflow can be run using stand-alone scripts described [here](https://ufs-srweather-app.readthedocs.io/en/latest/SRWAppOverview.html#run-workflow-using-stand-alone-scripts).
+
 Go to the experiment directory
 ```
    cd $EXPTDIR

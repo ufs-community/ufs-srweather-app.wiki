@@ -56,7 +56,7 @@ EMC ftp site:
 https://ftp.emc.ncep.noaa.gov/EIB/UFS/SRW/v1p0/simple_test_case/gst_model_data.tar.gz 
 ```
 
-Once the data are staged, the path will need to be set in your ``config.sh`` as described below.
+Once the data are staged, the path will need to be set in your ``config.sh`` as described below in Section 5.
 
 # 3. Set up the build environment:
 
@@ -113,18 +113,7 @@ EXTRN_MDL_SOURCE_BASEDIR_LBCS="/path-to/model_data/FV3GFS"
 EXTRN_MDL_FILES_LBCS=( "gfs.atmf003.nemsio" "gfs.atmf006.nemsio" )	
 ```
 
-The path-to/model_data used for the initial and lateral boundary conditions (ICs/LBCs) for the GST case can be set to: 
-
-Cheyenne: 
-```
-/glade/p/ral/jntp/UFS_SRW_app/staged_extrn_mdl_files
-```
-
-Hera: 
-```
-/scratch2/BMC/det/UFS_SRW_app/v1p0/model_data
-```
-
+For pre-configured machines, see Section 2 (Prepare the build) for paths to where the path-to/model_data to access pre-staged IC/LBCs for the GST case can be set to.
 
 You will need to load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up, and can be activated in the following way: 
 

@@ -25,6 +25,38 @@ Once you have the prerequisite libraries built, the workflow must be able to fin
 ```
 source $WORK/NCEPLIBS-ufs-v1.1.0/bin/setenv_nceplibs.sh
 ```
+## Pre-staged raw initial conditions
+
+If you are on a pre-configured platform, there is an input data directory with sample initialization/lateral boundary condition (IC/LBC) data for one experiment (GST case) already prepared. The data can be found in the following locations on these machines:
+
+On Cheyenne:
+```
+/glade/p/ral/jntp/UFS_SRW_app/staged_extrn_mdl_files
+```
+
+On Hera:
+```
+/scratch2/BMC/det/UFS_SRW_app/v1p0/model_data
+```
+
+On Jet: 
+	
+On Orion:
+	
+On Gaea:
+	
+If you are not on a pre-configured platform, you can download the sample data file from one of two locations provided below.
+
+AWS S3 bucket:
+```
+https://ufs-data.s3.amazonaws.com/public_release/ufs-srweather-app-v1.0.0/ic/gst_model_data.tar 
+```
+EMC ftp site:
+```
+https://ftp.emc.ncep.noaa.gov/EIB/UFS/SRW/v1p0/simple_test_case/gst_model_data.tar.gz 
+```
+
+Once the data are staged, the path will need to be set in your ``config.sh`` as described below.
 
 # 3. Set up the build environment:
 

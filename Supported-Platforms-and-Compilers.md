@@ -12,7 +12,7 @@ Pre-configured platforms are platforms where all of the required libraries for b
 | Platform            | Compilers used          | NCEPLIBS(-external) installation | System Documentation                                                |
 |---------------------|-------------------------|----------------------------------|-----------------------------------|
 | Cheyenne            | Intel 19.1.1  | /glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v2.0.0/intel-19.1.1/mpt-2.19 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
-| Cheyenne            | GNU 9.1.0     | /glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v2.0.0/gnu-9.1.0/mpt-2.19    | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
+| Cheyenne            | GNU 10.1.0     | /glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v2.0.0/gnu-10.1.0/mpt-2.19    | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
 | Hera                | Intel 18.0.5.274  | /scratch1/BMC/gmtb/software/NCEPLIBS-ufs-v2.0.0/intel-18.0.5.274/impi-2018.0.4 | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
 | Jet (k-jet)         | Intel 18.0.5.274  | /lfs4/HFIP/hfv3gfs/software/NCEPLIBS-ufs-v2.0.0/intel-18.0.5.274/impi-2018.4.274 | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
 | Orion               | Intel 19.1.0.166  | /apps/contrib/NCEP/libs/NCEPLIBS-ufs-v2.0.0/intel-19.1.0.166/impi-2020.0.166          | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       

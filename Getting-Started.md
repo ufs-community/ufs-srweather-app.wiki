@@ -45,6 +45,9 @@ On Jet:
 ```
 	
 On Orion:
+```
+/work/noaa/fv3-cam/UFS_SRW_app/v1p0/model_data
+```
 	
 On Gaea:
 	

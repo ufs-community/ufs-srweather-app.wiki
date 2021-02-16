@@ -1,7 +1,7 @@
 # Welcome to the UFS Short-Range Weather Application wiki!
 
 **This repository and wiki is not yet ready for general community use.
-The first release of the application is expected later in 2020.**
+The first release of the application is expected in February 2021.**
 
 ### For a quick guide to building and running the Short-Range Weather Application, [see the Getting Started page](https://github.com/ufs-community/ufs-srweather-app/wiki/Getting-Started).
 

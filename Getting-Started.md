@@ -124,7 +124,7 @@ For pre-configured machines, see Section 2 (Prepare the build) for paths to wher
 You will need to load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up, and can be activated in the following way: 
 
 ```
-   source env/wflow_<platform>.env
+   source ufs-srweather-app/env/wflow_<platform>.env
 ```
 
 

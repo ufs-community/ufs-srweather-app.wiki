@@ -35,15 +35,18 @@ On limited-test platforms, the required libraries build and the model builds, bu
  
 | Platform                  | Compilers used                        |
 |---------------------------|---------------------------------------|
+| MacOS Mojave 10.14.6	    | GNU-9.2.0/10.2.0                      |
 | MacOS Mojave 10.14.6	    | clang-9.0.0+gfortran-9.2.0            |
 | MacOS Mojave 10.14.6	    | clang-10.0.0+gforrtran-10.2.0         |
-| MacOS Mojave 10.14.6	    | GNU-9.2.0/10.2.0                      |
+| MacOS Catalina 10.15.6    | GNU-10.2.0                            |
+| MacOS Catalina 10.15.6    | clang-9.0.0+gfortran-9.2.0            |
 | MacOS Catalina 10.15.6    | clang 10.0.0 + gfortran 10.2.0        |
-| MacOS Catalina 10.15.6    | gcc 10.2.0 + gfortran 10.2.0          |
-| MacOS Catalina 10.15.6    | GNU-10.2.0                      |
 | Redhat/CentOS Linux 8.2   | GNU 9.2.1                             |
 | Ubuntu Linux 20.04 LTS    | GNU 9.3.0                             |
 
 ## Support Level 4:  Build Only Platforms
 
 On build-only platforms, the required libraries and model build, but there has been no further testing.
+| Platform                  | Compilers used                        |
+|---------------------------|---------------------------------------|
+| Docker Container          | GNU 9.2.1                             |

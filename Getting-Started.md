@@ -66,7 +66,7 @@ Once the data are staged, the path will need to be set in your ``config.sh`` as 
 
 # 3. Set up the build environment:
 
-Instructions for loading the proper modules and/or setting the correct environment variables for can be found in the `env/` directory in files named build_\<platform>_\<compiler>.env. The commands in those files can be directly copy-pasted to the command line or the file can sourced. You may need to modify certain variables such as the path to NCEP libraries for your individual platform or the use of _setenv_ rather than _export_ depending on your environment:
+Instructions for loading the proper modules and/or setting the correct environment variables can be found in the `env/` directory in files named build_\<platform>_\<compiler>.env. The commands in those files can be directly copy-pasted to the command line or the file can sourced. You may need to modify certain variables such as the path to NCEP libraries for your individual platform or the use of _setenv_ rather than _export_ depending on your environment:
 
 ```
    $ ls -l env/

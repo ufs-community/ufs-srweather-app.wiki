@@ -33,17 +33,18 @@ Configurable platforms are platforms where all of the required libraries for bui
 
 On limited-test platforms, the required libraries build and the model builds, but only limited testing has been done with running the model.
  
-| Platform                  | Compilers used                        |
-|---------------------------|---------------------------------------|
-| MacOS Mojave 10.14.6	    | GNU-9.2.0/10.2.0                      |
-| MacOS Mojave 10.14.6	    | clang-9.0.0 + gfortran-9.2.0          |
-| MacOS Mojave 10.14.6	    | clang-10.0.0 + gfortran-10.2.0        |
-| MacOS Catalina 10.15.6    | clang-9.0.0 + gfortran-9.2.0          |
-| MacOS Catalina 10.15.6    | clang-10.0.0 + gfortran 10.2.0        |
-| MacOS Catalina 10.15.7    | GNU-9.3.0                             |
-| MacOS Catalina 10.15.7    | GNU-10.2.0                            |
-| Redhat/CentOS Linux 8.2   | GNU 9.2.1                             |
-| Ubuntu Linux 20.04 LTS    | GNU 9.3.0                             |
+| Platform                          | Compilers used                        |
+|-----------------------------------|---------------------------------------|
+| MacOS Mojave 10.14.6	            | GNU-9.2.0                             |
+| MacOS Mojave 10.14.6	            | clang-9.0.0 + gfortran-9.2.0          |
+| MacOS Catalina 10.15.7            | clang-10.0.0 + gfortran 10.2.0        |
+| MacOS Catalina 10.15.7            | GNU-9.3.0                             |
+| MacOS Catalina 10.15.7            | GNU-10.2.0                            |
+| Redhat Linux 8.2                  | GNU 9.2.1                             |
+| Ubuntu Linux 20.04 LTS            | GNU 9.3.0                             |
+| Ubuntu Linux 18.04 LTS (Docker)   | GNU 9.3.0                             |
+
+Amazon Machine Images (AMIs) to use on the Amazon Web Services (AWS) Cloud are available for Redhat Linux 8.2 (AMI Name/ID: ufs-srw-v1.0.0-redhat-8/ami-0a5dba7418caaf83b) and Ubuntu Linux 20.04 LTS (AMI Name/ID: ufs-srw-v1.0.0-ubuntu-20/ami-0d9b145c960ba83bb). These AMIs have been installed following the instructions in https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v2.0.0/doc/README_redhat_gnu.txt and https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v2.0.0/doc/README_ubuntu_gnu.txt, i.e. the user does not have to install the prerequisite libraries (NCEPLIBS-external, NCEPLIBS) or the Python environment to run the workflow or generate the graphics.
 
 ## Support Level 4:  Build Only Platforms
 

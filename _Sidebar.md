@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[[Announcements]]**
+
 **[[Creating a GitHub Account for Development Work|https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work]]**
 
 **[[Getting Started]]**<br>
@@ -12,8 +14,6 @@
 &nbsp;&nbsp;[[7. Plotting the output|Getting-Started#7-plotting-the-output]]<br>
 
 **[[Supported Platforms and Compilers|https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers]]**
-
-**[[Announcements]]**
 
 **[[Release Notes and Known Bugs]]**
 

@@ -52,6 +52,17 @@ On Orion:
 ```
 	
 On Gaea:
+
+
+On WCOSS Cray:
+```
+/gpfs/hps3/emc/meso/noscrub/UFS_SRW_App/model_data
+```
+
+On WCOSS Dell:
+```
+/gpfs/dell2/emc/modeling/noscrub/UFS_SRW_App/model_data
+```
 	
 If you are not on a pre-configured platform, you can download the sample data file from one of two locations provided below.
 

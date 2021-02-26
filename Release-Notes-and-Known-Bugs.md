@@ -1,6 +1,6 @@
 ## Date TBD: Short-Range Weather (SRW) Application 1.0 
 
-**Tag** ufs-v2.0.0
+**Tag** ufs-v1.0.0
 
 **Release Notes**
 

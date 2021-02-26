@@ -15,6 +15,8 @@ Then, check out the submodules for the SRW application.
 
 See this [link](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) to determine the level of support for your platform and compiler. You will need to know if your platform is pre-configured, configurable, limited-test, or build-only.
 
+If you are running on Stampeded, see the Getting Started instructions for that machine [here](https://github.com/ywangwof/ufs-srweather-app/wiki/Getting-Started-on-Stampede).
+
 ## Build Libraries (if not on a pre-configured platform)
 
 There are a number of prerequisite libraries that must be installed before building and running this application. If you are running on a pre-configured platform, those libraries are already installed on your system and this step may be skipped.

@@ -17,9 +17,9 @@
 
 **[[Release Notes and Known Bugs]]**
 
-**[[Stable Tag of Regional Workflow for EMC]]**
-
-**[[Getting Started on Stampede|https://github.com/ywangwof/ufs-srweather-app/wiki/Getting-Started-on-Stampede]]**
+**Other platform notes**<br>
+&nbsp;&nbsp;**[[Stable Tag of Regional Workflow for EMC]]**<br>
+&nbsp;&nbsp;**[[Getting Started on Stampede|https://github.com/ywangwof/ufs-srweather-app/wiki/Getting-Started-on-Stampede]]**
 
 ---
 **Wiki Links**

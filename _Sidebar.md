@@ -17,6 +17,8 @@
 
 **[[Release Notes and Known Bugs]]**
 
+**[[Graduate Student Test|https://ufscommunity.org/science/gst/]]**
+
 **Other platform notes**<br>
 &nbsp;&nbsp;[[Stable Tag of Regional Workflow for EMC]]<br>
 &nbsp;&nbsp;[[Getting Started on Stampede|https://github.com/ywangwof/ufs-srweather-app/wiki/Getting-Started-on-Stampede]]

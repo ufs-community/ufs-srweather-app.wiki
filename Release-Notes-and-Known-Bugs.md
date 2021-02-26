@@ -4,7 +4,7 @@
 
 **Release Notes**
 
-[A release description is provided here.](https://ufscommunity.org/news/)
+[A release description is provided here.](https://ufscommunity.org/news/srwa/)
 
 **Known Bugs**
 

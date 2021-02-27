@@ -50,9 +50,14 @@ On limited-test platforms, the required libraries build and the model builds, bu
 
 These AMIs have been installed following the instructions in https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v2.0.0/doc/README_redhat_gnu.txt and https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v2.0.0/doc/README_ubuntu_gnu.txt, i.e. the user does not have to install the prerequisite libraries (NCEPLIBS-external, NCEPLIBS) or the Python environment to run the workflow or generate the graphics. The AMIs are single-node configurations which allow the user to run experiments based on the instance type (in particular the available memory) chosen at launch time.
 
+For **macOS** users, example setup instructions are available here: https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v2.0.0/doc/README_macos_gccgfortran.txt (GNU gcc+gfortran), https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v2.0.0/doc/README_macos_clanggfortran.txt (LLVM clang + GNU gfortran).
+
+Detailed instructions on how to use the **Docker** container are provided in https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v2.0.0/doc/README_docker_gnu.md.
+
 ## Support Level 4:  Build Only Platforms
 
 On build-only platforms, the required libraries and model build, but there has been no further testing.
 | Platform                  | Compilers used                        |
 |---------------------------|---------------------------------------|
-| Docker Container          | GNU 9.2.1                             |
+|                           |                                       |
+

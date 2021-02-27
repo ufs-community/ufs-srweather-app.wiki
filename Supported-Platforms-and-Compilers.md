@@ -26,8 +26,10 @@ Configurable platforms are platforms where all of the required libraries for bui
 
 | Platform            | Compilers used          | System Documentation                                                |
 |---------------------|-------------------------|---------------------------------------------------------------------|
-| Stampede2           | Intel-18.0.2            | https://www.tacc.utexas.edu/systems/stampede2                       |                            
+| Stampede2           | Intel-18.0.2            | https://www.tacc.utexas.edu/systems/stampede2                       |
 | Odin                | Intel-19.0.5            |                                                                     |
+
+Special instructions are provided for Stampede2 at the following URL: https://github.com/ywangwof/ufs-srweather-app/wiki/Getting-Started-on-Stampede.
 
 ## Support Level 3:  Limited Test Platforms
 

@@ -9,7 +9,9 @@
 **Known Bugs**
 
 * Radiation wrapper
+  * A CCPP-physics submodule issue ([#565](https://github.com/NCAR/ccpp-physics/issues/565))
   * A unit conversion bug associated with the calculation of density impacts subsequent calculations of effective radius in Thompson MP that is used in RRTMG, impacting shortwave radiative fluxes.
+  * A bug fix has been tested in gfsv16_ccpp global experiments and RRFS experiments. The results show significant impacts on the SW radiative fluxes and subsequently temperature when Thompson MP is used.
 
 **Limitations / Disclaimers**
 

@@ -20,15 +20,42 @@
 
 * Script to generate workflow (generate_FV3LAM_wflow.sh)
   * The ability of this script to catch errors is limited. If errors go unnoticed, it is possible that subsequent tasks (e.g. make_grid) fail.
-    * Example: if the make_grid step fails with an error like
-> arcx, arcy   0.0000  0.0000<br\>
-> In bestesg_geo; a nonpositive domain parameter, garcx or garcy
-> STOP Failure flag returned from get_bestesg
-Inspect generate_FV3LAM_wflow.log for errors such as
-        .../constants.sh: line 8: bc: command not found
+    * Example: if the make_grid step fails with an error like  
+`arcx, arcy   0.0000  0.0000`  
+`In bestesg_geo; a nonpositive domain parameter, garcx or garcy`  
+`STOP Failure flag returned from get_bestesg`
+    * Inspect generate_FV3LAM_wflow.log for errors such as  
+`.../constants.sh: line 8: bc: command not found`
+
+* Removal of cron job on Cheyenne
+  * The automatic removal of the cron job (used to relaunch the workflow) fails on Cheyenne and it will need to be removed by hand when the cycle has completed.
+
+* On MacOS, stack limits may result in errors
+  * Users must remove stack limits when running on MacOS by using the command `ulimit -S -s unlimited`, otherwise there may be runtime errors. 
+  * These errors can manifest in multiple ways; one example is during the execution of the “orog” program:  
+`..`  
+`nx =          428`  
+`IM=           0  /= grid file nx/2=         214`  
+`Set IM =          214`  
+`JM=           0  /= grid file ny/2=         129`  
+`Set JM =          129`  
+`Command terminated abnormally.`  
+`      0.52 real         0.00 user         0.00 sys`  
+`ERROR:`  
+` From script:  "exregional_make_orog.sh"`  
+`...`
+  * Similarly, on Linux, users should set their stacksize to a large enough value (e.g. 65536, which corresponds to the macOS `ulimit -S -s unlimited` setting) or to “unlimited”:
+    * Bash: `ulimit -s unlimited`
+    * Tcsh: `stacksize unlimited`
+
+* Loading the Python conda environment on Hera and Jet
+  * C-shell users may encounter the following error when loading the Python conda environment on Hera and Jet:  
+`fi: Command not found`  
+  * Note that this does not impact the conda environment and Python plotting still succeeds
 
 **Limitations / Disclaimers**
 
-* The SRW application release at this time only supports horizontal grid resolutions of 3 and 12 km. Users wishing attempting to use finer grid resolutions ( < 3km ) should be aware that the topographic files will not support grid resolutions less than 3 km.  This limitation will hopefully be addressed in an upcoming release.
-
-* 
+* Noah-MP is an experimental land surface model that is still in relatively early stages of testing with the RRFS.
+* When changing the MPI decomposition (parameter layout = x,y in the model input namelist input.nml), results are bit-for-bit identical for the RRFS_v1alpha suite at all levels of optimization (production/reproducibility/debug flags). For the GFS v15.2 suite, results are bit-for-bit identical only when using reproducibility or debug flags.
+* Users may run into instabilities/warning messages during model integration, including near-CFL “Warn_K” messages, segmentation faults, and/or model failures with some model configurations.  These limitations are representative of the developmental state of the application. Potential fixes include Increasing the “n_split” namelist parameter to 5 or 6 or decreasing the “dt_atmos” mamelist parameter.
+* The SRW App cannot be run at resolutions lower than 3 km because the required topographic fix files for those resolutions are not available. 

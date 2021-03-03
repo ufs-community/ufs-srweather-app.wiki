@@ -8,6 +8,11 @@
 
 **Known Bugs**
 
+* Input source string
+  * The model code incorrectly ignores certain pre-processing fields available in the gfs_data.nc file unless the input source string written out by chgres_cube is set to be an FV3GFS Gaussian nemsio file.
+  * Temporary fix:
+    * For the release branch of UFS_UTILS, this source string is manually set to “FV3GFS GAUSSIAN NEMSIO FILE” regardless of input source (while unsatisfactory, this fix was deemed to be the best option to resolve this issue for the release).
+
 * Radiation wrapper
   * A CCPP-physics submodule issue ([#565](https://github.com/NCAR/ccpp-physics/issues/565))
   * A unit conversion bug associated with the calculation of density impacts subsequent calculations of effective radius in Thompson MP that is used in RRTMG, impacting shortwave radiative fluxes.

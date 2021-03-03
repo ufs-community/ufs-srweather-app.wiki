@@ -1,14 +1,14 @@
 # 1. Check out the code:
 
 ```
-   git clone -b release/public-v1 https://github.com/ufs-community/ufs-srweather-app.git
-   cd ufs-srweather-app
+git clone -b release/public-v1 https://github.com/ufs-community/ufs-srweather-app.git
+cd ufs-srweather-app
 ```
 
 Then, check out the submodules for the SRW application. 
 
 ```
-   ./manage_externals/checkout_externals
+./manage_externals/checkout_externals
 ```
 
 # 2. Prepare to Build
@@ -84,26 +84,26 @@ Once the data are staged, the path will need to be set in your ``config.sh`` as 
 Instructions for loading the proper modules and/or setting the correct environment variables can be found in the `env/` directory in files named build_\<platform>_\<compiler>.env. The commands in those files can be directly copy-pasted to the command line or the file can sourced. You may need to modify certain variables such as the path to NCEP libraries for your individual platform or the use of _setenv_ rather than _export_ depending on your environment:
 
 ```
-   $ ls -l env/
-   -rw-rw-r-- 1 user ral 466 Jan 21 08:41 build_cheyenne_intel.env
-   -rw-rw-r-- 1 user ral 461 Jan 21 08:41 build_hera_intel.env
-   -rw-rw-r-- 1 user ral 543 Jan 21 08:41 build_jet_intel.env
-   ...
+ ls -l env/
+-rw-rw-r-- 1 user ral 466 Jan 21 08:41 build_cheyenne_intel.env
+-rw-rw-r-- 1 user ral 461 Jan 21 08:41 build_hera_intel.env
+-rw-rw-r-- 1 user ral 543 Jan 21 08:41 build_jet_intel.env
+...
 ```
 
 
 # 4. Build the executables:
 
 ```
-   mkdir build
-   cd build
+mkdir build
+cd build
 ```
 
 Run cmake to set up the Makefile, then run make
 
 ```
-   cmake .. -DCMAKE_INSTALL_PREFIX=..
-   make -j4 >& build.out &
+cmake .. -DCMAKE_INSTALL_PREFIX=..
+make -j4 >& build.out &
 ```
 
 If this step is successful, there should be twelve executables in ``ufs-srweather-app/bin`` including an executable for the model ``NEMS.exe``.
@@ -112,8 +112,8 @@ If this step is successful, there should be twelve executables in ``ufs-srweathe
 # 5. Generate the workflow experiment:
 
 ```
-   cd ../regional_workflow/ush
-   cp config.community.sh config.sh
+cd ../regional_workflow/ush
+cp config.community.sh config.sh
 ```
   
 Edit ``config.sh`` to set the machine you are running on to ``MACHINE``, use an account you can charge for ``ACCOUNT``, and set the name of the experiment ``EXPT_SUBDIR``.  
@@ -139,14 +139,14 @@ For pre-configured machines, see Section 2 (Prepare the build) for paths to wher
 You will need to load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up on Level 1 platforms, and can be activated in the following way: 
 
 ```
-   source ufs-srweather-app/env/wflow_<platform>.env
+source ufs-srweather-app/env/wflow_<platform>.env
 ```
 
 
 Then generate the workflow:
    
 ```
-   ./generate_FV3LAM_wflow.sh
+./generate_FV3LAM_wflow.sh
 ```
 
 # 6. Run the workflow:
@@ -155,29 +155,29 @@ If the Rocoto software is available on your platform, you can follow the steps i
 
 Go to the experiment directory
 ```
-   cd $EXPTDIR
+cd $EXPTDIR
 ```
 And run the workflow using the script:
 ```
-   ./launch_FV3LAM_wflow.sh
+./launch_FV3LAM_wflow.sh
 ```
 
 Or manually calling Rocoto:
 ```
-   rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
+rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
 ```
 
 To check the progress of the workflow using Rocoto:
 ```
-   rocotostat -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
+rocotostat -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
 ```
 
 For automatic resubmission of the workflow (every 3 minutes), the following line can be added to the user's crontab (use "crontab -e" to edit the cron table):
 
 ```
-   */3 * * * * cd /glade/p/ral/jntp/$USER/expt_dirs/test_CONUS_25km_GFSv15p2 && /glade/p/ral/jntp/tools/rocoto/rocoto-1.3.1/bin/rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
+*/3 * * * * cd /glade/p/ral/jntp/$USER/expt_dirs/test_CONUS_25km_GFSv15p2 && /glade/p/ral/jntp/tools/rocoto/rocoto-1.3.1/bin/rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
 -or-
-   */3 * * * * cd /glade/p/ral/jntp/$USER/expt_dirs/test_CONUS_25km_GFSv15p2 && ./launch_FV3LAM_wflow.sh
+*/3 * * * * cd /glade/p/ral/jntp/$USER/expt_dirs/test_CONUS_25km_GFSv15p2 && ./launch_FV3LAM_wflow.sh
 ```
 If you want to turn off the cron you can comment it out using a "#" at the beginning of the line.
 
@@ -186,35 +186,35 @@ The Python plotting scripts are located under ``ufs-srweather-app/regional_workf
 
 Generate the python plots:
 ```
-   cd ufs-srweather-app/regional_workflow/ush/Python
+cd ufs-srweather-app/regional_workflow/ush/Python
 ```
 
 The appropriate environment will need to be loaded to run the scripts, which require Python 3 with the pygrib and cartopy packages. This Python environment has already been set up on Level 1 platforms, and can be activated in the following way (Note: if you are using the batch submission scripts the environments are set for you and you do not need to set them on the command line prior to running the script - see further instructions below):
 
 On Cheyenne:
 ```
-   ncar_pylib /glade/p/ral/jntp/UFS_SRW_app/ncar_pylib/python_graphics
+ncar_pylib /glade/p/ral/jntp/UFS_SRW_app/ncar_pylib/python_graphics
 ```
 
 On Hera and Jet, 
 ```
-   module use -a /contrib/miniconda3/modulefiles
-   module load miniconda3
-   conda activate pygraf
+module use -a /contrib/miniconda3/modulefiles
+module load miniconda3
+conda activate pygraf
 ```
 
 On Orion:
 ```
-   module use -a /apps/contrib/miniconda3-noaa-gsl/modulefiles
-   module load miniconda3
-   conda activate pygraf
+module use -a /apps/contrib/miniconda3-noaa-gsl/modulefiles
+module load miniconda3
+conda activate pygraf
 ```
 
 On Gaea:
 ```
-   module use -a /apps/contrib/miniconda3-noaa-gsl/modulefiles
-   module load miniconda3
-   conda activate pygraf
+module use -a /apps/contrib/miniconda3-noaa-gsl/modulefiles
+module load miniconda3
+conda activate pygraf
 ```
 
 To run the Python plotting script for a single run, six command line arguments are required, including
@@ -261,26 +261,26 @@ If the Python scripts are being used to create plots of multiple forecast lead t
 
 On Hera, Jet, Orion, Gaea: 
 ```
-    sbatch sq_job.sh
+sbatch sq_job.sh
 ```
 
 On Cheyenne:
 ```
-    qsub qsub_job.sh
+qsub qsub_job.sh
 ```
 
 If the batch script is being used, multiple environment variables (HOMErrfs and EXPTDIR(#)) need to be set prior to submitting the script:
 For a single run:
 ```
-    setenv HOMErrfs /path-to/ufs-srweather-app/regional_workflow or export HOMErrfs=/path-to/ufs-srweather-app/regional_workflow
-    setenv EXPTDIR /path-to/EXPTDIR or export EXPTDIR=/path-to/EXPTDIR
+setenv HOMErrfs /path-to/ufs-srweather-app/regional_workflow or export HOMErrfs=/path-to/ufs-srweather-app/regional_workflow
+setenv EXPTDIR /path-to/EXPTDIR or export EXPTDIR=/path-to/EXPTDIR
 ```
 
 For differencing two runs:
 ``` 
-    setenv HOMErrfs /path-to/ufs-srweather-app/regional_workflow or export HOMErrfs=/path-to/ufs-srweather-app/regional_workflow
-    setenv EXPTDIR1 /path-to/EXPTDIR1 or export EXPTDIR1=/path-to/EXPTDIR1
-    setenv EXPTDIR2 /path-to/EXPTDIR2 or export EXPTDIR2=/path-to/EXPTDIR2
+setenv HOMErrfs /path-to/ufs-srweather-app/regional_workflow or export HOMErrfs=/path-to/ufs-srweather-app/regional_workflow
+setenv EXPTDIR1 /path-to/EXPTDIR1 or export EXPTDIR1=/path-to/EXPTDIR1
+setenv EXPTDIR2 /path-to/EXPTDIR2 or export EXPTDIR2=/path-to/EXPTDIR2
 ```
 
 In addition, the following variables can be modified in the batch script depending on your needs (for example, if you want to plot hourly forecast output, FCST_INC should be set to 1; if you just want to plot a subset of your model output you can set the FCST_START/END/INC accordingly):

@@ -30,7 +30,7 @@
 * Removal of cron job on Cheyenne
   * The automatic removal of the cron job (used to relaunch the workflow) fails on Cheyenne and it will need to be removed by hand when the cycle has completed.
 
-* On MacOS, stack limits may result in errors
+* On some MacOS and Linux platforms, stack limits may result in errors
   * Users must remove stack limits when running on MacOS by using the command `ulimit -S -s unlimited`, otherwise there may be runtime errors. 
   * These errors can manifest in multiple ways; one example is during the execution of the “orog” program:  
 `..`  

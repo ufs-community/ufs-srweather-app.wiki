@@ -21,10 +21,10 @@
 * Script to generate workflow (generate_FV3LAM_wflow.sh)
   * The ability of this script to catch errors is limited. If errors go unnoticed, it is possible that subsequent tasks (e.g. make_grid) fail.
     * Example: if the make_grid step fails with an error like
-        arcx, arcy   0.0000  0.0000
-        In bestesg_geo; a nonpositive domain parameter, garcx or garcy
-        STOP Failure flag returned from get_bestesg
-      Inspect generate_FV3LAM_wflow.log for errors such as
+> arcx, arcy   0.0000  0.0000
+> In bestesg_geo; a nonpositive domain parameter, garcx or garcy
+> STOP Failure flag returned from get_bestesg
+Inspect generate_FV3LAM_wflow.log for errors such as
         .../constants.sh: line 8: bc: command not found
 
 **Limitations / Disclaimers**

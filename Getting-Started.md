@@ -53,7 +53,7 @@ On Orion:
 	
 On Gaea:
 ```
-
+/lustre/f2/pdata/esrl/gsd/ufs/ufs-srw-release-v1.0.0/staged_extrn_mdl_files
 ```
 
 On WCOSS Cray:
@@ -249,7 +249,7 @@ On Jet:
 	
 On Orion: 
 ```
-/home/chjeon/tools/NaturalEarth
+/work/noaa/gsd-fv3-dev/UFS_SRW_App/v1p0/fix_files/NaturalEarth
 ```
 
 On Gaea:

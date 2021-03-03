@@ -10,7 +10,7 @@
 
 * 
 
-** Known Limitations **
+**Known Limitations / Disclaimers**
 
 * The SRW application release at this time only supports horizontal grid resolutions of 3 and 12 km. Users wishing attempting to use finer grid resolutions ( < 3km ) should be aware that the topographic files will not support grid resolutions less than 3 km.  This limitation will hopefully be addressed in an upcoming release.
 

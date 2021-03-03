@@ -53,6 +53,10 @@
 `fi: Command not found`  
   * Note that this does not impact the conda environment and Python plotting still succeeds
 
+* MYNN diagnostic output
+  * A reported bug related to setting the bl_mynn_tkebudget control variable in GFS_typedefs.F90. In particular, the bl_mynn_tkebudget variable is not read in via namelist nor set. This should only affect diagnostic output of the MYNN PBL scheme. See this [issue](https://github.com/NOAA-EMC/fv3atm/issues/251) for more details.
+
+
 **Limitations / Disclaimers**
 
 * Noah-MP is an experimental land surface model that is still in relatively early stages of testing with the RRFS.

@@ -7,7 +7,14 @@ This repository contains the model code and external links needed to build the U
 This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-srweather-app/wiki/Getting-Started) section that leads you through quick examples. It also includes a [Graduate Student Test (GST)](https://ufscommunity.org/science/gst/) based on those examples. The Graduate Student Test is a way for students, postdocs and others to provide feedback on the usability of the code by running through a series of experiments and then filling out a questionnaire about the experience.
 
 ## Documentation and User Support
-A UFS Short-Range Weather Application Users Guide for v1.0.0 is available [here](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0), which has detailed information, including links to scientific descriptions of the code and more thorough technical instructions.
+The UFS Short-Range Weather Application Users Guide has more comprehensive information than this wiki, including links to scientific descriptions of the code and more thorough technical instructions.
+
+Depending on what you are doing, you may need different versions of the Users Guide:
+
+| Version | Description |
+| :---    | :--- |
+| [Tag ufs-v1.0.0](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0) | Documentation for the most recent release and the version currently used in the [Getting Started](https://github.com/ufs-community/ufs-srweather-app/wiki/Getting-Started) section. |
+| [Latest](https://ufs-srweather-app.readthedocs.io/en/latest) | Documentation for the head of the development. This may have gaps and errors. |
 
 You can also get expert help through a community forum.
 

@@ -9,7 +9,7 @@
 **Known Bugs**
 
 * Radiation wrapper
-> A unit conversion bug associated with the calculation of density impacts subsequent calculations of effective radius in Thompson MP that is used in RRTMG, impacting shortwave radiative fluxes.
+* * A unit conversion bug associated with the calculation of density impacts subsequent calculations of effective radius in Thompson MP that is used in RRTMG, impacting shortwave radiative fluxes.
 
 **Limitations / Disclaimers**
 

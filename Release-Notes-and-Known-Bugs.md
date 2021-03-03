@@ -1,4 +1,4 @@
-## 4 March 2021: Short-Range Weather (SRW) Application 1.0.0 
+## 4 March 2021: Short-Range Weather (SRW) Application v1.0.0 
 
 **Tag** ufs-v1.0.0
 
@@ -11,7 +11,7 @@
 * Input source string
   * The model code incorrectly ignores certain pre-processing fields available in the gfs_data.nc file unless the input source string written out by chgres_cube is set to be an FV3GFS Gaussian nemsio file.
   * Temporary fix:
-    * For the release branch of UFS_UTILS, this source string is manually set to “FV3GFS GAUSSIAN NEMSIO FILE” regardless of input source (while unsatisfactory, this fix was deemed to be the best option to resolve this issue for the release).
+    * This string can be manually set to “FV3GFS GAUSSIAN NEMSIO FILE” for all input sources (while unsatisfactory, this fix was deemed to be the best option to resolve this issue for the release).  These changes can be made in the write_data.F90 file near line 1317.
 
 * Radiation wrapper
   * A CCPP-physics submodule issue ([#565](https://github.com/NCAR/ccpp-physics/issues/565))

@@ -335,7 +335,7 @@ python plot_allvars.py 2019061500 6 48 6 /path-to/expt_dirs/test_CONUS_25km_GFSv
 
 The output files (in .png format) will be located in the directory ``EXPTDIR/CDATE/postprd``, where in this case ``EXPTDIR`` is /path-to/expt_dirs/test_CONUS_25km_GFSv15p2 and ``CDATE`` is 2019061500.
 
-To generate difference plots, the plot_allvars_diff.py script must be called with the following seven command line arguments:
+To generate difference plots, the ``plot_allvars_diff.py`` script must be called with the following seven command line arguments:
    1. Cycle date/time (CDATE) in YYYYMMDDHH format
    2. Starting forecast hour
    3. Ending forecast hour

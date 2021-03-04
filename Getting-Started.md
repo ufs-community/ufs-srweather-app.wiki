@@ -193,6 +193,7 @@ The appropriate environment will need to be loaded to run the scripts, which req
 
 On Cheyenne:
 ```
+module load ncarenv
 ncar_pylib /glade/p/ral/jntp/UFS_SRW_app/ncar_pylib/python_graphics
 ```
 
@@ -212,9 +213,8 @@ conda activate pygraf
 
 On Gaea:
 ```
-module use -a /apps/contrib/miniconda3-noaa-gsl/modulefiles
-module load miniconda3
-conda activate pygraf
+module use /lustre/f2/pdata/esrl/gsd/contrib/modulefiles
+module load miniconda3/4.8.3-regional-workflow
 ```
 
 To run the Python plotting script for a single run, six command line arguments are required, including

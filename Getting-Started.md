@@ -260,7 +260,7 @@ Generate the python plots:
 cd ufs-srweather-app/regional_workflow/ush/Python
 ```
 
-The appropriate environment will need to be loaded to run the scripts, which require Python 3 with the pygrib and cartopy packages. This Python environment has already been set up on Level 1 platforms, and can be activated in the following way (Note: if you are using the batch submission scripts the environments are set for you and you do not need to set them on the command line prior to running the script - see further instructions below):
+The appropriate environment must be loaded to run the scripts, which require Python 3 with the ``scipy``, ``matplotlib``, ``pygrib``, ``cartopy``, and ``pillow`` packages. This Python environment has already been set up on Level 1 platforms and can be activated as follows (Note: if you are using the batch submission scripts the environments are set for you and you do not need to set them on the command line prior to running the script - see further instructions below):
 
 On Cheyenne:
 ```
@@ -288,6 +288,38 @@ module use /lustre/f2/pdata/esrl/gsd/contrib/modulefiles
 module load miniconda3/4.8.3-regional-workflow
 ```
 
+The Cartopy shape files are available on a number of Level 1 platforms in the following locations:
+
+On Cheyenne:
+
+```
+/glade/p/ral/jntp/UFS_SRW_app/tools/NaturalEarth
+```
+
+On Hera:
+
+```
+/scratch2/BMC/det/UFS_SRW_app/v1p0/fix_files/NaturalEarth
+```
+
+On Jet:
+
+```
+/lfs4/BMC/wrfruc/FV3-LAM/NaturalEarth
+```
+
+On Orion:
+
+```
+/work/noaa/gsd-fv3-dev/UFS_SRW_App/v1p0/fix_files/NaturalEarth
+```
+
+On Gaea:
+
+```
+/lustre/f2/pdata/esrl/gsd/ufs/NaturalEarth
+```
+
 To run the Python plotting script for a single run, six command line arguments are required, including
    1. Cycle date/time in YYYYMMDDHH format
    2. Starting forecast hour in HHH format
@@ -296,71 +328,73 @@ To run the Python plotting script for a single run, six command line arguments a
    5. EXPT_DIR: Experiment directory where post-processed data are found EXPT_DIR/YYYYMMDDHH/postprd
    6. CARTOPY_DIR:  Base directory of cartopy shapefiles with a file structure of CARTOPY_DIR/shapefiles/natural_earth/cultural/*.shp
 
-An example for plotting output from the default config.sh settings (using the GFSv15p2 suite definition file) is as follows: 
+An example of plotting output from a cycle generated using the sample experiment/workflow configuration in the ``config.community.sh`` script (which uses the GFSv15p2 suite definition file) is as follows:
 ```
 python plot_allvars.py 2019061500 6 48 6 /path-to/expt_dirs/test_CONUS_25km_GFSv15p2 /path-to/NaturalEarth
 ```
 
-The Cartopy shape files are available for use on on a number of Tier 1 platforms in the following locations:
+The output files (in .png format) will be located in the directory ``EXPTDIR/CDATE/postprd``, where in this case ``EXPTDIR`` is /path-to/expt_dirs/test_CONUS_25km_GFSv15p2 and ``CDATE`` is 2019061500.
 
-On Cheyenne:
-```
-/glade/p/ral/jntp/UFS_SRW_app/tools/NaturalEarth
-```
+To generate difference plots, the plot_allvars_diff.py script must be called with the following seven command line arguments:
+   1. Cycle date/time (CDATE) in YYYYMMDDHH format
+   2. Starting forecast hour
+   3. Ending forecast hour
+   4. Forecast hour increment
+   5. The top level of the first experiment directory EXPTDIR1 containing the first set of post-processed data. The script will look for the data files in the directory EXPTDIR1/CDATE/postprd.
+   6. The top level of the first experiment directory EXPTDIR2 containing the second set of post-processed data. The script will look for the data files in the directory EXPTDIR2/CDATE/postprd.
+   7. The base directory CARTOPY_DIR of the cartopy shapefiles. The script will look for the shape files (*.shp) in the directory CARTOPY_DIR/shapefiles/natural_earth/cultural.
 
-On Hera:
-```
-/scratch2/BMC/det/UFS_SRW_app/v1p0/fix_files/NaturalEarth
-```
+An example of plotting differences from two experiments for the same date and predefined domain where one uses the “FV3_GFS_v15p2” suite definition file (SDF) and one using the “FV3_RRFS_v1alpha” SDF is as follows:
 
-On Jet:
 ```
-/lfs4/BMC/wrfruc/FV3-LAM/NaturalEarth
-```
-	
-On Orion: 
-```
-/work/noaa/gsd-fv3-dev/UFS_SRW_App/v1p0/fix_files/NaturalEarth
+python plot_allvars_diff.py 2019061518 6 18 3 /path-to/expt_dirs1/test_CONUS_3km_GFSv15p2 /path-to/expt_dirs2/test_CONUS_3km_RRFSv1alpha /path-to/NaturalEarth
 ```
 
-On Gaea:
-```
-/lustre/f2/pdata/esrl/gsd/ufs/NaturalEarth
-```
-	
-If the Python scripts are being used to create plots of multiple forecast lead times and forecast variables, then they should be submitted through the batch system using one of the following scripts. 
+In this case, the output png files will be located in the directory ``EXPTDIR1/CDATE/postprd``.
 
-On Hera, Jet, Orion, and Gaea: 
-```
-sbatch sq_job.sh
-```
+If the Python scripts are being used to create plots of multiple forecast lead times and forecast variables, then you may need to submit them to the batch system. Example scripts are provided called sq_job.sh and sq_job_diff.sh for use on a platform such as Hera that uses the Slurm job scheduler or qsub_job.sh and qsub_job_diff.sh for use on a platform such as Cheyenne that uses PBS as the job scheduler.
 
-On Cheyenne:
-```
-qsub qsub_job.sh
-```
+At a minimum, the account should be set appropriately prior to job submission:
 
-If the batch script is being used, multiple environment variables (HOMErrfs and EXPTDIR(#)) need to be set prior to submitting the script:
-For a single run:
+```
+#SBATCH --account=an_account
+``` 
+
+Depending on the platform you are running on, you may also need to adjust the settings to use the correct Python environment and path to the shape files.
+
+When using these batch scripts, several environment variables must be set prior to submission. If plotting output from a single cycle, the variables to set are ``HOMErrfs`` and ``EXPTDIR``. In this case, if the user’s login shell is csh/tcsh, these variables can be set as follows:
+
 ```
 setenv HOMErrfs /path-to/ufs-srweather-app/regional_workflow or export HOMErrfs=/path-to/ufs-srweather-app/regional_workflow
 setenv EXPTDIR /path-to/EXPTDIR or export EXPTDIR=/path-to/EXPTDIR
 ```
 
-For differencing two runs:
+If plotting the difference between the same cycle from two different experiments, the variables to set are ``HOMErrfs``, ``EXPTDIR1``, and ``EXPTDIR2``. In this case, if the user’s login shell is csh/tcsh, these variables can be set as follows:
+
 ``` 
 setenv HOMErrfs /path-to/ufs-srweather-app/regional_workflow or export HOMErrfs=/path-to/ufs-srweather-app/regional_workflow
 setenv EXPTDIR1 /path-to/EXPTDIR1 or export EXPTDIR1=/path-to/EXPTDIR1
 setenv EXPTDIR2 /path-to/EXPTDIR2 or export EXPTDIR2=/path-to/EXPTDIR2
 ```
 
-In addition, the following variables can be modified in the batch script depending on your needs (for example, if you want to plot hourly forecast output, FCST_INC should be set to 1; if you just want to plot a subset of your model output you can set the FCST_START/END/INC accordingly):
+In addition, the variables CDATE, FCST_START, FCST_END, and FCST_INC in the batch scripts can be modified depending on the user’s needs. 
 ```
 export CDATE=${DATE_FIRST_CYCL}${CYCL_HRS}
 export FCST_START=6
 export FCST_END=${FCST_LEN_HRS}
 export FCST_INC=6
 ```
-The output files (.png format) will be located in the experiment directory (EXPT_DIR) under the ``YYYYMMDDHH/postprd`` directory.
+
+The scripts must be submitted using the command appropriate for the job scheduler used on your platform. For example, on Hera, ``sq_job.sh`` can be submitted as follows:
+
+```
+sbatch sq_job.sh
+```
+
+On Cheyenne, ``qsub_job.sh`` can be submitted as follows:
+```
+qsub qsub_job.sh
+```
+The output png files will be located in the experiment directory ``EXPTDIR/CDATE/postprd``.
 
 For more detailed information on the application, see the [UFS Short-Range Weather App Users Guide](https://ufs-srweather-app.readthedocs.io/en/latest/).

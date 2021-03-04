@@ -239,7 +239,7 @@ On Cheyenne:
 
 On Hera:
 ```
-/scratch2/NCEPDEV/fv3-cam/Chan-hoo.Jeon/tools/NaturalEarth
+/scratch2/BMC/det/UFS_SRW_app/v1p0/fix_files/NaturalEarth
 ```
 
 On Jet:
@@ -291,6 +291,5 @@ export FCST_END=${FCST_LEN_HRS}
 export FCST_INC=6
 ```
 The output files (.png format) will be located in the experiment directory (EXPT_DIR) under the ``YYYYMMDDHH/postprd`` directory.
-
 
 For more detailed information on the application, see the [UFS Short-Range Weather App Users Guide](https://ufs-srweather-app.readthedocs.io/en/latest/).

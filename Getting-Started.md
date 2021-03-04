@@ -172,7 +172,7 @@ To check the progress of the workflow using Rocoto:
 rocotostat -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10
 ```
 
-For automatic resubmission of the workflow (every 3 minutes), the following line can be added to the user's crontab (use "crontab -e" to edit the cron table). The following is an example for how to set the cron table on Cheyenne:
+For automatic re-submission of the workflow (every 3 minutes), the following line can be added to the user's crontab (use "crontab -e" to edit the cron table; examples are for Cheyenne):
 
 ```
 */3 * * * * cd /glade/p/ral/jntp/$USER/expt_dirs/test_CONUS_25km_GFSv15p2 && /glade/p/ral/jntp/tools/rocoto/rocoto-1.3.1/bin/rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -v 10

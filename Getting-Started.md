@@ -259,7 +259,7 @@ On Gaea:
 	
 If the Python scripts are being used to create plots of multiple forecast lead times and forecast variables, then they should be submitted through the batch system using one of the following scripts. 
 
-On Hera, Jet, Orion, Gaea: 
+On Hera, Jet, Orion, and Gaea: 
 ```
 sbatch sq_job.sh
 ```

@@ -321,12 +321,12 @@ On Gaea:
 ```
 
 To run the Python plotting script for a single run, six command line arguments are required, including
-   1. Cycle date/time in YYYYMMDDHH format
-   2. Starting forecast hour in HHH format
-   3. Ending forecast hour in HHH format
-   4. Forecast hour increment in HHH format
-   5. EXPT_DIR: Experiment directory where post-processed data are found EXPT_DIR/YYYYMMDDHH/postprd
-   6. CARTOPY_DIR:  Base directory of cartopy shapefiles with a file structure of CARTOPY_DIR/shapefiles/natural_earth/cultural/*.shp
+   1. Cycle date/time (``CDATE``) in YYYYMMDDHH format
+   2. Starting forecast hour
+   3. Ending forecast hour
+   4. Forecast hour increment
+   5. The top level of the experiment directory ``EXPTDIR`` containing the post-processed data. The script will look for the data files in the directory ``EXPTDIR/CDATE/postprd``.
+   6. The base directory ``CARTOPY_DIR`` of the cartopy shapefiles. The script will look for the shape files (*.shp) in the directory ``CARTOPY_DIR/shapefiles/natural_earth/cultural``
 
 An example of plotting output from a cycle generated using the sample experiment/workflow configuration in the ``config.community.sh`` script (which uses the GFSv15p2 suite definition file) is as follows:
 ```
@@ -336,13 +336,13 @@ python plot_allvars.py 2019061500 6 48 6 /path-to/expt_dirs/test_CONUS_25km_GFSv
 The output files (in .png format) will be located in the directory ``EXPTDIR/CDATE/postprd``, where in this case ``EXPTDIR`` is /path-to/expt_dirs/test_CONUS_25km_GFSv15p2 and ``CDATE`` is 2019061500.
 
 To generate difference plots, the ``plot_allvars_diff.py`` script must be called with the following seven command line arguments:
-   1. Cycle date/time (CDATE) in YYYYMMDDHH format
+   1. Cycle date/time (``CDATE``) in YYYYMMDDHH format
    2. Starting forecast hour
    3. Ending forecast hour
    4. Forecast hour increment
-   5. The top level of the first experiment directory EXPTDIR1 containing the first set of post-processed data. The script will look for the data files in the directory EXPTDIR1/CDATE/postprd.
-   6. The top level of the first experiment directory EXPTDIR2 containing the second set of post-processed data. The script will look for the data files in the directory EXPTDIR2/CDATE/postprd.
-   7. The base directory CARTOPY_DIR of the cartopy shapefiles. The script will look for the shape files (*.shp) in the directory CARTOPY_DIR/shapefiles/natural_earth/cultural.
+   5. The top level of the first experiment directory ``EXPTDIR1`` containing the first set of post-processed data. The script will look for the data files in the directory ``EXPTDIR1/CDATE/postprd``.
+   6. The top level of the first experiment directory ``EXPTDIR2`` containing the second set of post-processed data. The script will look for the data files in the directory ``EXPTDIR2/CDATE/postprd``.
+   7. The base directory ``CARTOPY_DIR`` of the cartopy shapefiles. The script will look for the shape files (*.shp) in the directory ``CARTOPY_DIR/shapefiles/natural_earth/cultural``
 
 An example of plotting differences from two experiments for the same date and predefined domain where one uses the “FV3_GFS_v15p2” suite definition file (SDF) and one using the “FV3_RRFS_v1alpha” SDF is as follows:
 
@@ -352,7 +352,7 @@ python plot_allvars_diff.py 2019061518 6 18 3 /path-to/expt_dirs1/test_CONUS_3km
 
 In this case, the output png files will be located in the directory ``EXPTDIR1/CDATE/postprd``.
 
-If the Python scripts are being used to create plots of multiple forecast lead times and forecast variables, then you may need to submit them to the batch system. Example scripts are provided called sq_job.sh and sq_job_diff.sh for use on a platform such as Hera that uses the Slurm job scheduler or qsub_job.sh and qsub_job_diff.sh for use on a platform such as Cheyenne that uses PBS as the job scheduler.
+If the Python scripts are being used to create plots of multiple forecast lead times and forecast variables, then you may need to submit them to the batch system. Example scripts are provided called ``sq_job.sh`` and ``sq_job_diff.sh`` for use on a platform such as Hera that uses the Slurm job scheduler or ``qsub_job.sh`` and ``qsub_job_diff.sh`` for use on a platform such as Cheyenne that uses PBS as the job scheduler.
 
 At a minimum, the account should be set appropriately prior to job submission:
 

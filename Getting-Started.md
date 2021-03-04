@@ -58,15 +58,16 @@ On Gaea:
 /lustre/f2/pdata/esrl/gsd/ufs/ufs-srw-release-v1.0.0/staged_extrn_mdl_files
 ```
 
-On WCOSS Cray:
+On WCOSS_DELL_P3:
+```
+/gpfs/dell2/emc/modeling/noscrub/UFS_SRW_App/model_data
+```
+
+On WCOSS_CRAY:
 ```
 /gpfs/hps3/emc/meso/noscrub/UFS_SRW_App/model_data
 ```
 
-On WCOSS Dell:
-```
-/gpfs/dell2/emc/modeling/noscrub/UFS_SRW_App/model_data
-```
 	
 If you are not on a pre-configured platform, you can download the sample data file from one of two locations provided below.
 

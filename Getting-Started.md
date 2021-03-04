@@ -229,7 +229,7 @@ module use /gpfs/dell3/usrx/local/dev/emc_rocoto/modulefiles/
 module load ruby/2.5.1 rocoto/1.2.4
 ```
 
-For WCOSS_DELL_P3:
+For WCOSS_CRAY:
 
 ```
 module purge

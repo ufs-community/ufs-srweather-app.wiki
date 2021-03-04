@@ -179,7 +179,7 @@ For automatic re-submission of the workflow (every 3 minutes), the following lin
 -or-
 */3 * * * * cd /glade/p/ral/jntp/$USER/expt_dirs/test_CONUS_25km_GFSv15p2 && ./launch_FV3LAM_wflow.sh
 ```
-If you want to turn off the cron you can comment it out using a "#" at the beginning of the line.
+If you want to turn off entries in the crontab, you can comment them out using a "#" at the beginning of each line.
 
 # 7. Plotting the output:
 The Python plotting scripts are located under ``ufs-srweather-app/regional_workflow/ush/Python`` directory. The ``plot_allvars.py`` script plots the output from a single run, while the ``plot_allvars_diff.py`` script plots the difference between two runs. If you are plotting the difference, the runs must be on the same domain and available for the same forecast hours.

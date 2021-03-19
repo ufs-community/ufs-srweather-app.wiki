@@ -17,6 +17,10 @@
 
 **[[Release Notes and Known Bugs]]**
 
+**[[SRW App Users' Guide]]**<br>
+&nbsp;&nbsp;[[latest|https://ufs-srweather-app.readthedocs.io/en/latest/]]<br>
+&nbsp;&nbsp;[[release v1.0.0|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0/]]<br>
+
 **[[Graduate Student Test|https://ufscommunity.org/science/gst/]]**
 
 **Other platform notes**<br>

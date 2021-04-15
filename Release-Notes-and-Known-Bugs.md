@@ -13,6 +13,12 @@
   * Temporary fix:
     * This string can be manually set to “FV3GFS GAUSSIAN NEMSIO FILE” for all input sources (while unsatisfactory, this fix was deemed to be the best option to resolve this issue for the release).  These changes can be made in the chgres_cube "write_data.F90" routine near line 1317.
 
+* Reading ice mixing ratio from wrfprs HRRR input files
+  * chgres_cube does not read in ice mixing ratio (ice_wat) from wrfprs HRRR files because it does not search for the correct grib2 variable code
+  * Temporary fix:
+    * One option is use HRRR wrfnat files instead. Ice mixing ratio is properly read from these files.
+    * Code can be modified by changing the string "_1_84" to "_1_82" on lines 2609 and 2619 of UFS_UTILS/sorc/chgres_cube.fd/input_data.F90. 
+
 * Radiation wrapper
   * A CCPP-physics submodule issue ([#565](https://github.com/NCAR/ccpp-physics/issues/565))
   * A unit conversion bug associated with the calculation of density impacts subsequent calculations of effective radius in Thompson MP that is used in RRTMG, impacting shortwave radiative fluxes.

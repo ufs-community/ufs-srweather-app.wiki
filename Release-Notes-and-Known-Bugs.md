@@ -16,7 +16,7 @@
 * Reading ice mixing ratio from wrfprs HRRR input files
   * chgres_cube does not read in ice mixing ratio (ice_wat) from wrfprs HRRR files because it does not search for the correct grib2 variable code
   * Temporary fix:
-    * One option is use HRRR wrfnat files instead. Ice mixing ratio is properly read from these files.
+    * One option is to use HRRR wrfnat files instead. Ice mixing ratio is properly read from these files.
     * Code can be modified by changing the string "_1_84" to "_1_82" on lines 2609 and 2619 of UFS_UTILS/sorc/chgres_cube.fd/input_data.F90. 
 
 * Radiation wrapper

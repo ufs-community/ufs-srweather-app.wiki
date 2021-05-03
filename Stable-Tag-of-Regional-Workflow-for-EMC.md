@@ -10,7 +10,7 @@
 ```
    vim Externals.cfg
 ```
-   - Hashes of the external components (as of 05/02/2021):
+   - Hashes of the external components (as of 05/03/2021):
 
         | Component   |  Hash        |
         | ----------- | ------------ |

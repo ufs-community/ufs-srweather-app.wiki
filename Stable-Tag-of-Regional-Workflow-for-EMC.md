@@ -31,7 +31,7 @@
    source env/build_[machine]_[compiler].env
 ```
 
-where `[machine]` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`, and `[compiler]` is `intel`.
+where `[machine]` is `hera`, `wcoss_dell_p3`, `wcoss_cray`, or `orion`, and `[compiler]` is `intel`.
 
 
 5. Build the executables:
@@ -48,15 +48,20 @@ where `[machine]` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`, and `[compiler]` 
    cd ../regional_workflow/ush
    cp config.community.sh config.sh (or, cp config.nco.sh config.sh)
 ```
-Edit `config.sh` as needed. Note that the link to sample scripts can be found in References at the end of this page.
+Edit `config.sh` as needed. 
 
+> Sample scripts for verification runs:
+- Hera: https://github.com/chan-hoo/regional_workflow_config/blob/main/hera/config_community_conus25_metplus_staged.sh
+- WCOSS Dell:https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_dell/config_community_conus25_metplus_staged.sh
+- WCOSS Cray:https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_cray/config_community_conus25_metplus_staged.sh
+- Orion:
 
 7. Load the python environment for the workflow:
 ```
    source ../../env/wflow_[machine].env
 ```
 
-where `[machine]` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`.
+where `[machine]` is `hera`, `wcoss_dell_p3`, `wcoss_cray`, or `orion`.
 
 
 8. Generate the workflow:

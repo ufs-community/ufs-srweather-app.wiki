@@ -54,7 +54,10 @@ Edit `config.sh` as needed.
 - Hera: https://github.com/chan-hoo/regional_workflow_config/blob/main/hera/config_community_conus25_metplus_staged.sh
 - WCOSS Dell:https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_dell/config_community_conus25_metplus_staged.sh
 - WCOSS Cray:https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_cray/config_community_conus25_metplus_staged.sh
-- Orion:
+> Sample script for observation+verification runs:
+- Hera: https://github.com/chan-hoo/regional_workflow_config/blob/main/hera/config_community_conus25_obs_metplus_staged.sh
+- WCOSS Dell: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_dell/config_community_conus25_obs_metplus_staged.sh
+- WCOSS Cray: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_cray/config_community_conus25_obs_metplus_staged.sh
 
 7. Load the python environment for the workflow:
 ```

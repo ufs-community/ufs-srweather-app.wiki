@@ -2,8 +2,6 @@
 
 ### [Announcements](Announcements)
 
-**[[Creating a GitHub Account for Development Work|https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work]]**
-
 ### [Getting Started](Getting-Started)
   1. [Check out the code](Getting-Started#1-check-out-the-code)
   1. [Prepare the build](Getting-Started#2-prepare-to-build)
@@ -20,6 +18,9 @@
 ### SRW App Users' Guide
  * [[latest|https://ufs-srweather-app.readthedocs.io/en/latest/]]
  * [[release v1.0.0|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0/]]
+
+### Developer Information
+ * [[Creating a GitHub Account for Development Work|https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work]]
 
 ### [[Graduate Student Test|https://ufscommunity.org/science/gst/]]
 

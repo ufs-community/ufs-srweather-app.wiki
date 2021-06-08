@@ -4,7 +4,7 @@
 
 **[[Creating a GitHub Account for Development Work|https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work]]**
 
-**[[Getting Started]]**<br>
+### [Getting Started](Getting-Started)
 &nbsp;&nbsp;[[1. Check out the code|Getting-Started#1-check-out-the-code]]<br>
 &nbsp;&nbsp;[[2. Prepare the build|Getting-Started#2-prepare-to-build]]<br>
 &nbsp;&nbsp;[[3. Set up the build environment|Getting-Started#3-set-up-the-build-environment]]<br>

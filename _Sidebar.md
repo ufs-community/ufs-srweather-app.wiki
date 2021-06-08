@@ -6,12 +6,12 @@
 
 ### [Getting Started](Getting-Started)
   1. [Check out the code](Getting-Started#1-check-out-the-code)
-  2. [Prepare the build](Getting-Started#2-prepare-to-build)
-&nbsp;&nbsp;[[3. Set up the build environment|Getting-Started#3-set-up-the-build-environment]]<br>
-&nbsp;&nbsp;[[4. Build the executables|Getting-Started#4-build-the-executables]]<br>
-&nbsp;&nbsp;[[5. Generate the workflow experiment|Getting-Started#5-generate-the-workflow-experiment]]<br>
-&nbsp;&nbsp;[[6. Run the workflow|Getting-Started#6-run-the-workflow]]<br>
-&nbsp;&nbsp;[[7. Plotting the output|Getting-Started#7-plotting-the-output]]<br>
+  1. [Prepare the build](Getting-Started#2-prepare-to-build)
+  1. [Set up the build environment](Getting-Started#3-set-up-the-build-environment)
+  1. [Build the executables](Getting-Started#4-build-the-executables)
+  1. [Generate the workflow experiment](Getting-Started#5-generate-the-workflow-experiment)
+  1. [Run the workflow](Getting-Started#6-run-the-workflow)
+  1. [Plotting the output](Getting-Started#7-plotting-the-output)
 
 **[[Supported Platforms and Compilers|https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers]]**
 

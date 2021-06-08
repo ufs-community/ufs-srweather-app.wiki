@@ -17,15 +17,15 @@
 
 ### [Release Notes and Known Bugs](Release-Notes-and-Known-Bugs)
 
-**SRW App Users' Guide**<br>
-&nbsp;&nbsp;[[latest|https://ufs-srweather-app.readthedocs.io/en/latest/]]<br>
-&nbsp;&nbsp;[[release v1.0.0|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0/]]<br>
+### SRW App Users' Guide
+ * [[latest|https://ufs-srweather-app.readthedocs.io/en/latest/]]
+ * [[release v1.0.0|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0/]]
 
-**[[Graduate Student Test|https://ufscommunity.org/science/gst/]]**
+### [[Graduate Student Test|https://ufscommunity.org/science/gst/]]
 
-**Other platform notes**<br>
-&nbsp;&nbsp;[[Stable Tag of Regional Workflow for EMC]]<br>
-&nbsp;&nbsp;[[Getting Started on Stampede|https://github.com/ywangwof/ufs-srweather-app/wiki/Getting-Started-on-Stampede]]
+### Other platform notes
+ * [[Stable Tag of Regional Workflow for EMC]]
+ * [[Getting Started on Stampede|https://github.com/ywangwof/ufs-srweather-app/wiki/Getting-Started-on-Stampede]]
 
 ---
 **Wiki Links**

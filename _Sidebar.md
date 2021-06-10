@@ -31,18 +31,18 @@
  * [[Getting Started on Stampede|https://github.com/ywangwof/ufs-srweather-app/wiki/Getting-Started-on-Stampede]]
 
 ---
-**Wiki Links**
-* [[UFS|https://github.com/ufs-community/ufs/wiki]]
+### Wiki Links
+ * [[UFS|https://github.com/ufs-community/ufs/wiki]]
 
-_Applications (include workflow)_
-* [[UFS Medium Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
-* [[UFS Short Range Weather Application|https://github.com/ufs-community/ufs-srweather-app/wiki]]
+#### Applications (include workflow)
+ * [[UFS Medium Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
+ * [[UFS Short Range Weather Application|https://github.com/ufs-community/ufs-srweather-app/wiki]]
 
-_Models_
-* [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]
-* [[UFS Subseasonal to Seasonal Model|https://github.com/ufs-community/ufs-s2s-model/wiki]]
-* [[UFS Hurricane Analysis and Forecast System Model|https://github.com/ufs-community/ufs-hafs-model/wiki]]
+#### Models
+ * [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]
+ * [[UFS Subseasonal to Seasonal Model|https://github.com/ufs-community/ufs-s2s-model/wiki]]
+ * [[UFS Hurricane Analysis and Forecast System Model|https://github.com/ufs-community/ufs-hafs-model/wiki]]
 
-_Utilities_
-* [[NCEPLIBS|https://github.com/NOAA-EMC/NCEPLIBS/wiki]] - builds bundled library dependencies
-* [[NCEPLIBS-external|https://github.com/NOAA-EMC/NCEPLIBS-external/wiki]] - builds external library dependencies
+#### Utilities
+ * [[NCEPLIBS|https://github.com/NOAA-EMC/NCEPLIBS/wiki]] - builds bundled library dependencies
+ * [[NCEPLIBS-external|https://github.com/NOAA-EMC/NCEPLIBS-external/wiki]] - builds external library dependencies

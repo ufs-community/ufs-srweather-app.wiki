@@ -23,7 +23,7 @@ Development of the UFS Short-Range Weather App and its subcomponents such as the
     Confirm your remotes:
     ```shell
     git remote -v
-      origin	https://github.com/<your_github_username/ufs-srweather-app.git (fetch)
+      origin	https://github.com/<your_github_username>/ufs-srweather-app.git (fetch)
       origin	https://github.com/<your_github_username>/ufs-srweather-app.git (push)
       upstream	https://github.com/ufs-community/ufs-srweather-app.git (fetch)
       upstream	https://github.com/ufs-community/ufs-srweather-app.git (push)

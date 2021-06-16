@@ -12,17 +12,30 @@ Development of the UFS Short-Range Weather App and its subcomponents such as the
    * Go to the authoritative repository website (e.g. https://github.com/ufs-community/ufs-srweather-app or https://github.com/NOAA-EMC/regional_workflow)
    * Click on "fork" in the top right corner.  You will see the repository in your GitHub account.
 
-3.  Clone the top-level ``ufs-srweather-app`` repository:
+3.  Clone your fork of the ``ufs-srweather-app`` repository:
     ```shell
-     git clone https://github.com/ufs-community/ufs-srweather-app.git
+     git clone https://github.com/<your_github_username>/ufs-srweather-app.git
      ```
-    or your fork
+    Add the authoritative repository "upstream" to keep track of changes made to this repository:
     ```shell
-    git clone https://github.com/<your_github_username>/ufs-srweather-app.git
+    git remote add upstream https://github.com/ufs-community/ufs-srweather-app.git
+    ```
+    Confirm your remotes:
+    ```shell
+    git remote -v
+      origin	https://github.com/<your_github_username/ufs-srweather-app.git (fetch)
+      origin	https://github.com/<your_github_username>/ufs-srweather-app.git (push)
+      upstream	https://github.com/ufs-community/ufs-srweather-app.git (fetch)
+      upstream	https://github.com/ufs-community/ufs-srweather-app.git (push)
     ```
     Check that you are on the ``develop`` branch:
     ```shell
     git branch -a
+      * develop
+      remotes/origin/HEAD -> origin/develop
+      remotes/origin/RRFS_baseline
+      remotes/origin/develop
+      remotes/origin/release/public-v1
     ```
 4. stuff 
 

@@ -20,7 +20,7 @@
  * [[release v1.0.0|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0/]]
 
 ### Developer Information
- * [Getting Started](Getting-Started-as-a-Developer)
+ * [Getting Started](Getting-Started-for-Developers)
  
 ### [[Graduate Student Test|https://ufscommunity.org/science/gst/]]
 

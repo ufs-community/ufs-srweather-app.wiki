@@ -6,14 +6,14 @@ Development of the UFS Short-Range Weather App and its subcomponents such as the
 
 1. [Create a GitHub account](https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work)
 
-2. Create a fork(s) via GitHub.  It is generally good pratctive to create a fork of the repository where you are doing development work, and any parent repository.  For example, if you are modifying the ``regional_workflow`` repository, create a fork of the ``regional_workflow`` and the ``ufs-srweather-app`` repositories:
+2. Create fork(s) via GitHub.  It is generally good practice to create a fork of the repository where you are doing development work, and any parent repository.  For example, if you are modifying the ``regional_workflow`` repository, create a fork of the ``regional_workflow`` and the ``ufs-srweather-app`` repositories:
 
 * Login to your GitHub account
 * Go to the authoritative repository website (e.g. https://github.com/ufs-community/ufs-srweather-app or https://github.com/NOAA-EMC/regional_workflow)
 * Click on "fork" in the top right corner.  You will see the repository in your GitHub account.
 
-For code development in the ``regional_workflow`` repository, [see](https://github.com/NOAA-EMC/regional_workflow/wiki/Code-development-and-review-in-the-regional_workflow-repository)
+Information about code development in the ``regional_workflow`` repository is [here](https://github.com/NOAA-EMC/regional_workflow/wiki/Code-development-and-review-in-the-regional_workflow-repository).
 
-For code development in the UFS Weather Model, [see](https://github.com/ufs-community/ufs-weather-model/wiki/Developing-Code)
+Information about code development in the UFS Weather Model is [here](https://github.com/ufs-community/ufs-weather-model/wiki/Developing-Code).
 
 ## Code Management

@@ -37,7 +37,12 @@ Development of the UFS Short-Range Weather App and its subcomponents such as the
       remotes/origin/develop
       remotes/origin/release/public-v1
     ```
-4. stuff 
+    If you will be making changes in the ``ufs-srweather-app`` repository, make a new branch for your local development:
+    ```shell
+    git checkout -b feature/my_new_work
+    ```
+4. Run ``./manage_externals/checkout_externals`` from the top directory to check out all of the submodules.
+
 
 Information about code development in the ``regional_workflow`` repository is [here](https://github.com/NOAA-EMC/regional_workflow/wiki/Code-development-and-review-in-the-regional_workflow-repository).
 

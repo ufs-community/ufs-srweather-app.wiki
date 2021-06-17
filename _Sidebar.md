@@ -21,6 +21,7 @@
 
 ### Developer Information
  * [Getting Started](Getting-Started-for-Developers)
+ * [Code Management](Code-Management)
  
 ### [[Graduate Student Test|https://ufscommunity.org/science/gst/]]
 

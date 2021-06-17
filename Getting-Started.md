@@ -253,6 +253,18 @@ For automatic re-submission of the workflow (every 3 minutes), the following lin
 ```
 If you want to turn off entries in the crontab, you can comment them out using a "#" at the beginning of each line.
 
+If a task fails in the workflow, and you wish to continue running after you've made a fix, you can resubmit just that task with the following command:
+
+```
+rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -t "task_name" -c "cycle in YYYYMMDDHHSS format"
+```
+
+For example:
+
+```
+rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -t run_fcst -c 201906150000
+```
+
 # 7. Plotting the output:
 The Python plotting scripts are located under ``ufs-srweather-app/regional_workflow/ush/Python`` directory. The ``plot_allvars.py`` script plots the output from a single run, while the ``plot_allvars_diff.py`` script plots the difference between two runs. If you are plotting the difference, the runs must be on the same domain and available for the same forecast hours.
 

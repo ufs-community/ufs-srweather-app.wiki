@@ -41,7 +41,13 @@ Development of the UFS Short-Range Weather App and its subcomponents such as the
     ```shell
     git checkout -b feature/my_new_work
     ```
-4. Run ``./manage_externals/checkout_externals`` from the top directory to check out all of the submodules.
+4. Run ``./manage_externals/checkout_externals`` from the top directory to check out all of the submodules:
+   ```shell
+      Processing externals description file : Externals.cfg
+      Checking status of externals: regional_workflow, ufs-weather-model, ufs_utils, emc_post, 
+      Checking out externals: regional_workflow, ufs-weather-model, ufs_utils, emc_post,
+   ```
+
 
 
 Information about code development in the ``regional_workflow`` repository is [here](https://github.com/NOAA-EMC/regional_workflow/wiki/Code-development-and-review-in-the-regional_workflow-repository).

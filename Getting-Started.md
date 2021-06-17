@@ -267,6 +267,12 @@ rocotorewind -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -t run_fcst -c 201906150000
 rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -t run_fcst -c 201906150000
 ```
 
+Alternatively, after "rocotorewind" is issued, you can simply rerun the launch script, and it will submit that specific task again:
+
+```
+./launch_FV3LAM_wflow.sh
+```
+
 # 7. Plotting the output:
 The Python plotting scripts are located under ``ufs-srweather-app/regional_workflow/ush/Python`` directory. The ``plot_allvars.py`` script plots the output from a single run, while the ``plot_allvars_diff.py`` script plots the difference between two runs. If you are plotting the difference, the runs must be on the same domain and available for the same forecast hours.
 

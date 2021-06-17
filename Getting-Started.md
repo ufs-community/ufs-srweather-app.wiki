@@ -253,15 +253,17 @@ For automatic re-submission of the workflow (every 3 minutes), the following lin
 ```
 If you want to turn off entries in the crontab, you can comment them out using a "#" at the beginning of each line.
 
-If a task fails in the workflow and you wish to continue running after you've made a fix, you can resubmit just that task with the following command:
+If a task fails in the workflow and you wish to continue running after you've made a fix, you can issue a "rocotorewind" command for that task (to clean up the Rocoto database file), and resubmit just that task with the following commands:
 
 ```
+rocotorewind -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -t "task_name" -c "cycle in YYYYMMDDHHSS format"
 rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -t "task_name" -c "cycle in YYYYMMDDHHSS format"
 ```
 
 For example:
 
 ```
+rocotorewind -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -t run_fcst -c 201906150000
 rocotorun -w FV3LAM_wflow.xml -d FV3LAM_wflow.db -t run_fcst -c 201906150000
 ```
 

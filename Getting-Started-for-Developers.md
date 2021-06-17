@@ -64,8 +64,8 @@ Development of the UFS Short-Range Weather App and its subcomponents such as the
     git remote rename origin upstream
     git remote add origin https://github.com/<your_github_username>/regional_workflow
     git remote -v
-       origin  https://github.com/JulieSchramm/regional_workflow (fetch)
-       origin  https://github.com/JulieSchramm/regional_workflow (push)
+       origin  https://github.com/<your_github_username>/regional_workflow (fetch)
+       origin  https://github.com/<your_github_username>/regional_workflow (push)
        upstream        https://github.com/NOAA-EMC/regional_workflow (fetch)
        upstream        https://github.com/NOAA-EMC/regional_workflow (push)
     ```

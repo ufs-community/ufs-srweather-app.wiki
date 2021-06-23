@@ -16,7 +16,7 @@ Development of the UFS Short-Range Weather App and its subcomponents such as the
     ```shell
      git clone https://github.com/<your_github_username>/ufs-srweather-app.git
      ```
-    Add the authoritative repository "upstream" to keep track of changes made to this repository:
+    Add the authoritative repository as a "[remote](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)" named ``upstream`` to keep track of changes made to this repository:
     ```shell
     git remote add upstream https://github.com/ufs-community/ufs-srweather-app.git
     ```

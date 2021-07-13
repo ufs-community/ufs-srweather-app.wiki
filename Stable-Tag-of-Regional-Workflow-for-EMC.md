@@ -10,11 +10,11 @@
 ```
    vim Externals.cfg
 ```
-   - Hashes of the external components (as of 07/09/2021):
+   - Hashes of the external components (as of 07/13/2021):
 
         | Component   |  Hash        |
         | ----------- | ------------ |
-        | regional_workflow | 2a4ac81 |
+        | regional_workflow | 81bd3e1 |
         | ufs_utils | ea821358 |
         | ufs_weather_model | 2f1c8e1 |
         | EMC_post | 9fa1e088 |
@@ -58,6 +58,10 @@ Edit `config.sh` as needed.
 - Hera: https://github.com/chan-hoo/regional_workflow_config/blob/main/hera/config_community_conus25_obs_metplus_staged.sh
 - WCOSS Dell: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_dell/config_community_conus25_obs_metplus_staged.sh
 - WCOSS Cray: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_cray/config_community_conus25_obs_metplus_staged.sh
+> Sample scripts for inline post:
+- Hera: https://github.com/chan-hoo/regional_workflow_config/blob/main/hera/config_community_conus25_inline_post.sh
+- WCOSS Dell: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_dell/config_community_conus25_inline_post.sh
+- WCOSS Cray: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_cray/config_community_conus25_inline_post.sh
 
 7. Load the python environment for the workflow:
 ```

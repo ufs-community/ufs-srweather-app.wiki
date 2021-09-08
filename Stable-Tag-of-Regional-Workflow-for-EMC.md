@@ -16,7 +16,7 @@
         | ----------- | ------------ |
         | regional_workflow | aa41a79 |
         | UFS_UTILS | ea821358 |
-        | ufs_weather_model | 3b8bb78 |
+        | ufs-weather-model | 3b8bb78 |
         | UPP | a49af05 |
 
 

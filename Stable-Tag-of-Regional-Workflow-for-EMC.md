@@ -15,7 +15,7 @@
         | Component   |  Hash        |
         | ----------- | ------------ |
         | regional_workflow | aa41a79 |
-        | ufs_utils | ea821358 |
+        | UFS_UTILS | ea821358 |
         | ufs_weather_model | 3b8bb78 |
         | UPP | a49af05 |
 

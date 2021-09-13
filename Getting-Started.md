@@ -1,7 +1,7 @@
 # 1. Check out the code:
 
 ```
-git clone -b ufs-v1.0.0 https://github.com/ufs-community/ufs-srweather-app.git
+git clone -b ufs-v1.0.1 https://github.com/ufs-community/ufs-srweather-app.git
 cd ufs-srweather-app
 ```
 

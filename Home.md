@@ -13,7 +13,7 @@ Depending on what you are doing, you may need different versions of the Users Gu
 
 | Version | Description |
 | :---    | :--- |
-| [Tag ufs-v1.0.0](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0) | Documentation for the most recent release and the version currently used in the [Getting Started](https://github.com/ufs-community/ufs-srweather-app/wiki/Getting-Started) section. |
+| [Tag ufs-v1.0.1](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1) | Documentation for the most recent release and the version currently used in the [Getting Started](https://github.com/ufs-community/ufs-srweather-app/wiki/Getting-Started) section. |
 | [Latest](https://ufs-srweather-app.readthedocs.io/en/latest) | Documentation for the head of the development. This may have gaps and errors. |
 
 You can also get expert help through a community forum.

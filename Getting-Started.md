@@ -73,7 +73,7 @@ If you are not on a pre-configured platform, you can download the sample data fi
 
 AWS S3 bucket:
 ```
-https://ufs-data.s3.amazonaws.com/public_release/ufs-srweather-app-v1.0.0/ic/gst_model_data.tar 
+https://ufs-data.s3.amazonaws.com/public_release/ufs-srweather-app-v1.0.0/ic/gst_model_data.tar.gz
 ```
 EMC ftp site:
 ```

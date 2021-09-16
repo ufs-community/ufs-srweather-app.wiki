@@ -13,7 +13,7 @@ are included in this release.
 
 [Updated documentation](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1/)is available and now includes information on running the SRW App release using a Docker container (new Chapter 11). 
 
-The authoritative repository can be found at [https://github.com/ufs-community/ufs-srweather-app.](https://github.com/ufs-community/ufs-srweather-app), with additional information available on the [wiki page](https://github.com/ufs-community/ufs-srweather-app/wiki).
+The authoritative repository can be found at [https://github.com/ufs-community/ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app), with additional information available on the [wiki page](https://github.com/ufs-community/ufs-srweather-app/wiki).
  
 
 ## 4 March 2021: Short-Range Weather (SRW) Application v1.0.0 

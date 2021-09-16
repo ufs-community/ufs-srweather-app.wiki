@@ -1,6 +1,6 @@
 ## 16 September 2021: Short-Range Weather (SRW) Application v1.0.1
 
-**Tag** ufs-v1.0.0
+**Tag** ufs-v1.0.1
 
 **Release Notes**
 

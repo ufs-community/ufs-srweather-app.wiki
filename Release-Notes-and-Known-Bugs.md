@@ -8,6 +8,7 @@ A bug fix release for the UFS Short-Range Weather (SRW) Application v1.0.1 was p
 * addressing a runtime error that occurs due to an lmod update on Hera ([PR #542](https://github.com/NOAA-EMC/regional_workflow/pull/542)),
 * resolving a filter_topo failure by removing "refine_ratio = ${refine_ratio}" in scripts/exregional_make_orog.sh ([PR #547](https://github.com/NOAA-EMC/regional_workflow/pull/547)), and  
 * adding an array index for 'cycle_status' to the launch script (launch_FV3LAM_wflow.sh; [PR #513](https://github.com/NOAA-EMC/regional_workflow/pull/513)) 
+
 are included in this release. [Updated documentation](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1/), including information on running the SRW App release using a Docker container (new Chapter 11), and codes can be found at [https://github.com/ufs-community/ufs-srweather-app.](https://github.com/ufs-community/ufs-srweather-app)
  
 

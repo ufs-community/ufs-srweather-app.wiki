@@ -74,9 +74,9 @@ where `[machine]` is `hera` (non-DA and DA), or `wcoss_dell_p3` (non-DA only), a
 11. Set up the user-specific configuration:
 ```
    cd ../regional_workflow/ush
-   cp config.community.sh config.sh (or, cp config.nco.sh config.sh)
+   vim config.sh
 ```
-Edit `config.sh` as needed. 
+Sample scripts can be found in `conf_cpl/fv3gfs_aqm/sample_config`.
 
 12. Load the python environment for the workflow:
 ```

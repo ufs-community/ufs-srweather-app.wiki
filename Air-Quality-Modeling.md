@@ -1,7 +1,7 @@
 ### Quick Start Guide
 1. Retrieve the **feature/rrfs_cmaq** branch of the UFS Short Range Weather Application (SRW App) repository: 
 ```
-   git clone -b feature/rrfs_cmaq https://github.com/chan-hoo/ufs-srweather-app.git
+   git clone -b feature/rrfs_cmaq https://github.com/chan-hoo/ufs-srweather-app
    cd ufs-srweather-app
 ```
 
@@ -10,6 +10,8 @@
    cd conf_cpl
    vim update_conf_rrfs_cmaq.sh
 ```
+- DA_opt: "NO" (free forecast, non-DA); "YES" (DA)
+- `MACHINE` is auto-detected. "hera" or "wcoss_dell_p3" for non-DA, "hera" for DA.
 
 3. Update the configuration files for RRFS-CMAQ:
 ```

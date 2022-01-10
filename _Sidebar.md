@@ -11,6 +11,8 @@
   1. [Run the workflow](Getting-Started#6-run-the-workflow)
   1. [Plotting the output](Getting-Started#7-plotting-the-output)
 
+### [Air Quality Modeling (RRFS-CMAQ)](RRFS-CMAQ)
+
 ### [[Supported Platforms and Compilers|https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers]]
 
 ### [Release Notes and Known Bugs](Release-Notes-and-Known-Bugs)

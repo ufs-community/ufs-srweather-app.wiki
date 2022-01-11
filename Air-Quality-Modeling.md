@@ -40,25 +40,23 @@ where `[machine]` is `hera` (non-DA and DA), or `wcoss_dell_p3` (non-DA only), a
 
 7. Build `fv3gfs_aqm`:
 ```
-   cd ../src/fv3gfs_aqm/NEMS
-   gmake -j app=coupledFV3_AQM build >& build_fv3gfs_aqm.out & 
-   cd ../../../bin
-   cp ../src/fv3gfs_aqm/NEMS/exe/NEMS.x .
+   cd ../conf_cpl/fv3gfs_aqm
+   ./build_fv3gfs_aqm.sh
 ```
 
 8. Build `gefs2lbc_para` for GEFS-aerosol LBCs:
 ```
-   ./../conf_cpl/fv3gfs_aqm/build_gefs2clbc.sh
+   ./conf_cpl/fv3gfs_aqm/build_gefs2clbc.sh
 ```
 
 9. (only for DA) Build additional components for DA:
 - GSI:
 ```
-   ./../conf_cpl/fv3gfs_aqm/build_GSI_hera.sh
+   ./conf_cpl/fv3gfs_aqm/build_GSI_hera.sh
 ```
 - JEDI:
 ```
-   ./../conf_cpl/fv3gfs_aqm/build_JEDI_hera.sh
+   ./conf_cpl/fv3gfs_aqm/build_JEDI_hera.sh
 ```
 
 10. Replace the control file of UPP:

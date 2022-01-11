@@ -46,17 +46,17 @@ where `[machine]` is `hera` (non-DA and DA), or `wcoss_dell_p3` (non-DA only), a
 
 8. Build `gefs2lbc_para` for GEFS-aerosol LBCs:
 ```
-   ./conf_cpl/fv3gfs_aqm/build_gefs2clbc.sh
+   ./build_gefs2clbc.sh
 ```
 
 9. (only for DA) Build additional components for DA:
 - GSI:
 ```
-   ./conf_cpl/fv3gfs_aqm/build_GSI_hera.sh
+   ./build_GSI_hera.sh
 ```
 - JEDI:
 ```
-   ./conf_cpl/fv3gfs_aqm/build_JEDI_hera.sh
+   ./build_JEDI_hera.sh
 ```
 
 10. Replace the control file of UPP:

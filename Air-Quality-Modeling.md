@@ -63,16 +63,16 @@ where `[machine]` is `hera` (non-DA and DA), or `wcoss_dell_p3` (non-DA only), a
 10. Replace the control file of UPP:
 - Hera:
 ```
-   cp /scratch2/NCEPDEV/naqfc/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt ../src/UPP/parm/
+   cp /scratch2/NCEPDEV/naqfc/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt ../../src/UPP/parm/
 ```
 - WCOSS_dell_p3:
 ```
-   cp /gpfs/dell2/emc/modeling/noscrub/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt ../src/UPP/parm/
+   cp /gpfs/dell2/emc/modeling/noscrub/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt ../../src/UPP/parm/
 ```
 
 11. Set up the user-specific configuration:
 ```
-   cd ../regional_workflow/ush
+   cd ../../regional_workflow/ush
    vim config.sh
 ```
 Sample scripts can be found in `conf_cpl/fv3gfs_aqm/sample_config`.

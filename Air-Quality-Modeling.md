@@ -20,6 +20,7 @@
 
 4. Check out the external components:
 ```
+   cd ..
    ./manage_externals/checkout_externals
 ```
 

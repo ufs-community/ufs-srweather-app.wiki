@@ -73,7 +73,7 @@ where `[machine]` is `hera` (non-DA and DA), or `wcoss_dell_p3` (non-DA only), a
 11. Set up the user-specific configuration:
 ```
    cd ../../regional_workflow/ush
-   vim config.sh
+   cp [sample script] config.sh
 ```
 Sample scripts can be found in `conf_cpl/fv3gfs_aqm/sample_config`.
 

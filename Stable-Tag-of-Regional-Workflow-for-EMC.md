@@ -10,13 +10,13 @@
 ```
    vim Externals.cfg
 ```
-   - Hashes of the external components (as of 12/13/2021):
+   - Hashes of the external components (as of 01/20/2022):
 
         | Component   |  Hash        |
         | ----------- | ------------ |
-        | regional_workflow | bb54e59 |
+        | regional_workflow | 20a149d |
         | UFS_UTILS | f30740e |
-        | ufs-weather-model | ddcd809 |
+        | ufs-weather-model | 805421d |
         | UPP | a49af05 |
 
 
@@ -26,24 +26,14 @@
 ```
 
  
-4. Load the necessary modules and set the environment variables:
+4. Set up the build environment and build executables:
 ```
-   source env/build_[machine]_[compiler].env
+   ./devbuild.sh
 ```
-
-where `[machine]` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`, and `[compiler]` is `intel`.
-
-
-5. Build the executables:
-```
-   mkdir build
-   cd build
-   cmake .. -DCMAKE_INSTALL_PREFIX=..
-   make -j 8 >& build.out &
-```
+`PLATFORM (MACHINE)` will be auto-detected by the script.
 
 
-6. Set up the user-specific configuration:
+5. Set up the user-specific configuration:
 ```
    cd ../regional_workflow/ush
    cp config.community.sh config.sh (or, cp config.nco.sh config.sh)
@@ -63,7 +53,7 @@ Edit `config.sh` as needed.
 - WCOSS Dell: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_dell/config_community_conus25_inline_post.sh
 - WCOSS Cray: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_cray/config_community_conus25_inline_post.sh
 
-7. Load the python environment for the workflow:
+6. Load the python environment for the workflow:
 ```
    source ../../env/wflow_[machine].env
 ```
@@ -71,12 +61,12 @@ Edit `config.sh` as needed.
 where `[machine]` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`.
 
 
-8. Generate the workflow:
+7. Generate the workflow:
 ```
    ./generate_FV3LAM_wflow.sh
 ```
 
-9. Run the workflow:
+8. Run the workflow:
 ```
    cd ../../../expt_dirs/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh

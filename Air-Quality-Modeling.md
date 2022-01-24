@@ -24,33 +24,24 @@
    ./manage_externals/checkout_externals
 ```
 
-5. Load the necessary modules and set the environment variables:
+5. Build the executables of the external components:
 ```
-   source env/build_[machine]_[compiler].env
+   ./devbuild.sh
 ```
+PLATFORM (MACHINE) will be auto-detected by the script.
 
-where `[machine]` is `hera` (non-DA and DA), or `wcoss_dell_p3` (non-DA only), and `[compiler]` is `intel`.
-
-6. Build the executables:
-```
-   mkdir build
-   cd build
-   cmake .. -DCMAKE_INSTALL_PREFIX=..
-   make -j 8 >& build.out &
-```
-
-7. Build `fv3gfs_aqm`:
+6. Build `fv3gfs_aqm`:
 ```
    cd ../conf_cpl/fv3gfs_aqm
    ./build_fv3gfs_aqm.sh
 ```
 
-8. Build `gefs2lbc_para` for GEFS-aerosol LBCs:
+7. Build `gefs2lbc_para` for GEFS-aerosol LBCs:
 ```
    ./build_gefs2clbc.sh
 ```
 
-9. (only for DA) Build additional components for DA:
+8. (only for DA) Build additional components for DA:
 - GSI:
 ```
    ./build_GSI_hera.sh
@@ -60,7 +51,7 @@ where `[machine]` is `hera` (non-DA and DA), or `wcoss_dell_p3` (non-DA only), a
    ./build_JEDI_hera.sh
 ```
 
-10. Replace the control file of UPP:
+9. Replace the control file of UPP:
 - Hera:
 ```
    cp /scratch2/NCEPDEV/naqfc/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt ../../src/UPP/parm/
@@ -70,26 +61,26 @@ where `[machine]` is `hera` (non-DA and DA), or `wcoss_dell_p3` (non-DA only), a
    cp /gpfs/dell2/emc/modeling/noscrub/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt ../../src/UPP/parm/
 ```
 
-11. Set up the user-specific configuration:
+10. Set up the user-specific configuration:
 ```
    cd ../../regional_workflow/ush
    cp [sample script] config.sh
 ```
 Sample scripts can be found in `conf_cpl/fv3gfs_aqm/sample_config`.
 
-12. Load the python environment for the workflow:
+11. Load the python environment for the workflow:
 ```
    source ../../env/wflow_[machine].env
 ```
 
 where `[machine]` is `hera`, or `wcoss_dell_p3`.
 
-13. Generate the workflow:
+12. Generate the workflow:
 ```
    ./generate_FV3LAM_wflow.sh
 ```
 
-14. Run the workflow:
+13. Run the workflow:
 ```
    cd [EXPT_BASEDIR]/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh

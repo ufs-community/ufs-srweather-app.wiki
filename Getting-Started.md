@@ -93,6 +93,12 @@ Instructions for loading the proper modules and/or setting the correct environme
 -rw-rw-r-- 1 user ral 543 Jan 21 08:41 build_jet_intel.env
 ...
 ```
+For example, to source the environment file on 'Hera':
+```
+cd ufs-srweather-app
+module use env
+source env/build_hera_intel.env
+```
 
 
 # 4. Build the executables:

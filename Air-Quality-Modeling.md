@@ -32,7 +32,7 @@ PLATFORM (MACHINE) will be auto-detected by the script.
 
 6. Build `fv3gfs_aqm`:
 ```
-   cd ../conf_cpl/fv3gfs_aqm
+   cd conf_cpl/fv3gfs_aqm
    ./build_fv3gfs_aqm.sh
 ```
 

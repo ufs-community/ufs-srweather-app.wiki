@@ -77,13 +77,13 @@ where `[machine]` is `hera`, or `wcoss_dell_p3`.
 
 12. Generate the workflow:
 ```
-   ./generate_regional_wflow.sh
+   ./generate_FV3LAM_wflow.sh
 ```
 
 13. Run the workflow:
 ```
    cd [EXPT_BASEDIR]/[EXPT_SUBDIR]
-   ./launch_regional_wflow.sh
+   ./launch_FV3LAM_wflow.sh
 ```
 
 

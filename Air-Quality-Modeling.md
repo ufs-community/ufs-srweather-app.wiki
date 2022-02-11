@@ -18,16 +18,16 @@
 3. Replace the control file of UPP:
 - Hera:
 ```
-   cp /scratch2/NCEPDEV/naqfc/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt ../../src/UPP/parm/
+   cp /scratch2/NCEPDEV/naqfc/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt src/UPP/parm/
 ```
 - WCOSS_dell_p3:
 ```
-   cp /gpfs/dell2/emc/modeling/noscrub/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt ../../src/UPP/parm/
+   cp /gpfs/dell2/emc/modeling/noscrub/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt src/UPP/parm/
 ```
 
 4. Set up the user-specific configuration:
 ```
-   cd ../../regional_workflow/ush
+   cd regional_workflow/ush
    cp [sample script] config.sh
 ```
 Sample scripts can be found in `regional_workflow/ush/sample_config/RRFS-CMAQ (or RRFS-CMAQ-DA)`.

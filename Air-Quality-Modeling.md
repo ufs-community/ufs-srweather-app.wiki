@@ -5,23 +5,16 @@
    cd ufs-srweather-app
 ```
 
-2. Select the DA option in RRFS-CMAQ:
-```
-   vim build_RRFS-CMAQ.sh
-```
+2. Build RRFS-CMAQ:
 - Free-forecast (non-DA):
-```
-   DA_opt="NO"
-```
-- DA:
-```
-   DA_opt="YES"
-```
-
-3. Build RRFS-CMAQ:
 ```
    ./build_RRFS-CMAQ.sh
 ```
+- DA:
+```
+   ./build_RRFS-CMAQ.sh "YES"
+```
+
 
 4. Replace the control file of UPP:
 - Hera:

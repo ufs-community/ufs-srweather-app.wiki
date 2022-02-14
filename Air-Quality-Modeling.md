@@ -34,7 +34,7 @@ Sample scripts can be found in `regional_workflow/ush/sample_config/RRFS-CMAQ (o
 
 5. Load the python environment for the workflow:
 ```
-   source ../../env/wflow_[machine].env
+   source ../env/wflow_[machine].env
 ```
 
 where `[machine]` is `hera`, or `wcoss_dell_p3`.

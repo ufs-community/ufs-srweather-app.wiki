@@ -16,7 +16,7 @@
 ```
 
 
-4. Replace the control file of UPP:
+3. Replace the control file of UPP:
 - Hera:
 ```
    cp /scratch2/NCEPDEV/naqfc/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt src/UPP/parm/
@@ -26,26 +26,26 @@
    cp /gpfs/dell2/emc/modeling/noscrub/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt src/UPP/parm/
 ```
 
-5. Set up the user-specific configuration:
+4. Set up the user-specific configuration:
 ```
    cd regional_workflow/ush
    cp [sample script] config.sh
 ```
 Sample scripts can be found in `regional_workflow/ush/sample_config/RRFS-CMAQ (or RRFS-CMAQ-DA)`.
 
-6. Load the python environment for the workflow:
+5. Load the python environment for the workflow:
 ```
    source ../env/wflow_[machine].env
 ```
 
 where `[machine]` is `hera`, or `wcoss_dell_p3`.
 
-7. Generate the workflow:
+6. Generate the workflow:
 ```
    ./generate_FV3LAM_wflow.sh
 ```
 
-8. Run the workflow:
+7. Run the workflow:
 ```
    cd [EXPT_BASEDIR]/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh

@@ -8,11 +8,11 @@
 2. Build RRFS-CMAQ:
 - Free-forecast (non-DA):
 ```
-   ./build_RRFS-CMAQ.sh
+   ./build_UFS-SRW-App.sh "RRFS-CMAQ"
 ```
 - DA:
 ```
-   ./build_RRFS-CMAQ.sh "YES"
+   ./build_UFS-SRW-App.sh "RRFS-CMAQ" "YES"
 ```
 
 

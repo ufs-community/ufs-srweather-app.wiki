@@ -1,51 +1,35 @@
 ### Quick Start Guide
-1. Retrieve the **feature/rrfs_cmaq** branch of the UFS Short Range Weather Application (SRW App) repository: 
+1. Retrieve the **rrfs-cmaq** branch of the UFS Short Range Weather Application (SRW App) repository: 
 ```
-   git clone -b feature/rrfs_cmaq https://github.com/chan-hoo/ufs-srweather-app
+   git clone -b rrfs-cmaq https://github.com/chan-hoo/ufs-srweather-app
    cd ufs-srweather-app
 ```
 
 2. Build RRFS-CMAQ:
-- Free-forecast (non-DA):
 ```
-   ./build_UFS-SRW-App.sh "RRFS-CMAQ"
+   ./build_srw_app.sh "AQM"
 ```
-- DA:
-```
-   ./build_UFS-SRW-App.sh "RRFS-CMAQ" "YES"
-```
+Note) DA is not available in the version.
 
-
-3. Replace the control file of UPP:
-- Hera:
-```
-   cp /scratch2/NCEPDEV/naqfc/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt src/UPP/parm/
-```
-- WCOSS_dell_p3:
-```
-   cp /gpfs/dell2/emc/modeling/noscrub/RRFS_CMAQ/PARM/postxconfig-NT-fv3lam_cmaq.txt src/UPP/parm/
-```
-
-4. Set up the user-specific configuration:
+3. Set up the user-specific configuration:
 ```
    cd regional_workflow/ush
    cp [sample script] config.sh
 ```
-Sample scripts can be found in `regional_workflow/ush/sample_config/RRFS-CMAQ (or RRFS-CMAQ-DA)`.
+Sample scripts can be found in `regional_workflow/ush/sample_config/`.
 
-5. Load the python environment for the workflow:
+4. Load the python environment for the workflow:
 ```
-   source ../env/wflow_[machine].env
+   source ../../env/wflow_[machine].env
 ```
-
 where `[machine]` is `hera`, or `wcoss_dell_p3`.
 
-6. Generate the workflow:
+5. Generate the workflow:
 ```
    ./generate_FV3LAM_wflow.sh
 ```
 
-7. Run the workflow:
+6. Run the workflow:
 ```
    cd [EXPT_BASEDIR]/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh

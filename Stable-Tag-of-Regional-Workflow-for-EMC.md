@@ -10,14 +10,14 @@
 ```
    vim Externals.cfg
 ```
-   - Hashes of the external components (as of 01/20/2022):
+   - Hashes of the external components (as of 03/02/2022):
 
         | Component   |  Hash        |
         | ----------- | ------------ |
-        | regional_workflow | 20a149d |
+        | regional_workflow | c4a5007 |
         | UFS_UTILS | f30740e |
         | ufs-weather-model | 805421d |
-        | UPP | a49af05 |
+        | UPP | 4a16052 |
 
 
 3. Check out the external components:

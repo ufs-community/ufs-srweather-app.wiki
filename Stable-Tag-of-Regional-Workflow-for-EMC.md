@@ -40,12 +40,8 @@
 ```
 Edit `config.sh` as needed. 
 
-> Sample scripts for observation+verification runs:
-- Hera: https://github.com/chan-hoo/regional_workflow_config/blob/main/hera/config_community_conus25_obs_metplus_staged.sh
-- WCOSS Dell: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_dell/config_community_conus25_obs_metplus_staged.sh
-> Sample scripts for inline post:
-- Hera: https://github.com/chan-hoo/regional_workflow_config/blob/main/hera/config_community_conus25_inline_post.sh
-- WCOSS Dell: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_dell/config_community_conus25_inline_post.sh
+> Sample scripts can be found on https://github.com/chan-hoo/regional_workflow_config
+
 
 6. Load the python environment for the workflow:
 ```
@@ -65,31 +61,13 @@ where `[machine]` is `hera`, or `wcoss_dell_p3`.
    cd ../../../expt_dirs/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh
 ```
-> For automatic resubmission of the workflow using `cron`:
+For automatic resubmission of the workflow using `cron`:
 
-> (1) Automatically:
-
-> Set the parameters in `config.sh` (**Step 6**):
+> Set the parameters in `config.sh` (**Step 5**):
 ```
 USE_CRON_TO_RELAUNCH="TRUE"
 CRON_RELAUNCH_INTVL_MNTS="5"
 ```
-> **Note)** If you set the parameters in `config.sh`, you will not need to run Step 9 separately.
-
-
-> (2) Manually:
-
-> * WCOSS Dell:
-```
-vim /u/$USER/cron/mycrontab
-*/5 * * * * cd [path to ‘expt_dirs’]/test_CONUS_25km_GFSv15p2 && ./ launch_FV3LAM_wflow.sh
-```
-> * Hera / WCOSS Cray:
-```
-crontab -e
-*/5 * * * * cd [path to ‘expt_dirs’]/test_CONUS_25km_GFSv15p2 && ./ launch_FV3LAM_wflow.sh
-```
-
 
 ### References
 - [UFS SRW App Users' Guide](https://drive.google.com/file/d/1zyCvHmuL_LWx0Yto6B1GXF04m-n6Kbs2/view?usp=sharing) for the develop branch of the UFS SRW App and Regional Workflow (Chan-Hoo Jeon, NOAA/NCEP/EMC).

@@ -40,25 +40,19 @@
 ```
 Edit `config.sh` as needed. 
 
-> Sample scripts for verification runs:
-- Hera: https://github.com/chan-hoo/regional_workflow_config/blob/main/hera/config_community_conus25_metplus_staged.sh
-- WCOSS Dell:https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_dell/config_community_conus25_metplus_staged.sh
-- WCOSS Cray:https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_cray/config_community_conus25_metplus_staged.sh
 > Sample scripts for observation+verification runs:
 - Hera: https://github.com/chan-hoo/regional_workflow_config/blob/main/hera/config_community_conus25_obs_metplus_staged.sh
 - WCOSS Dell: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_dell/config_community_conus25_obs_metplus_staged.sh
-- WCOSS Cray: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_cray/config_community_conus25_obs_metplus_staged.sh
 > Sample scripts for inline post:
 - Hera: https://github.com/chan-hoo/regional_workflow_config/blob/main/hera/config_community_conus25_inline_post.sh
 - WCOSS Dell: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_dell/config_community_conus25_inline_post.sh
-- WCOSS Cray: https://github.com/chan-hoo/regional_workflow_config/blob/main/wcoss_cray/config_community_conus25_inline_post.sh
 
 6. Load the python environment for the workflow:
 ```
    source ../../env/wflow_[machine].env
 ```
 
-where `[machine]` is `hera`, `wcoss_dell_p3`, or `wcoss_cray`.
+where `[machine]` is `hera`, or `wcoss_dell_p3`.
 
 
 7. Generate the workflow:

@@ -9,7 +9,7 @@
 ```
    ./build_srw_app.sh "AQM"
 ```
-Note) DA is not available in the version.
+Note) DA is not available in this version.
 
 3. Set up the user-specific configuration:
 ```

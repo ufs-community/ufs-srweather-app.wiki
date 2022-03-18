@@ -1,7 +1,13 @@
 ### Quick Start Guide
-1. Retrieve the **rrfs-cmaq** branch of the UFS Short Range Weather Application (SRW App) repository: 
+1. Clone the appropriate branch for your purpose: 
+- FV3GFS-AQM
 ```
    git clone -b rrfs-cmaq https://github.com/chan-hoo/ufs-srweather-app
+   cd ufs-srweather-app
+```
+- Prototype of the UFS Weather Model (+AQM)
+```
+   git clone -b rrfs-cmaq_uwm https://github.com/chan-hoo/ufs-srweather-app
    cd ufs-srweather-app
 ```
 

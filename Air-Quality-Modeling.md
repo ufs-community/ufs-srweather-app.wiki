@@ -1,11 +1,11 @@
 ### Quick Start Guide
 1. Clone the appropriate branch for your purpose: 
-- FV3GFS-AQM
+- FV3GFS-AQM:
 ```
    git clone -b rrfs-cmaq https://github.com/chan-hoo/ufs-srweather-app
    cd ufs-srweather-app
 ```
-- Prototype of the UFS Weather Model (+AQM)
+- Prototype of the UFS Weather Model (+AQM):
 ```
    git clone -b rrfs-cmaq_uwm https://github.com/chan-hoo/ufs-srweather-app
    cd ufs-srweather-app

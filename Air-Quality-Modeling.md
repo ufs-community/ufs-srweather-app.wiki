@@ -28,7 +28,7 @@ Sample scripts can be found in `regional_workflow/ush/sample_config/`.
 ```
    source ../../env/wflow_[machine].env
 ```
-where `[machine]` is `hera`, or `wcoss_dell_p3` for FV3GFS-AQM, but the prototype is only available on `hera'.
+where `[machine]` is `hera`, or `wcoss_dell_p3` for FV3GFS-AQM, but the prototype is only available on `hera`.
 
 5. Generate the workflow:
 ```

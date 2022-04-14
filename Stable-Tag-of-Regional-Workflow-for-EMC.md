@@ -1,4 +1,4 @@
-Target machines of this wiki page: `wcoss_dell_p3`, `hera`, `orion`
+Target platforms (machines) of this wiki page: `wcoss_dell_p3`, `hera`, `orion`
 
 ### Quick Start Guide
 1. Retrieve the **develop** branch of the UFS Short Range Weather Application (SRW App) repository: 

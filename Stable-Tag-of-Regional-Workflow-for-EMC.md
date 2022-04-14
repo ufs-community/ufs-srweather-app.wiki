@@ -12,14 +12,14 @@ Target machines of this wiki page: `wcoss_dell_p3`, `hera`, `orion`
 ```
    vim Externals.cfg
 ```
-   - Hashes of the external components (as of 03/24/2022):
+   - Hashes of the external components (as of 04/13/2022):
 
         | Component   |  Hash        |
         | ----------- | ------------ |
-        | regional_workflow | a3e0066 |
-        | UFS_UTILS | f30740e |
-        | ufs-weather-model | e593349 |
-        | UPP | 4a16052 |
+        | regional_workflow | 05099cd |
+        | UFS_UTILS | 31271f7 |
+        | ufs-weather-model | 96dffa1 |
+        | UPP | 394917e |
 
 
 3. Check out the external components:

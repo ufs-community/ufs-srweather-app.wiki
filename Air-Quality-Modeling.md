@@ -13,7 +13,7 @@
 
 2. Build RRFS-CMAQ:
 ```
-   ./build_srw_app.sh "AQM"
+   ./build_srw_app.sh --app=AQM
 ```
 Note) DA is not available in this version.
 

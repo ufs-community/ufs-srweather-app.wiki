@@ -16,7 +16,7 @@ Target platforms (machines) of this wiki page: `wcoss_dell_p3`, `hera`, `orion`
 
         | Component   |  Hash        |
         | ----------- | ------------ |
-        | regional_workflow | 05099cd |
+        | regional_workflow | 6800643 |
         | UFS_UTILS | 31271f7 |
         | ufs-weather-model | 96dffa1 |
         | UPP | 394917e |
@@ -30,9 +30,9 @@ Target platforms (machines) of this wiki page: `wcoss_dell_p3`, `hera`, `orion`
  
 4. Set up the build environment and build executables:
 ```
-   ./devbuild.sh
+   ./devbuild.sh --platform=[machine]
 ```
-`PLATFORM (MACHINE)` will be auto-detected by the script.
+where `[machine]` is `wcoss_dell_p3`, `hera`, or `orion`.
 
 
 5. Set up the user-specific configuration:

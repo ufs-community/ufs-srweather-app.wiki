@@ -47,7 +47,8 @@ Edit `config.sh` as needed.
 
 6. Load the python environment for the workflow:
 ```
-   source ../../env/wflow_[machine].env
+   module use ../../modulefiles
+   module load wflow_[machine]
 ```
 
 where `[machine]` is `wcoss_dell_p3`, `hera`, or `orion`.
@@ -56,6 +57,8 @@ where `[machine]` is `wcoss_dell_p3`, `hera`, or `orion`.
 7. Generate the workflow:
 ```
    ./generate_FV3LAM_wflow.sh
+or
+   python3 generate_FV3LAM_wflow.py
 ```
 
 8. Run the workflow:

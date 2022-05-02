@@ -12,7 +12,7 @@ Target platforms (machines) of this wiki page: `wcoss_dell_p3`, `hera`, `orion`
 ```
    vim Externals.cfg
 ```
-   - Hashes of the external components (as of 04/13/2022):
+   - Hashes of the external components (as of 05/02/2022):
 
         | Component   |  Hash        |
         | ----------- | ------------ |

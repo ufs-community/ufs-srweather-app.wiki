@@ -57,7 +57,9 @@ where `[machine]` is `wcoss_dell_p3`, `hera`, or `orion`.
 7. Generate the workflow:
 ```
    ./generate_FV3LAM_wflow.sh
+```
 or
+```
    python3 generate_FV3LAM_wflow.py
 ```
 

@@ -18,7 +18,7 @@
 ### [Release Notes and Known Bugs](Release-Notes-and-Known-Bugs)
 
 ### SRW App Users' Guide
- * [[latest|https://ufs-srweather-app.readthedocs.io/en/latest/]]
+ * [[latest|https://ufs-srweather-app.readthedocs.io/en/develop/]]
  * [[release v1.0.1|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1/]]
  * [[release v1.0.0|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0/]]
 

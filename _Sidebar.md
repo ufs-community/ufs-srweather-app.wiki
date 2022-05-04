@@ -2,8 +2,6 @@
 
 ### [Announcements](Announcements)
 
-### [Air Quality Modeling (RRFS-CMAQ)](Air-Quality-Modeling)
-
 ### [[Supported Platforms and Compilers|https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers]]
 
 ### [Release Notes and Known Bugs](Release-Notes-and-Known-Bugs)
@@ -11,7 +9,9 @@
 ### Developer Information
  * [Getting Started](Getting-Started-for-Developers)
  * [Code Management](Code-Management)
- 
+
+### [Air Quality Modeling (RRFS-CMAQ)](Air-Quality-Modeling)
+
 ### [[Graduate Student Test|https://ufscommunity.org/science/gst/]]
 
 ### Other platform notes

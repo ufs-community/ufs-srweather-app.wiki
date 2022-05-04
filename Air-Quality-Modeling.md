@@ -1,11 +1,5 @@
 ### Quick Start Guide
-1. Clone the appropriate branch for your purpose: 
-- FV3GFS-AQM:
-```
-   git clone -b rrfs-cmaq https://github.com/chan-hoo/ufs-srweather-app
-   cd ufs-srweather-app
-```
-- Prototype of the UFS Weather Model (+AQM):
+1. Clone the `rrfs-cmaq_uwm` branch: 
 ```
    git clone -b rrfs-cmaq_uwm https://github.com/chan-hoo/ufs-srweather-app
    cd ufs-srweather-app
@@ -26,9 +20,11 @@ Sample scripts can be found in `regional_workflow/ush/sample_config/`.
 
 4. Load the python environment for the workflow:
 ```
-   source ../../env/wflow_[machine].env
+   module use ../../modulefiles
+   module load wflow_[machine]
+   conda activate regional_workflow
 ```
-where `[machine]` is `hera`, or `wcoss_dell_p3` for FV3GFS-AQM, but the prototype is only available on `hera`.
+where `[machine]` is `hera`.
 
 5. Generate the workflow:
 ```

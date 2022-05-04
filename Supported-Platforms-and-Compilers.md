@@ -1,4 +1,4 @@
-Four levels of support have been defined for the UFS Short Range Weather (SRW) App.  The four testing level definitions are:
+Four levels of support have been defined for the UFS Short Range Weather (SRW) App. The four testing level definitions are:
 
 * Level 1 (Pre-configured): Libraries built and available in central location, code builds, full testing of model
 * Level 2 (Configurable): Libraries and code builds (but no central location for the libraries), full testing of model
@@ -7,7 +7,7 @@ Four levels of support have been defined for the UFS Short Range Weather (SRW) A
 
 ## Support Level 1:  Pre-Configured Platforms
 
-Pre-configured platforms are platforms where all of the required libraries for building community releases of UFS models and applications are available in a central place. That means bundled libraries (NCEPLIBS) and third-party libraries (NCEP-external) have both been built. Applications and models are expected to build and run out of the box.
+Pre-configured platforms are platforms where all of the required libraries for building community releases of UFS models and applications are available in a central place. That means bundled libraries (NCEPLIBS) and third-party libraries (NCEP-external) have both been built. Applications and models are expected to build and run out of the box. Users must have access to these systems in order to use them.
 
 | Platform            | Compilers used          | NCEPLIBS(-external) installation | System Documentation                                                |
 |---------------------|-------------------------|----------------------------------|-----------------------------------|
@@ -22,7 +22,7 @@ Pre-configured platforms are platforms where all of the required libraries for b
 
 ## Support Level 2:  Configurable Platforms
 
-Configurable platforms are platforms where all of the required libraries for building community releases of UFS models and applications are expected to install successfully, but are not available in a central place. Applications and models are expected to build and run once the required bundled libraries (NCEPLIBS) and third-party libraries (NCEPLIBS-external) are built.
+Configurable platforms are platforms where all of the required libraries for building community releases of UFS models and applications are expected to install successfully, but are not available in a central place. Applications and models are expected to build and run once the required bundled libraries (NCEPLIBS) and third-party libraries (NCEPLIBS-external) are built. Users must have access to these systems in order to use them.
 
 | Platform            | Compilers used          | System Documentation                                                |
 |---------------------|-------------------------|---------------------------------------------------------------------|

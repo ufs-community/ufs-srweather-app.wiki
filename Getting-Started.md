@@ -117,7 +117,7 @@ cmake .. -DCMAKE_INSTALL_PREFIX=..
 make -j4 >& build.out &
 ```
 
-Output from the build will be in the ``ufs-srweather-app/build/build.out`` file.  If this step is successful, there should be twelve executables in ``ufs-srweather-app/bin`` including an executable for the model ``NEMS.exe``.
+Output from the build will be in the ``ufs-srweather-app/build/build.out`` file.  If this step is successful, there should be 20 executables in ``ufs-srweather-app/bin`` including an executable for the forecast model ``ufs_model``.
 
 
 # 5. Generate the workflow experiment:

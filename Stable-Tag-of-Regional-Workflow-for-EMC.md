@@ -50,9 +50,12 @@ Edit `config.sh` as needed.
    module use ../../modulefiles
    module load wflow_[machine]
 ```
-
 where `[machine]` is `wcoss_dell_p3`, `hera`, or `orion`.
 
+In addition, activate conda environment only on `hera` or `orion`:
+```
+   conda activate regional_workflow
+```
 
 7. Generate the workflow:
 ```

@@ -156,7 +156,7 @@ Second, you will need to load the appropriate python environment for the workflo
 ```
 module use ../../modulefiles
 module load wflow_<platform>
-conda activate regional_workflow
+(conda activate regional_workflow)
 ```
 
 Third, generate the workflow:

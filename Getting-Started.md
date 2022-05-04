@@ -84,20 +84,20 @@ Once the data are staged, the path will need to be set in your ``config.sh`` as 
 
 # 3. Set up the build environment:
 
-Instructions for loading the proper modules and/or setting the correct environment variables can be found in the ``env/`` directory in files named ``build_\<platform>_\<compiler>.env``. The commands in those files can be directly copy-pasted to the command line or the file can sourced. You may need to modify certain variables such as the path to NCEP libraries for your individual platform or the use of _setenv_ rather than _export_ depending on your environment:
+Instructions for loading the proper modules and/or setting the correct environment variables can be found in the ``modulefiles/`` directory in files named ``build_\<platform>_\<compiler>``. The commands in those files can be directly copy-pasted to the command line or the file can sourced. You may need to modify certain variables such as the path to NCEP libraries for your individual platform or the use of _setenv_ rather than _export_ depending on your environment:
 
 ```
- ls -l env/
--rw-rw-r-- 1 user ral 466 Jan 21 08:41 build_cheyenne_intel.env
--rw-rw-r-- 1 user ral 461 Jan 21 08:41 build_hera_intel.env
--rw-rw-r-- 1 user ral 543 Jan 21 08:41 build_jet_intel.env
+ ls -l modulefiles/
+-rw-rw-r-- 1 user ral 466 Jan 21 08:41 build_cheyenne_intel
+-rw-rw-r-- 1 user ral 461 Jan 21 08:41 build_hera_intel
+-rw-rw-r-- 1 user ral 543 Jan 21 08:41 build_jet_intel
 ...
 ```
-For example, to source the environment file on ``Hera``:
+For example, to load the module file on ``Hera``:
 ```
 cd ufs-srweather-app
-module use env
-source env/build_hera_intel.env
+module use modulefiles
+module load build_hera_intel
 ```
 
 
@@ -154,7 +154,9 @@ For pre-configured machines, see Section 2 (Prepare the build) for paths to wher
 Second, you will need to load the appropriate python environment for the workflow.  The workflow requires Python 3, with the packages 'PyYAML', 'Jinja2', and 'f90nml' available. This python environment has already been set up on Level 1 platforms, and can be activated in the following way (when in /path-to-ufs-srweather-app/regional_workflow/ush): 
 
 ```
-source ../../env/wflow_<platform>.env
+module use ../../modulefiles
+module load wflow_<platform>
+conda activate regional_workflow
 ```
 
 Third, generate the workflow:

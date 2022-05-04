@@ -3,24 +3,15 @@
 ### [Announcements](Announcements)
 
 ### [Getting Started](Getting-Started)
-  1. [Check out the code](Getting-Started#1-check-out-the-code)
-  1. [Prepare the build](Getting-Started#2-prepare-to-build)
-  1. [Set up the build environment](Getting-Started#3-set-up-the-build-environment)
-  1. [Build the executables](Getting-Started#4-build-the-executables)
-  1. [Generate the workflow experiment](Getting-Started#5-generate-the-workflow-experiment)
-  1. [Run the workflow](Getting-Started#6-run-the-workflow)
-  1. [Plotting the output](Getting-Started#7-plotting-the-output)
+ * [[latest|https://ufs-srweather-app.readthedocs.io/en/develop/]]
+ * [[release v1.0.1|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1/]]
+ * [[release v1.0.0|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0/]]
 
 ### [Air Quality Modeling (RRFS-CMAQ)](Air-Quality-Modeling)
 
 ### [[Supported Platforms and Compilers|https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers]]
 
 ### [Release Notes and Known Bugs](Release-Notes-and-Known-Bugs)
-
-### SRW App Users' Guide
- * [[latest|https://ufs-srweather-app.readthedocs.io/en/develop/]]
- * [[release v1.0.1|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1/]]
- * [[release v1.0.0|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0/]]
 
 ### Developer Information
  * [Getting Started](Getting-Started-for-Developers)

@@ -5,8 +5,8 @@ This page is under construction...
 ## Summary
 
 The ufs-srweather-app and regional_workflow repositories will each maintain a main branch for development called **develop**.
- * **develop** is the main branch where the HEAD always reflects the latest development changes. This is where pull requests (PRs) will be merged
- * In ufs-srweather-app, **develop** will point to regularly updated hashes for individual sub-components, including _regional_workflow_
+ * **develop** is the main branch where the HEAD always reflects the latest development changes. This is where pull requests (PRs) will be merged.
+ * In ufs-srweather-app, **develop** will point to regularly updated hashes for individual sub-components, including _regional_workflow_.
 
 **Two tiers of testing:** (1) fundamental and (2) comprehensive. Both use the established workflow end-to-end (WE2E) testing framework.
 * Fundamental testing will represent a lightweight set of tests that can be automated and run regularly on each Level 1 platform.

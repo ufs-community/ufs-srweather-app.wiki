@@ -7,7 +7,7 @@
 ### [Release Notes and Known Bugs](Release-Notes-and-Known-Bugs)
 
 ### Developer Information
- * [Getting Started](Getting-Started-for-Developers)
+ * [Getting Started for Developers](Getting-Started-for-Developers)
  * [Code Management](Code-Management)
 
 ### [Air Quality Modeling (RRFS-CMAQ)](Air-Quality-Modeling)

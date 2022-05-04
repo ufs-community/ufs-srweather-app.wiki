@@ -2,11 +2,6 @@
 
 ### [Announcements](Announcements)
 
-### [Getting Started](Getting-Started)
- * [[develop branch/latest|https://ufs-srweather-app.readthedocs.io/en/develop/]]
- * [[release v1.0.1|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1/]]
- * [[release v1.0.0|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0/]]
-
 ### [Air Quality Modeling (RRFS-CMAQ)](Air-Quality-Modeling)
 
 ### [[Supported Platforms and Compilers|https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers]]

@@ -1,13 +1,13 @@
 # Welcome to the UFS Short-Range Weather Application wiki!
 
-### For a quick guide to building and running the Short-Range Weather Application, [see the Getting Started page](https://github.com/ufs-community/ufs-srweather-app/wiki/Getting-Started).
+### For a guide to building and running the Short-Range Weather (SRW) Application, [see the SRW App Documentation](https://ufs-srweather-app.readthedocs.io/en/develop).
 
-This repository contains the model code and external links needed to build the UFS Short-Range Weather Application, which  focuses on predictions of atmospheric behavior from less than an hour to several days. The application includes a user-friendly workflow, with pre-processing (preparation of inputs), a forecast model, and post-processing. The forecast model used in this application is the UFS Weather Model: https://github.com/ufs-community/ufs-weather-model/wiki
+This repository contains the model code and external links needed to build the UFS Short-Range Weather Application, which focuses on predictions of atmospheric behavior from less than an hour to several days. The application includes a user-friendly workflow, with pre-processing (preparation of inputs), a forecast model, and post-processing. The forecast model used in this application is the UFS Weather Model: https://github.com/ufs-community/ufs-weather-model/wiki
 
-This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-srweather-app/wiki/Getting-Started) section that leads you through quick examples. It also includes a [Graduate Student Test (GST)](https://ufscommunity.org/science/gst/) based on those examples. The Graduate Student Test is a way for students, postdocs and others to provide feedback on the usability of the code by running through a series of experiments and then filling out a questionnaire about the experience.
+This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-srweather-app/wiki/Getting-Started) section that leads you through quick examples. It also includes a [Graduate Student Test (GST)](https://ufscommunity.org/science/gst/) based on those examples. The Graduate Student Test is a way for students, postdocs, and others to provide feedback on the usability of the code by running through a series of experiments and then filling out a questionnaire about the experience.
 
 ## Documentation and User Support
-The UFS Short-Range Weather Application Users Guide has more comprehensive information than this wiki, including links to scientific descriptions of the code and more thorough technical instructions.
+The UFS Short-Range Weather Application Users Guide has the most comprehensive information on the SRW App, including links to more thorough technical instructions.
 
 Depending on what you are doing, you may need different versions of the Users Guide:
 

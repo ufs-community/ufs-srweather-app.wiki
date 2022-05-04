@@ -3,7 +3,7 @@
 ### [Announcements](Announcements)
 
 ### [Getting Started](Getting-Started)
- * [[latest|https://ufs-srweather-app.readthedocs.io/en/develop/]]
+ * [[develop branch/latest|https://ufs-srweather-app.readthedocs.io/en/develop/]]
  * [[release v1.0.1|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1/]]
  * [[release v1.0.0|https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0/]]
 

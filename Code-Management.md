@@ -56,8 +56,8 @@ As old capabilities are deprecated (e.g., old CCPP suites, obsolete namelist opt
 ### All modifications
 
 * Should follow the “Code and Configuration Standards” section of this document
-* * If possible, run a fundamental test suite on one supported platform and report on the outcome in PR template.
-* * If changes are made to regional_workflow, a corresponding PR to ufs-srweather-app should also be opened to update the regional_workflow hash
+  * If possible, run a fundamental test suite on one supported platform and report on the outcome in PR template.
+  * If changes are made to regional_workflow, a corresponding PR to ufs-srweather-app should also be opened to update the regional_workflow hash
 
 ### Modifying existing code
 * For changes in the regional_workflow/scripts directory, developers should follow the NCO Guidelines for what is incorporated in each layer as closely as possible. 

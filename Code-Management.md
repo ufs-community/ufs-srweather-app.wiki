@@ -25,3 +25,31 @@ Before opening a PR, a minimum set of tests should be run:
 * A PR should be reviewed and approved by at least two code managers.
 
 Release branches will be branched from develop according to the UFS development schedule and will be used for testing and bug-fixing of the semi-frozen/”slushed” code prior to official releases.
+
+##Fundamental vs. Comprehensive Tests
+Currently, the `ufs-srweather-app` and `regional_workflow` changes are tested using the Workflow End-to-End (WE2E) testing system, which is maintained in the `regional_workflow` repository. In the future, the scope and manner of these tests will be expanded to include unit tests and proper regression tests.
+
+The tiered structure of testing (fundamental vs. comprehensive) balances the need for extensive testing with the cost of extensive testing. The `ufs-srweather-app` is a large, complex, and ever-expanding system. Due to its size and complexity, it has numerous failure modes, and it would be impossible for even the most careful programmer to anticipate all of them. For example, many issues only show up at high resolutions, with large domains, with long forecast times, or with some combination of any of these factors. To catch as many issues as possible, a wide range of tests must be conducted, and due to the variety of platforms the App is run on, these same tests must be conducted on many machines. It would be impossible, given any realistic set of resources, to run every possible test on every supported platform for every code change. This reality motivates the decision to split the suite of tests into two. 
+
+A fundamental test suite is a small set of relatively inexpensive tests. The list of tests will soon be contained within the `regional_workflow/WE2E` directory. The list may contain a limited set of platform-specific tests (e.g., for tests retrieving data directly from HPSS resources or for NCO/operational configurations that require access to platform-specific data), but should generally be uniform across platforms.
+
+An example of what a fundamental test suite would look like (see regional_workflow/tests/WE2E for more details about each individual test):
+
+* grid_CONUS_25km_GFDLgrid_ics_FV3GFS_lbcs_FV3GFS_suite_GFS_v16
+* grid_GSD_HRRR_AK_50km_ics_RAP_lbcs_RAP_suite_GSD_SAR
+* grid_RRFS_CONUS_13km_ics_HRRR_lbcs_RAP_suite_RRFS_v1beta
+* grid_RRFS_CONUS_25km_ics_FV3GFS_lbcs_FV3GFS_suite_GFS_v15p2
+* grid_RRFS_CONUS_25km_ics_HRRR_lbcs_HRRR_suite_HRRR
+* grid_RRFS_SUBCONUS_3km_ics_FV3GFS_lbcs_FV3GFS_suite_GFS_v16
+
+These are mostly low-resolution tests and cover a wide scope of capabilities (see `regional_workflow` for more details)--wide enough to be fairly confident that there are no major, obvious faults in the underlying code.
+
+The comprehensive test suite will include the entire set of WE2E tests. While efforts will be made to keep this set of tests as comprehensive as possible, it is possible to consolidate some tests. For example, if a new physics suite is introduced, it may be possible to change an existing test to use this suite rather than creating an entirely new test.
+
+##Keeping the Testing Suite Up-to-Date
+When new capabilities are added or new bugs/issues are discovered, developers should create and/or modify tests to account for these conditions. Code developers introducing new capabilities should work with code managers to provide the proper configuration files, data, and other information necessary to create new tests for these capabilities.
+
+As old capabilities are deprecated (e.g., old CCPP suites, obsolete namelist options, etc.), tests which make use of these deprecated capabilities will be removed or repurposed.
+
+
+

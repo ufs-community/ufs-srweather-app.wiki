@@ -51,23 +51,22 @@ When new capabilities are added or new bugs/issues are discovered, developers sh
 
 As old capabilities are deprecated (e.g., old CCPP suites, obsolete namelist options, etc.), tests which make use of these deprecated capabilities will be removed or repurposed.
 
-## Contributor Requirements
-Preparing code for contribution to the UFS SRW Application
+## Contributor Requirements: Preparing code for contribution to the UFS SRW Application
 
-# All modifications
+### All modifications
 
 * Should follow the “Code and Configuration Standards” section of this document
 * * If possible, run a fundamental test suite on one supported platform and report on the outcome in PR template.
 * * If changes are made to regional_workflow, a corresponding PR to ufs-srweather-app should also be opened to update the regional_workflow hash
 
-# Modifying existing code
+### Modifying existing code
 * For changes in the regional_workflow/scripts directory, developers should follow the NCO Guidelines for what is incorporated in each layer as closely as possible. 
 * Modifications should not break any existing supported capabilities on any supported platforms. 
 * Developers will not be required to run tests on all supported platforms, but if a failure is pointed out by another reviewer (or by automated testing) then the developer should work with reviewers and code managers to ensure the problem is resolved prior to merging.
 * Developers should ensure their contributions work with the most recent version of the ufs-srweather-app, including all the specific up-to-date hashes of each subcomponent.
 * Developers adding a new capability should include documentation on how to use this capability in the appropriate section of the pull request message, and consider updating the existing “readthedocs” documentation in the ufs-srweather-app repository to include it.
 
-# Adding new components
+### Adding new components
 * Components should have a mechanism for portability and platform-independence; code that is included in the UFS SRW App should not be tied to specific platforms. 
 * New components should be able to build using the standard supported NCEPLIBS environment (currently hpc-stack).
 * New entries in Externals.cfg should only be repositories from “official” sources; either the ufs-community GitHub organization or another project organization.

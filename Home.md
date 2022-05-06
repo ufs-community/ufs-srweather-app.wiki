@@ -1,6 +1,6 @@
 # Welcome to the UFS Short-Range Weather Application wiki!
 
-### For a guide to building and running the Short-Range Weather (SRW) Application, [see the SRW App Documentation](https://ufs-srweather-app.readthedocs.io/en/develop).
+### For a guide to building and running the Short-Range Weather (SRW) Application, [see the SRW App User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop).
 
 This repository contains the model code and external links needed to build the UFS Short-Range Weather Application, which focuses on predictions of atmospheric behavior from less than an hour to several days. The application includes a user-friendly workflow, with pre-processing (preparation of inputs), a forecast model, and post-processing. The forecast model used in this application is the UFS Weather Model: https://github.com/ufs-community/ufs-weather-model/wiki
 

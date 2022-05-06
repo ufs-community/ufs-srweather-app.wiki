@@ -29,5 +29,5 @@ Users can also get expert help through a community forum.
 
 ## Information for Code Developers and Reviewers
 
-A description of how to contribute, test and review code for the regional_workflow repository can be found [here](https://github.com/NOAA-EMC/regional_workflow/wiki/Code-development-and-review-in-the-regional_workflow-repository). (Ctrl-click to open in a new tab or window.)
+A description of how to contribute, test and review code for the regional_workflow repository can be found [here](https://ufs-srweather-app.readthedocs.io/en/develop/ContributorsGuide.html). (Ctrl-click to open in a new tab or window.)
 

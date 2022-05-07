@@ -89,7 +89,7 @@ Choose from three options:
             Please include any relevant log files, screenshots or other output here.
 
 
-    #. [Feature Request](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=): New features and feature enhancements fall under this category. Propose features and enhancements using the following template. Optional sections may be deleted.
+1. [Feature Request](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=): New features and feature enhancements fall under this category. Propose features and enhancements using the following template. Optional sections may be deleted.
 
         .. code-block:: console
 
@@ -107,9 +107,9 @@ Choose from three options:
             Directly reference any issues or PRs in this or other repositories 
             that this is related to, and describe how they are related.
 
-    #. **Text-Only Changes:** Propose text-only changes using the "Text-only request" template. This template's content is the same as for the "Feature Request" template above. 
+1. **Text-Only Changes:** Propose text-only changes using the "Text-only request" template. This template's content is the same as for the "Feature Request" template above. 
 
-    #. [Other](https://github.com/ufs-community/ufs-srweather-app/issues/new): Open a blank issue, and use the "Feature Request" template above as a starting point to describe the issue. 
+1. [Other](https://github.com/ufs-community/ufs-srweather-app/issues/new): Open a blank issue, and use the "Feature Request" template above as a starting point to describe the issue. 
 
 For all issue reports, indicate whether this is an issue that you plan to work on and eventually submit a PR for or whether you are merely making a suggestion. After filling out the issue report, click on "Submit new issue." 
 

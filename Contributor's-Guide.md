@@ -8,61 +8,43 @@
 The main development branch for the `ufs-srweather-app` repository is `develop`. The HEAD of `develop` reflects the latest development changes. It points to regularly updated hashes for individual sub-components, including the `regional_workflow`. Pull requests (PRs) will be merged to `develop`. 
 
 The `develop` branch is protected by the code management team:
-    #. Pull requests for this branch require approval by at least two code reviewers.
-    #. A code manager should perform the review and the merge, but other contributors are welcome to provide comments/suggestions.
+1. Pull requests for this branch require approval by at least two code reviewers.
+1. A code manager should perform the review and the merge, but other contributors are welcome to provide comments/suggestions.
 
 
 ### Code Management Team
 
 Scientists from across multiple labs and organizations have volunteered to review pull requests for the `develop` branch:
 
-.. table::
-
-    +------------------+------------------------------------------------+
-    | **Organization** | **Reviewers**                                  |
-    +==================+================================================+
-    | EMC              | Chan-Hoo Jeon (@chan-hoo)                      |
-    |                  |                                                |
-    |                  | Ben Blake (@BenjaminBlake-NOAA)                |
-    |                  |                                                |
-    |                  | Ratko Vasic (@RatkoVasic-NOAA)                 |
-    +------------------+------------------------------------------------+
-    | EPIC             | Mark Potts (@mark-a-potts)                     |
-    |                  |                                                |
-    |                  | Jong Kim (@jkbk2004)                           |
-    +------------------+------------------------------------------------+
-    | GLERL/UM         | David Wright (@dmwright526)                    |
-    +------------------+------------------------------------------------+
-    | GSL              | Jeff Beck (@JeffBeck-NOAA)                     |
-    |                  |                                                |
-    |                  | Gerard Ketefian (@gsketefian)                  |
-    |                  |                                                |
-    |                  | Linlin Pan (@panll)                            |
-    |                  |                                                |
-    |                  | Christina Holt (@christinaholtNOAA)            |
-    |                  |                                                |
-    |                  | Christopher Harrop (@christopherwharrop-noaa)  |
-    |                  |                                                |
-    |                  | Daniel Abdi (@danielabdi-noaa)                 |
-    +------------------+------------------------------------------------+
-    | NCAR             | Mike Kavulich (@mkavulich)                     |
-    |                  |                                                |
-    |                  | Will Mayfield (@willmayfield)                  |
-    |                  |                                                |
-    |                  | Jamie Wolff (@jwolff-ncar)                     |
-    +------------------+------------------------------------------------+
-    | NSSL             | Yunheng Wang (@ywangwof)                       |
-    +------------------+------------------------------------------------+
-
+    
+| **Organization** | **Reviewers**                                    |
+| -----------------|--------------------------------------------------|
+| EMC              | Chan-Hoo Jeon (@chan-hoo)                        |
+|                  | Ben Blake (@BenjaminBlake-NOAA)                  |
+|                  | Ratko Vasic (@RatkoVasic-NOAA)                   |
+| EPIC             | Mark Potts (@mark-a-potts)                       |
+|                  | Jong Kim (@jkbk2004)                             |
+| GLERL/UM         | David Wright (@dmwright526)                      |
+| GSL              | Jeff Beck (@JeffBeck-NOAA)                       |
+|                  | Gerard Ketefian (@gsketefian)                    |
+|                  | Linlin Pan (@panll)                              |
+|                  | Christina Holt (@christinaholtNOAA)              |
+|                  | Christopher Harrop (@christopherwharrop-noaa)    |
+|                  | Daniel Abdi (@danielabdi-noaa)                   |
+| NCAR             | Mike Kavulich (@mkavulich)                       |
+|                  | Will Mayfield (@willmayfield)                    |
+|                  | Jamie Wolff (@jwolff-ncar)                       |
+| NSSL             | Yunheng Wang (@ywangwof)                         |
+    
 
 ## Contribution Process
 
 The steps below should be followed in order to make changes to the `develop` branch of the `ufs-srweather-app` repository. Communication with code managers and the code management team throughout the process is encouraged.
 
-1. **Issue** - Open an issue to document changes. Click `here <https://github.com/ufs-community/ufs-srweather-app/issues/new/choose>`__ to open a new `ufs-srweather-app` issue or see Opening an Issue for detailed instructions. 
-1. **GitFlow** - Follow `GitFlow <https://nvie.com/posts/a-successful-git-branching-model/>`__ procedures for development. 
-1. **Fork the repository** - Read more `here <https://docs.github.com/en/get-started/quickstart/fork-a-repo>`__ about forking in GitHub.
-1. **Create a branch** - Create a branch in your fork of the authoritative repository. Follow `GitFlow <https://nvie.com/posts/a-successful-git-branching-model/>`__ conventions when creating the branch. Branches should be named as follows, where [name] is a one-word description of the branch:
+1. **Issue** - Open an issue to document changes. Click [here](https://github.com/ufs-community/ufs-srweather-app/issues/new/choose) to open a new `ufs-srweather-app` issue or see Opening an Issue for detailed instructions. 
+1. **GitFlow** - Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model) procedures for development. 
+1. **Fork the repository** - Read more [here](https://docs.github.com/en/get-started/quickstart/fork-a-repo) about forking in GitHub.
+1. **Create a branch** - Create a branch in your fork of the authoritative repository. Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model) conventions when creating the branch. Branches should be named as follows, where [name] is a one-word description of the branch:
    * **bugfix/[name]:** Fixes a demonstrably incorrect portion of code
    * **feature/[name]:** Adds a new feature to the code
    * **enhancement/[name]:** Improves an existing portion of the code
@@ -81,7 +63,7 @@ The steps below should be followed in order to make changes to the `develop` bra
 To open an issue, click on [New Issue](https://github.com/ufs-community/ufs-srweather-app/issues/new/choose) within the `ufs-srweather-app` GitHub repository. 
 
 Choose from three options: 
-1. `Bug Report <https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=bug&template=bug_report.md&title=>`__: Report specific problems ("bugs") in the code using the following template:
+1. [Bug Report](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=bug&template=bug_report.md&title=): Report specific problems ("bugs") in the code using the following template:
 
             ## Description
             Provide a clear and concise description of the bug and what behavior 
@@ -107,7 +89,7 @@ Choose from three options:
             Please include any relevant log files, screenshots or other output here.
 
 
-    #. `Feature Request <https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=>`__: New features and feature enhancements fall under this category. Propose features and enhancements using the following template. Optional sections may be deleted.
+    #. [Feature Request](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=): New features and feature enhancements fall under this category. Propose features and enhancements using the following template. Optional sections may be deleted.
 
         .. code-block:: console
 
@@ -127,28 +109,25 @@ Choose from three options:
 
     #. **Text-Only Changes:** Propose text-only changes using the "Text-only request" template. This template's content is the same as for the "Feature Request" template above. 
 
-    #. `Other <https://github.com/ufs-community/ufs-srweather-app/issues/new>`__: Open a blank issue, and use the "Feature Request" template above as a starting point to describe the issue. 
+    #. [Other](https://github.com/ufs-community/ufs-srweather-app/issues/new): Open a blank issue, and use the "Feature Request" template above as a starting point to describe the issue. 
 
 For all issue reports, indicate whether this is an issue that you plan to work on and eventually submit a PR for or whether you are merely making a suggestion. After filling out the issue report, click on "Submit new issue." 
 
-.. _GoodPR:
-
-Making a Pull Request
+### Making a Pull Request
 ---------------------------
 
-All changes to the SRW App ``develop`` branch should be handled via GitHub’s “Pull Request” (PR) functionality from a branch in the developer’s fork. Developers must follow the template PR instructions (see :numref:`Step %s <Template>` below) and provide links to the relevant GitHub issue(s). They must also indicate which tests were run on which machines. 
+All changes to the SRW App `develop` branch should be handled via GitHub’s “Pull Request” (PR) functionality from a branch in the developer’s fork. Developers must follow the template PR instructions below and provide links to the relevant GitHub issue(s). They must also indicate which tests were run on which machines. 
 
 Pull requests will be reviewed and approved by at least two code managers. When a PR has met the requirements and been approved by code reviewers, a code manager will merge the PR. 
 
 
 **Note:**
     * If a developer wants to make use of automated testing, any SRW App + regional_workflow dependencies must be opened in PRs from dependent branches of forks belonging to the same user.
-    * The ``Externals.cfg`` file should point to any dependent branches in ``regional_workflow`` (and other components, if necessary) while those branches are under review. Once the corresponding ``regional_workflow`` PR has been merged, the developer should update the references in their ``Externals.cfg`` file to reflect the appropriate hashes in the authoritative repositories. 
-    * Developers should mention in their ``ufs-srweather-app`` PR description that they are temporarily pointing to a branch/hash in their fork of ``regional_worklfow`` and that it will be updated once the corresponding ``regional_workflow`` PR is merged.
+    * The `Externals.cfg` file should point to any dependent branches in `regional_workflow` (and other components, if necessary) while those branches are under review. Once the corresponding `regional_workflow` PR has been merged, the developer should update the references in their `Externals.cfg` file to reflect the appropriate hashes in the authoritative repositories. 
+    * Developers should mention in their `ufs-srweather-app` PR description that they are temporarily pointing to a branch/hash in their fork of `regional_worklfow` and that it will be updated once the corresponding `regional_workflow` PR is merged.
 
 
-PR Template
-^^^^^^^^^^^^^^^^
+#### PR Template
 
 Here is the template that is provided when developers click "Create pull request:"
 
@@ -208,7 +187,7 @@ All of the above examples concisely describe the changes contained in the pull r
 
 **DESCRIPTION OF CHANGES:** The first line of the description should be a single-line "purpose" for this change. Note the type of change (i.e., bug fix, feature, enhancement, text-only). Summarize the problem, proposed solution, and required changes. If this is an enhancement or new feature, describe why the change is important.
 
-**DOCUMENTATION:** Developers should include documentation on new capabilities and enhancements by updating the appropriate ``.rst`` documentation files in their ``ufs-srweather-app`` fork prior to the PR. These documentation updates should be noted in the "Documentation" section of the PR message. If necessary, contributors may submit the ``.rst`` documentation in a subsequent PR. In these cases, the developers should include any existing documentation in the "Documentation" section of the initial PR message or as a file attachment to the PR. Then, the contributor should open an issue (see :numref:`Step %s <Issue>`) reflecting the need for official ``.rst`` documentation updates and include the issue number and explanation in the "Documentation" section of the initial PR template.
+**DOCUMENTATION:** Developers should include documentation on new capabilities and enhancements by updating the appropriate `.rst` documentation files in their `ufs-srweather-app` fork prior to the PR. These documentation updates should be noted in the "Documentation" section of the PR message. If necessary, contributors may submit the `.rst` documentation in a subsequent PR. In these cases, the developers should include any existing documentation in the "Documentation" section of the initial PR message or as a file attachment to the PR. Then, the contributor should open an issue reflecting the need for official `.rst` documentation updates and include the issue number and explanation in the "Documentation" section of the initial PR template.
  
 
 #### Tips, Best Practices, and Protocols to Follow When Issuing a PR
@@ -235,14 +214,14 @@ Externals.cfg
     * All externals live in a single ``Externals.cfg`` file.
     * Externals should point only to authoritative repositories for the given code base.
 
-        * Temporary exceptions are made for a PR into the ``develop`` branch of ``ufs-srweather-app`` that is dependent on another PR (e.g., a ``regional_workflow`` PR from the same contributor). When the component PR is merged, the contributor must update the corresponding ``ufs-srweather-app`` PR with the hash of the component's authoritative repository.
+        * Temporary exceptions are made for a PR into the `develop` branch of `ufs-srweather-app` that is dependent on another PR (e.g., a `regional_workflow` PR from the same contributor). When the component PR is merged, the contributor must update the corresponding `ufs-srweather-app` PR with the hash of the component's authoritative repository.
     * Only a single hash will be maintained for any given external code base. All externals should point to this static hash (not to the top of a branch). 
     
 Build system
     * Each component should build with CMake
-    * Each component should build with Intel compilers on official `Level 1 <https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers>`__ platforms and with GNU or Intel compilers on other platforms. 
+    * Each component should build with Intel compilers on official [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platforms and with GNU or Intel compilers on other platforms. 
     * Each component should have a mechanism for platform independence (i.e., no hard-coded machine-specific settings outside of established environment, configuration, and module files). 
-    * Each component should build with the latest release of the `HPC-Stack <https://github.com/NOAA-EMC/hpc-stack>`__. 
+    * Each component should build with the latest release of the [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack). 
 
 Module files (env files)
     * Each component should build using the common modules located in the ``env/srw_common`` file.
@@ -253,15 +232,15 @@ Module files (env files)
 The ``regional_workflow`` repository must not contain source code for compiled programs. Only scripts, configuration files, and documentation should reside in this repository. 
 
 **General Coding Standards:** 
-    * All bash scripts must explicitly be ``#!/bin/bash`` scripts. They should *not* be login-enabled (i.e., scripts should *not* use the ``-l`` flag).
+    * All bash scripts must explicitly be `#!/bin/bash` scripts. They should *not* be login-enabled (i.e., scripts should *not* use the `-l` flag).
     * MacOS does not have all Linux utilities by default. Developers should ensure that they do not break any MacOS capabilities with their contribution.
     * All code must be indented appropriately and conform to the style of existing scripts (e.g., local variables should be lowercase, global variables should be uppercase).
 
 **Python Coding Standards:** 
-    * All Python code contributions should come with an appropriate ``environment.yaml`` file for the feature. 
-    * Keep the use of external Python packages to a minimum for necessary workflow tasks. Currently these include ``f90nml``, ``pyyaml``, and ``jinja``. 
+    * All Python code contributions should come with an appropriate `environment.yaml` file for the feature. 
+    * Keep the use of external Python packages to a minimum for necessary workflow tasks. Currently these include `f90nml`, `pyyaml`, and `jinja`. 
 
-**Workflow Design:** Follow the `NCO Guidelines <https://www.nco.ncep.noaa.gov/idsb/implementation_standards/>`__ for what is incorporated in each layer of the workflow. This is particularly important in the ``scripts`` directory. 
+**Workflow Design:** Follow the [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards) for what is incorporated in each layer of the workflow. This is particularly important in the `scripts` directory. 
 
 **Module files (env files):** All official platforms should have an environment file that can be sourced to provide the appropriate python packages and other settings for the platform. 
 
@@ -269,7 +248,7 @@ The ``regional_workflow`` repository must not contain source code for compiled p
 
 **Management of Template Files:** If a new configurable option is required in an existing template, it must be handled similarly to its counterparts in the scripts that fill in the template.
 
-**Namelist Management:** Namelists in ``ufs-srweather-app`` and ``regional_workflow`` are generated using a Python tool and managed by setting YAML configuration parameters. This allows for the management of multiple configuration settings with maximum flexibility and minimum duplication of information. 
+**Namelist Management:** Namelists in `ufs-srweather-app` and `regional_workflow` are generated using a Python tool and managed by setting YAML configuration parameters. This allows for the management of multiple configuration settings with maximum flexibility and minimum duplication of information. 
 
 
 
@@ -277,21 +256,21 @@ The ``regional_workflow`` repository must not contain source code for compiled p
 
 ### Preparing Code for Contribution to the UFS SRW Application
 
-All changes should be associated with a GitHub Issue. If developers are working on a change, they should search the existing issues in the appropriate repository (``ufs-srweather-app`` and/or ``regional_workflow``). If an issue does not exist for the work they are doing, they should create one prior to opening a new pull request (see :numref:`Step %s <Issue>`).
+All changes should be associated with a GitHub Issue. If developers are working on a change, they should search the existing issues in the appropriate repository (`ufs-srweather-app` and/or `regional_workflow`). If an issue does not exist for the work they are doing, they should create one prior to opening a new pull request.
 
 **Guidelines for All Modifications:**
     * All changes should adhere to the Code and Configuration Standards detailed in :numref:`Section %s <ContribStandards>`. 
-    * For changes to the ``scripts``, ``ush``, or ``jobs`` directories (within ``ufs-srweather-app/regional_workflow``), developers should follow the `NCO Guidelines <https://www.nco.ncep.noaa.gov/idsb/implementation_standards/>`__ for what is incorporated into each layer. 
-    * Developers should ensure that their contributions work with the most recent version of the ``ufs-srweather-app``, including all the specific up-to-date hashes of each subcomponent.
+    * For changes to the `scripts`, `ush`, or `jobs` directories (within `ufs-srweather-app/regional_workflow`), developers should follow the [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards) for what is incorporated into each layer. 
+    * Developers should ensure that their contributions work with the most recent version of the `ufs-srweather-app`, including all the specific up-to-date hashes of each subcomponent.
     * Modifications should not break any existing supported capabilities on any supported platforms.
     * Developers will not be required to run tests on *all* supported platforms, but if a failure is pointed out by another reviewer (or by automated testing), then the developer should work with reviewers and code managers to ensure that the problem is resolved prior to merging.
-    * If possible, developers should run a fundamental test suite (see :numref:`Section %s <Testing>`) on at least one supported platform and report on the outcome in the PR template.
-    * If changes are made to ``regional_workflow``, a corresponding PR to ``ufs-srweather-app`` should be opened to update the regional_workflow hash. 
-    * Update the ``.rst`` documentation files where appropriate as part of the PR. If necessary, contributors may update the documentation in a subsequent PR. In these cases, the contributor should open an issue reflecting the need for documentation (see :numref:`Step %s <Issue>`) and include the issue number and explanation in the Documentation section of the initial PR template. 
+    * If possible, developers should run a fundamental test suite (see the Testing section below) on at least one supported platform and report on the outcome in the PR template.
+    * If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather-app` should be opened to update the regional_workflow hash. 
+    * Update the `.rst` documentation files where appropriate as part of the PR. If necessary, contributors may update the documentation in a subsequent PR. In these cases, the contributor should open an issue reflecting the need for documentation and include the issue number and explanation in the Documentation section of the initial PR template. 
 
 **Guidelines for New Features:**
     * Components should have a mechanism for portability and platform-independence; code that is included in the SRW App should not be tied to specific platforms. 
-    * New components should be able to build using the standard supported NCEPLIBS environment (currently `HPC-Stack <https://github.com/NOAA-EMC/hpc-stack>`__).
+    * New components should be able to build using the standard supported NCEPLIBS environment (currently [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack)).
     * New entries in `Externals.cfg` should only be repositories from “official” sources; either the [UFS Community GitHub organization](https://github.com/ufs-community) or another NOAA project organization.
     * Document how to use the new component, and include this information in the PR. 
 

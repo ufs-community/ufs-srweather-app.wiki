@@ -122,9 +122,10 @@ Pull requests will be reviewed and approved by at least two code managers. When 
 
 
 **Note:**
-    * If a developer wants to make use of automated testing, any SRW App + regional_workflow dependencies must be opened in PRs from dependent branches of forks belonging to the same user.
-    * The `Externals.cfg` file should point to any dependent branches in `regional_workflow` (and other components, if necessary) while those branches are under review. Once the corresponding `regional_workflow` PR has been merged, the developer should update the references in their `Externals.cfg` file to reflect the appropriate hashes in the authoritative repositories. 
-    * Developers should mention in their `ufs-srweather-app` PR description that they are temporarily pointing to a branch/hash in their fork of `regional_worklfow` and that it will be updated once the corresponding `regional_workflow` PR is merged.
+
+ * If a developer wants to make use of automated testing, any SRW App + regional_workflow dependencies must be opened in PRs from dependent branches of forks belonging to the same user.
+ * The `Externals.cfg` file should point to any dependent branches in `regional_workflow` (and other components, if necessary) while those branches are under review. Once the corresponding `regional_workflow` PR has been merged, the developer should update the references in their `Externals.cfg` file to reflect the appropriate hashes in the authoritative repositories. 
+ * Developers should mention in their `ufs-srweather-app` PR description that they are temporarily pointing to a branch/hash in their fork of `regional_worklfow` and that it will be updated once the corresponding `regional_workflow` PR is merged.
 
 
 #### PR Template
@@ -211,20 +212,20 @@ Platform-specific settings should be handled only through configuration and modu
 ### SRW Application
 
 Externals.cfg
-    * All externals live in a single ``Externals.cfg`` file.
-    * Externals should point only to authoritative repositories for the given code base.
+ * All externals live in a single ``Externals.cfg`` file.
+ * Externals should point only to authoritative repositories for the given code base.
 
-        * Temporary exceptions are made for a PR into the `develop` branch of `ufs-srweather-app` that is dependent on another PR (e.g., a `regional_workflow` PR from the same contributor). When the component PR is merged, the contributor must update the corresponding `ufs-srweather-app` PR with the hash of the component's authoritative repository.
-    * Only a single hash will be maintained for any given external code base. All externals should point to this static hash (not to the top of a branch). 
+   * Temporary exceptions are made for a PR into the `develop` branch of `ufs-srweather-app` that is dependent on another PR (e.g., a `regional_workflow` PR from the same contributor). When the component PR is merged, the contributor must update the corresponding `ufs-srweather-app` PR with the hash of the component's authoritative repository.
+ * Only a single hash will be maintained for any given external code base. All externals should point to this static hash (not to the top of a branch). 
     
 Build system
-    * Each component should build with CMake
-    * Each component should build with Intel compilers on official [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platforms and with GNU or Intel compilers on other platforms. 
-    * Each component should have a mechanism for platform independence (i.e., no hard-coded machine-specific settings outside of established environment, configuration, and module files). 
-    * Each component should build with the latest release of the [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack). 
+ * Each component should build with CMake
+ * Each component should build with Intel compilers on official [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platforms and with GNU or Intel compilers on other platforms. 
+ * Each component should have a mechanism for platform independence (i.e., no hard-coded machine-specific settings outside of established environment, configuration, and module files). 
+ * Each component should build with the latest release of the [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack). 
 
 Module files (env files)
-    * Each component should build using the common modules located in the ``env/srw_common`` file.
+ * Each component should build using the common modules located in the ``env/srw_common`` file.
 
 
 ### Regional Workflow
@@ -232,13 +233,15 @@ Module files (env files)
 The ``regional_workflow`` repository must not contain source code for compiled programs. Only scripts, configuration files, and documentation should reside in this repository. 
 
 **General Coding Standards:** 
-    * All bash scripts must explicitly be `#!/bin/bash` scripts. They should *not* be login-enabled (i.e., scripts should *not* use the `-l` flag).
-    * MacOS does not have all Linux utilities by default. Developers should ensure that they do not break any MacOS capabilities with their contribution.
-    * All code must be indented appropriately and conform to the style of existing scripts (e.g., local variables should be lowercase, global variables should be uppercase).
+
+ * All bash scripts must explicitly be `#!/bin/bash` scripts. They should *not* be login-enabled (i.e., scripts should *not* use the `-l` flag).
+ * MacOS does not have all Linux utilities by default. Developers should ensure that they do not break any MacOS capabilities with their contribution.
+ * All code must be indented appropriately and conform to the style of existing scripts (e.g., local variables should be lowercase, global variables should be uppercase).
 
 **Python Coding Standards:** 
-    * All Python code contributions should come with an appropriate `environment.yaml` file for the feature. 
-    * Keep the use of external Python packages to a minimum for necessary workflow tasks. Currently these include `f90nml`, `pyyaml`, and `jinja`. 
+
+ * All Python code contributions should come with an appropriate `environment.yaml` file for the feature. 
+ * Keep the use of external Python packages to a minimum for necessary workflow tasks. Currently these include `f90nml`, `pyyaml`, and `jinja`. 
 
 **Workflow Design:** Follow the [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards) for what is incorporated in each layer of the workflow. This is particularly important in the `scripts` directory. 
 
@@ -259,20 +262,22 @@ The ``regional_workflow`` repository must not contain source code for compiled p
 All changes should be associated with a GitHub Issue. If developers are working on a change, they should search the existing issues in the appropriate repository (`ufs-srweather-app` and/or `regional_workflow`). If an issue does not exist for the work they are doing, they should create one prior to opening a new pull request.
 
 **Guidelines for All Modifications:**
-    * All changes should adhere to the Code and Configuration Standards detailed in :numref:`Section %s <ContribStandards>`. 
-    * For changes to the `scripts`, `ush`, or `jobs` directories (within `ufs-srweather-app/regional_workflow`), developers should follow the [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards) for what is incorporated into each layer. 
-    * Developers should ensure that their contributions work with the most recent version of the `ufs-srweather-app`, including all the specific up-to-date hashes of each subcomponent.
-    * Modifications should not break any existing supported capabilities on any supported platforms.
-    * Developers will not be required to run tests on *all* supported platforms, but if a failure is pointed out by another reviewer (or by automated testing), then the developer should work with reviewers and code managers to ensure that the problem is resolved prior to merging.
-    * If possible, developers should run a fundamental test suite (see the Testing section below) on at least one supported platform and report on the outcome in the PR template.
-    * If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather-app` should be opened to update the regional_workflow hash. 
-    * Update the `.rst` documentation files where appropriate as part of the PR. If necessary, contributors may update the documentation in a subsequent PR. In these cases, the contributor should open an issue reflecting the need for documentation and include the issue number and explanation in the Documentation section of the initial PR template. 
+
+ * All changes should adhere to the Code and Configuration Standards detailed in :numref:`Section %s <ContribStandards>`. 
+ * For changes to the `scripts`, `ush`, or `jobs` directories (within `ufs-srweather-app/regional_workflow`), developers should follow the [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards) for what is incorporated into each layer. 
+ * Developers should ensure that their contributions work with the most recent version of the `ufs-srweather-app`, including all the specific up-to-date hashes of each subcomponent.
+ * Modifications should not break any existing supported capabilities on any supported platforms.
+ * Developers will not be required to run tests on *all* supported platforms, but if a failure is pointed out by another reviewer (or by automated testing), then the developer should work with reviewers and code managers to ensure that the problem is resolved prior to merging.
+ * If possible, developers should run a fundamental test suite (see the Testing section below) on at least one supported platform and report on the outcome in the PR template.
+ * If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather-app` should be opened to update the regional_workflow hash. 
+ * Update the `.rst` documentation files where appropriate as part of the PR. If necessary, contributors may update the documentation in a subsequent PR. In these cases, the contributor should open an issue reflecting the need for documentation and include the issue number and explanation in the Documentation section of the initial PR template. 
 
 **Guidelines for New Features:**
-    * Components should have a mechanism for portability and platform-independence; code that is included in the SRW App should not be tied to specific platforms. 
-    * New components should be able to build using the standard supported NCEPLIBS environment (currently [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack)).
-    * New entries in `Externals.cfg` should only be repositories from “official” sources; either the [UFS Community GitHub organization](https://github.com/ufs-community) or another NOAA project organization.
-    * Document how to use the new component, and include this information in the PR. 
+
+ * Components should have a mechanism for portability and platform-independence; code that is included in the SRW App should not be tied to specific platforms. 
+ * New components should be able to build using the standard supported NCEPLIBS environment (currently [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack)).
+ * New entries in `Externals.cfg` should only be repositories from “official” sources; either the [UFS Community GitHub organization](https://github.com/ufs-community) or another NOAA project organization.
+ * Document how to use the new component, and include this information in the PR. 
 
 ## Testing
 

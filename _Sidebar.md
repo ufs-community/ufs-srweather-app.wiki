@@ -9,6 +9,7 @@
 ### Developer Information
  * [Getting Started for Developers](Getting-Started-for-Developers)
  * [Code Management](Code-Management)
+ * [Contributor's Guide](Contributor's Guide)
 
 ### [Air Quality Modeling (RRFS-CMAQ)](Air-Quality-Modeling)
 

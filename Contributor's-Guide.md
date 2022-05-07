@@ -263,7 +263,7 @@ All changes should be associated with a GitHub Issue. If developers are working 
 
 **Guidelines for All Modifications:**
 
- * All changes should adhere to the Code and Configuration Standards detailed in :numref:`Section %s <ContribStandards>`. 
+ * All changes should adhere to the Code and Configuration Standards detailed in the Code and Contribution Standards section (above). 
  * For changes to the `scripts`, `ush`, or `jobs` directories (within `ufs-srweather-app/regional_workflow`), developers should follow the [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards) for what is incorporated into each layer. 
  * Developers should ensure that their contributions work with the most recent version of the `ufs-srweather-app`, including all the specific up-to-date hashes of each subcomponent.
  * Modifications should not break any existing supported capabilities on any supported platforms.

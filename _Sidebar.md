@@ -34,6 +34,4 @@
  * [[UFS Hurricane Analysis and Forecast System Model|https://github.com/ufs-community/ufs-hafs-model/wiki]]
 
 #### Utilities
- * [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack)
- * [[NCEPLIBS|https://github.com/NOAA-EMC/NCEPLIBS/wiki]] - builds bundled library dependencies
- * [[NCEPLIBS-external|https://github.com/NOAA-EMC/NCEPLIBS-external/wiki]] - builds external library dependencies
+ * [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack) - builds bundled library dependencies

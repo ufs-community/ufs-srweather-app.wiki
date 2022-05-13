@@ -1,4 +1,5 @@
 ### [Home](Home)
+* [SRW App User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/)
 
 ### [Announcements](Announcements)
 

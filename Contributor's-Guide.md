@@ -33,7 +33,6 @@ Scientists from across multiple labs and organizations have volunteered to revie
 |                  | Daniel Abdi (@danielabdi-noaa)                   |
 | NCAR             | Mike Kavulich (@mkavulich)                       |
 |                  | Will Mayfield (@willmayfield)                    |
-|                  | Jamie Wolff (@jwolff-ncar)                       |
 | NSSL             | Yunheng Wang (@ywangwof)                         |
     
 

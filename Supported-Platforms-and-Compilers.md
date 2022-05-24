@@ -38,6 +38,8 @@ On limited-test platforms, the required libraries build and the model builds, bu
 |-----------------------------------|-------------------------------------|
 | MacOS Big Sur 11.6.4              | GNU compiler suite v11.2.0          |
 | MacOS Catalina 10.15.7            | GNU compiler suite v11.2.0          |
+| Linux CentOS 7                    | Intel compilers 19.1.0.166          |
+| Linux Ubuntu 20.04                | GNU compiler suite 10.3.0           |
 
 **Amazon Machine Images (AMIs)** to use on the Amazon Web Services (AWS) Cloud are available for: 
 * Redhat Linux 8.2 (AMI Name/ID: ufs-srw-v1.0.0-redhat-8/ami-0a5dba7418caaf83b) 
@@ -54,6 +56,5 @@ Detailed instructions on how to use the **Docker** container are provided in htt
 On build-only platforms, the required libraries and model build, but there has been no further testing.
 | Platform                  | Compilers used                        |
 |---------------------------|---------------------------------------|
-| Linux x86_64, CentOS 7    | Intel compilers 19.1.0.166            |
-| Linux Ubuntu 20.04        | Compilers GNU10.3.0                   |
+|                           |                                       |
 

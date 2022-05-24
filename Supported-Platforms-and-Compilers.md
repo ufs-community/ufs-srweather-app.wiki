@@ -34,18 +34,10 @@ Special instructions are provided for Stampede2 at the following URL: https://gi
 
 On limited-test platforms, the required libraries build and the model builds, but only limited testing has been done with running the model.
  
-| Platform                          | Compilers used                        |
-|-----------------------------------|---------------------------------------|
-| MacOS Big Sur 11.6.4              | GNU compiler suite v11.2.0_3          |
-| MacOS Catalina 10.15.7            | GNU compiler suite v11.2.0_3          |
-| MacOS Mojave 10.14.6	            | GNU-9.2.0                             |
-| MacOS Mojave 10.14.6	            | clang-9.0.0 + gfortran-9.2.0          |
-| MacOS Catalina 10.15.7            | clang-10.0.0 + gfortran 10.2.0        |
-| MacOS Catalina 10.15.7            | GNU-9.3.0                             |
-| MacOS Catalina 10.15.7            | GNU-10.2.0                            |
-| Redhat Linux 8.2                  | GNU 9.2.1                             |
-| Ubuntu Linux 20.04 LTS            | GNU 9.3.0                             |
-| Ubuntu Linux 18.04 LTS (Docker)   | GNU 9.3.0                             |
+| Platform                          | Compilers used                      |
+|-----------------------------------|-------------------------------------|
+| MacOS Big Sur 11.6.4              | GNU compiler suite v11.2.0          |
+| MacOS Catalina 10.15.7            | GNU compiler suite v11.2.0          |
 
 **Amazon Machine Images (AMIs)** to use on the Amazon Web Services (AWS) Cloud are available for: 
 * Redhat Linux 8.2 (AMI Name/ID: ufs-srw-v1.0.0-redhat-8/ami-0a5dba7418caaf83b) 
@@ -62,5 +54,6 @@ Detailed instructions on how to use the **Docker** container are provided in htt
 On build-only platforms, the required libraries and model build, but there has been no further testing.
 | Platform                  | Compilers used                        |
 |---------------------------|---------------------------------------|
-|                           |                                       |
+| Linux x86_64, CentOS 7    | Intel compilers 19.1.0.166            |
+| Linux Ubuntu 20.04        | Compilers GNU10.3.0                   |
 

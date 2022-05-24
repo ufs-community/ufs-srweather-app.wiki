@@ -9,15 +9,15 @@ Four levels of support have been defined for the UFS Short Range Weather (SRW) A
 
 Pre-configured platforms are platforms where all of the required libraries for building community releases of UFS models and applications are available in a central place. That means bundled libraries (NCEPLIBS) and third-party libraries (NCEP-external) have both been built. Applications and models are expected to build and run out of the box. Users must have access to these systems in order to use them.
 
-| Platform            | Compilers used          | NCEPLIBS(-external) installation | System Documentation                                                |
-|---------------------|-------------------------|----------------------------------|-----------------------------------|
+| Platform            | Compilers used          | HPC-Stack/spack-stack Installation | System Documentation                                                |
+|---------------------|-------------------------|------------------------------------|-----------------------------------|
 | Cheyenne            | Intel 19.1.1  | /glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v2.0.0/intel-19.1.1/mpt-2.19 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
 | Cheyenne            | GNU 10.1.0     | /glade/p/ral/jntp/GMTB/tools/NCEPLIBS-ufs-v2.0.0/gnu-10.1.0/mpt-2.19    | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
 | Hera                | Intel 18.0.5.274  | /scratch1/BMC/gmtb/software/NCEPLIBS-ufs-v2.0.0/intel-18.0.5.274/impi-2018.0.4 | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
 | Jet (k-jet)         | Intel 18.0.5.274  | /lfs4/HFIP/hfv3gfs/software/NCEPLIBS-ufs-v2.0.0/intel-18.0.5.274/impi-2018.4.274 | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
 | Orion               | Intel 19.1.0.166  | /apps/contrib/NCEP/libs/NCEPLIBS-ufs-v2.0.0/intel-19.1.0.166/impi-2020.0.166          | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       
-| WCOSS - Phase3/3/5  | Intel 18.0.1.163 | /usrx/local/nceplibs/dev/NCEPLIBS/cmake/install/NCEPLIBS-ufs-v2.0.0/ips-18.0.1.163/impi-18.0.1                                                             | https://wcossdocs.ncep.noaa.gov/userwiki/index.php/Main_Page |
-| Gaea        | Intel-19.0.5 |  /lustre/f2/pdata/esrl/gsd/ufs/NCEPLIBS-ufs-v2.0.0/intel-19.0.5.281/cray-mpich-7.7.11    |                                      |
+| Gaea        | Intel-19.0.5 |  /lustre/f2/pdata/esrl/gsd/spack-stack/spack-stack-v0.0.1    | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
+| NOAA Cloud  | GNU 9.2.0.   |  /contrib/spack-stack/apps/srw-app-test/modulefiles/Core    |                                      |
 
 ## Support Level 2:  Configurable Platforms
 

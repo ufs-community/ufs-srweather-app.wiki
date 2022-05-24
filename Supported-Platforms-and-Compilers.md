@@ -36,6 +36,8 @@ On limited-test platforms, the required libraries build and the model builds, bu
  
 | Platform                          | Compilers used                        |
 |-----------------------------------|---------------------------------------|
+| MacOS Big Sur 11.6.4              | GNU compiler suite v11.2.0_3          |
+| MacOS Catalina OS X 10.15.7       | GNU compiler suite v11.2.0_3          |
 | MacOS Mojave 10.14.6	            | GNU-9.2.0                             |
 | MacOS Mojave 10.14.6	            | clang-9.0.0 + gfortran-9.2.0          |
 | MacOS Catalina 10.15.7            | clang-10.0.0 + gfortran 10.2.0        |

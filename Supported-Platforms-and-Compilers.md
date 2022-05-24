@@ -51,7 +51,7 @@ On limited-test platforms, the required libraries build and the model builds, bu
 * Redhat Linux 8.2 (AMI Name/ID: ufs-srw-v1.0.0-redhat-8/ami-0a5dba7418caaf83b) 
 * Ubuntu Linux 20.04 LTS (AMI Name/ID: ufs-srw-v1.0.0-ubuntu-20/ami-0d9b145c960ba83bb) 
 
-These AMIs have been installed following the instructions in https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v2.0.0/doc/README_redhat_gnu.txt and https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v2.0.0/doc/README_ubuntu_gnu.txt, i.e. the user does not have to install the prerequisite libraries (NCEPLIBS-external, NCEPLIBS) or the Python environment to run the workflow or generate the graphics. The AMIs are single-node configurations which allow the user to run experiments based on the instance type (in particular the available memory) chosen at launch time.
+These AMIs have been installed following the instructions in https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v2.0.0/doc/README_redhat_gnu.txt and https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v2.0.0/doc/README_ubuntu_gnu.txt. The user does not have to install the prerequisite libraries (HPC-Stack) or the Python environment to run the workflow or generate the graphics. The AMIs are single-node configurations which allow the user to run experiments based on the instance type (in particular the available memory) chosen at launch time.
 
 For **macOS** users, example setup instructions are available here: https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v2.0.0/doc/README_macos_gccgfortran.txt (GNU gcc+gfortran), https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v2.0.0/doc/README_macos_clanggfortran.txt (LLVM clang + GNU gfortran).
 

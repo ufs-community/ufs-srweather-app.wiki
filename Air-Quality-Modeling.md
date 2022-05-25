@@ -7,7 +7,7 @@
 
 2. Build RRFS-CMAQ:
 ```
-   ./build_srw_app.sh --app=AQM
+   ./devbuild.sh --platform=hera --app=ATMAQ --extrn=YES
 ```
 Note) DA is not available in this version.
 

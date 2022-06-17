@@ -5,6 +5,7 @@ Target platforms (machines) of this wiki page: `wcoss_dell_p3`, `hera`, `orion`
 ```
    git clone -b develop https://github.com/ufs-community/ufs-srweather-app.git
    cd ufs-srweather-app
+   git checkout d0532b5
 ```
 
 

@@ -8,7 +8,7 @@ Target platforms (machines) of this wiki page: `wcoss_dell_p3`, `hera`, `orion`
 ```
 
 
-2. Check out the stable hash of the external components:
+2. Check out the stable hash of UFS SRW App:
 ```
    git checkout d0532b5
 ```

@@ -5,15 +5,14 @@ Target platforms (machines) of this wiki page: `wcoss_dell_p3`, `hera`, `orion`
 ```
    git clone -b develop https://github.com/ufs-community/ufs-srweather-app.git
    cd ufs-srweather-app
+```
+
+
+2. Check out the stable hash of the external components:
+```
    git checkout d0532b5
 ```
-
-
-2. Specify the stable hashes of the external components in `Externals.cfg`:
-```
-   vim Externals.cfg
-```
-   - Hashes of the external components (as of 05/02/2022):
+   - This hash will check out the following hashes of the external components that are specified in `Externals.cfg`:
 
         | Component   |  Hash        |
         | ----------- | ------------ |

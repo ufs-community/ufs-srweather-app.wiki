@@ -5,20 +5,25 @@
    cd ufs-srweather-app
 ```
 
-2. Build RRFS-CMAQ:
+2. Check out the common external components:
+
+
+3. Build RRFS-CMAQ:
 ```
-   ./devbuild.sh --platform=hera --app=ATMAQ --extrn=YES
+   ./devbuild.sh -p=[machine] -a=ATMAQ
 ```
+where `[machine]` is `hera`.
+
 Note) DA is not available in this version.
 
-3. Set up the user-specific configuration:
+4. Set up the user-specific configuration:
 ```
    cd regional_workflow/ush
    cp [sample script] config.sh
 ```
 Sample scripts can be found in `regional_workflow/ush/sample_config/`.
 
-4. Load the python environment for the workflow:
+5. Load the python environment for the workflow:
 ```
    module use ../../modulefiles
    module load wflow_[machine]
@@ -26,12 +31,12 @@ Sample scripts can be found in `regional_workflow/ush/sample_config/`.
 ```
 where `[machine]` is `hera`.
 
-5. Generate the workflow:
+6. Generate the workflow:
 ```
    ./generate_FV3LAM_wflow.sh
 ```
 
-6. Run the workflow:
+7. Run the workflow:
 ```
    cd [EXPT_BASEDIR]/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh

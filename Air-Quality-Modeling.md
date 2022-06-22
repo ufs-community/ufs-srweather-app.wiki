@@ -6,7 +6,9 @@
 ```
 
 2. Check out the common external components:
-
+```
+   ./manage_externals/checkout_externals
+```
 
 3. Build RRFS-CMAQ:
 ```

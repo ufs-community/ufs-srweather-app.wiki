@@ -8,7 +8,7 @@ This wiki includes a Getting Started section below with recommendations for new 
 
 ## Getting Started
 
-Before running the Short-Range Weather (SRW) Application, should determine under which of the four [levels of support](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Cheyenne). Levels 3 & 4 include some personal computers or non-NOAA-affiliated HPC systems. 
+Before running the Short-Range Weather (SRW) Application, users should determine which of the four [levels of support](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Cheyenne). Levels 3 & 4 include some personal computers or non-NOAA-affiliated HPC systems. 
 
 The Quick Start Chapter provided in the User's Guide is an excellent place for new users to begin. It provides details on how to clone the SRW App, build it, and run a forecast. Users can access the documentation for the SRW App version that they plan to run.
 
@@ -20,7 +20,8 @@ Depending on what you are doing, you may need different versions of the Users Gu
 | Version | Description |
 | :---    | :--- |
 | [Develop Branch/Latest](https://ufs-srweather-app.readthedocs.io/en/develop) | Documentation for the head of the development branch. This may have gaps and errors. |
-| [Tag ufs-v1.0.1](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1) | Documentation for the most recent release and the version currently used in the [Getting Started](https://github.com/ufs-community/ufs-srweather-app/wiki/Getting-Started) section. |
+| [Release v2.0.0 Branch](https://ufs-srweather-app.readthedocs.io/en/release-public-v2/) | Documentation for the most recent release (v2.0.0). |
+| [Tag ufs-v1.0.1](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1) | Documentation for the v1.0.1 release. |
 | [Tag ufs-v1.0.0](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0) | Documentation for the v1.0.0 release. |
 
 Users can also get expert help through a community forum.

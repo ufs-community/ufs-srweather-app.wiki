@@ -31,7 +31,7 @@ Sample scripts can be found in `regional_workflow/ush/sample_config/`.
    module load wflow_[machine]
    conda activate regional_workflow
 ```
-where `[machine]` is `hera`.
+where `[machine]` is `hera`, or `orion`.
 
 6. Generate the workflow:
 ```

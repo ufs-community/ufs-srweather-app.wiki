@@ -14,7 +14,7 @@
 ```
    ./devbuild.sh -p=[machine] -a=ATMAQ
 ```
-where `[machine]` is `hera`.
+where `[machine]` is `hera`, or `orion`.
 
 Note) DA is not available in this version.
 

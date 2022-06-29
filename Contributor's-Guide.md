@@ -174,11 +174,12 @@ Here is the template that is provided when developers click "Create pull request
 
 #### Additional Guidance
 
-**TITLE:** Titles should give code reviewers a clear idea of what the change will do in approximately 5-10 words. Some good examples from the past:
+**TITLE:** Titles should start with the branch name in brackets and should give code reviewers a clear idea of what the change will do in approximately 5-10 words. Some examples:
 
-    * Make thompson_mynn_lam3km ccpp suite available
-    * Fix module loads on Hera
-    * Add support for Rocoto with generic LINUX platform
+    * [develop] Make thompson_mynn_lam3km ccpp suite available
+    * [release/public-v2] Add a build_linux_compiler modulefile
+    * [develop] Fix module loads on Hera
+    * [develop] Add support for Rocoto with generic LINUX platform
 
 All of the above examples concisely describe the changes contained in the pull request. The title will not get cut off in emails and web pages. In contrast, here are some made-up (but plausible) examples of BAD pull request titles:
 
@@ -196,7 +197,7 @@ All of the above examples concisely describe the changes contained in the pull r
 * **Indicate the scope of the PR.** If the PR is extremely minor (e.g., change to the README file), indicate this in the PR message. If it is an extensive PR, the developer should test it on as many platforms as possible and stress the necessity that it be tested on systems for which they do not have access.
 * **Clarify in the PR message where the code has been tested.** At a minimum, code should be tested on the platform where code modification has taken place. It should also be tested on machines where code modifications will impact results. If the developer does not have access to these platforms, this should be noted in the PR. 
 * **Follow separation of concerns.** For example, module loads are only handled in the appropriate modulefiles, Rocoto always sets the work directory, j-jobs make the work directory, and ex-scripts require the work directory to exist.
-* **Label PR status appropriately.** If the PR is not completely ready to be merged please add a “draft” or “do not merge” label. Urgent PRs should be marked "high priority." All PRs should have a type label (e.g., "bug," "enhancement"). Labels can be added on the right-hand side of a submitted PR request by clicking on the gear icon beside "Labels" (below the list of Reviewers).
+* **Label PR status appropriately.** If the PR is not completely ready to be merged please add a "Work In Progress" label. Urgent PRs should be marked "high priority." All PRs should have a type label (e.g., "bug," "enhancement"). Labels can be added on the right-hand side of a submitted PR request by clicking on the gear icon beside "Labels" (below the list of Reviewers).
 * **Target subject matter experts (SMEs) among the code management team.** When possible, tag team members who are familiar with the modifications made in the PR so that the code management team can provide effective and streamlined PR reviews and approvals. Developers can tag SMEs by selecting the gear icon next to "Assignees" (under the Reviewers list) and adding the appropriate names. 
 * **Schedule a live code review** if the PR is exceptionally complex in order to brief members of the code management team on the PR either in-person or through a teleconference. Developers should indicate in the PR message that they are interested in a live code review if they believe that it would be beneficial. 
 
@@ -284,6 +285,7 @@ The `ufs-srweather-app` repository uses the established workflow end-to-end (WE2
 
 Before opening a PR, a minimum set of tests should be run: 
  * At least one end-to-end test (preferably a fundamental test suite) should be run on at least one supported platform
+    * Code owners should run the fundamental test suite on their own PRs.
  * Any new functionality should be tested explicitly, and tests should be described in detail in the PR message. Depending on the impact of this functionality, this test should be added to the WE2E suite of fundamental or comprehensive tests. 
 
 **Updating the Testing Suite:** When new capabilities are added or new bugs/issues are discovered, WE2E tests should be created and/or modified to verify that new features are not broken in subsequent PRs. For example, if a new physics suite is introduced, it may be possible to alter an existing test rather than creating an entirely new test. Code developers introducing new capabilities should work with code managers to provide the proper configuration files, data, and other information necessary to create new tests for these capabilities.

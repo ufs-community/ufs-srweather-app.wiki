@@ -9,12 +9,12 @@ The main development branch for the `ufs-srweather-app` repository is `develop`.
 
 The `develop` branch is protected by the code management team:
 1. Pull requests for this branch require approval by at least two code reviewers.
-1. A code manager should perform the review and the merge, but other contributors are welcome to provide comments/suggestions.
+1. A code manager should perform at least one of the reviews and the merge, but other contributors are welcome to provide comments/suggestions.
 
 
 ### Code Management Team
 
-Scientists from across multiple labs and organizations have volunteered to review pull requests for the `develop` branch:
+Scientists from multiple labs and organizations have volunteered to review pull requests for the `develop` branch:
 
     
 | **Organization** | **Reviewers**                                    |
@@ -24,6 +24,9 @@ Scientists from across multiple labs and organizations have volunteered to revie
 |                  | Ratko Vasic (@RatkoVasic-NOAA)                   |
 | EPIC             | Mark Potts (@mark-a-potts)                       |
 |                  | Jong Kim (@jkbk2004)                             |
+|                  | Natalie Perlin (@natalie-perlin)                 |
+|                  | Gillian Petro (@gspetro-NOAA)                    |
+|                  | Edward Snyder (@EdwardSnyder-NOAA)               |
 | GLERL/UM         | David Wright (@dmwright526)                      |
 | GSL              | Jeff Beck (@JeffBeck-NOAA)                       |
 |                  | Gerard Ketefian (@gsketefian)                    |
@@ -40,7 +43,7 @@ Scientists from across multiple labs and organizations have volunteered to revie
 
 The steps below should be followed in order to make changes to the `develop` branch of the `ufs-srweather-app` repository. Communication with code managers and the code management team throughout the process is encouraged.
 
-1. **Issue** - Open an issue to document changes. Click [here](https://github.com/ufs-community/ufs-srweather-app/issues/new/choose) to open a new `ufs-srweather-app` issue or see Opening an Issue for detailed instructions. 
+1. **Issue** - Open an issue to document changes. Click [here](https://github.com/ufs-community/ufs-srweather-app/issues/new/choose) to open a new `ufs-srweather-app` issue or see the section on _Opening an Issue_ below for detailed instructions. 
 1. **GitFlow** - Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model) procedures for development. 
 1. **Fork the repository** - Read more [here](https://docs.github.com/en/get-started/quickstart/fork-a-repo) about forking in GitHub.
 1. **Create a branch** - Create a branch in your fork of the authoritative repository. Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model) conventions when creating the branch. Branches should be named as follows, where [name] is a one-word description of the branch:
@@ -49,7 +52,7 @@ The steps below should be followed in order to make changes to the `develop` bra
    * **enhancement/[name]:** Improves an existing portion of the code
    * **textonly/[name]:** Changes elements of the repository that do not impact program output or log files (e.g., changes to README, documentation, comments, changing quoted Registry elements, white space alignment). Any change which does not impact the compiled code in any way should fall under this category.
          
-1. **Development** - Perform and test changes in the branch. Document work in the issue and mention the issue number in commit messages to link your work to the issue (e.g., ``commit -m "Issue #23 - <commit message>"``). Test code modifications on as many platforms as possible, and request help with further testing from the code management team when unable to test on all platforms. Document changes to the workflow and capabilities (either in the ``.rst`` files or separately) so that the SRW App documentation stays up-to-date. 
+1. **Development** - Perform and test changes in the branch. Document work in the issue and mention the issue number in commit messages to link your work to the issue (e.g., ``commit -m "Issue #23 - <commit message>"``). Test code modifications on as many platforms as possible, and request help with further testing from the code management team when unable to test on all platforms. Document changes to the workflow and capabilities (preferably in the ``.rst`` files) so that the SRW App documentation stays up-to-date. 
 1. **Pull request** - When ready to merge changes back to the ``develop`` branch, the code developer should initiate a pull request (PR) of the feature branch into the ``develop`` branch. Read [here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) about pull requests in GitHub. When a PR is initiated, the PR Template autofills. Developers should use the template to provide information about the PR in the proper fields. See the guidelines in the Making a Pull Request section for more details on making a good pull request. Developers should also tag all relevant reviewers from the code management team to the PR.
 1. **Merge** - When review and testing are complete, a code manager will merge the PR into `develop`. PRs that are not ready for merging should have a "Work in Progress" label on them. 
 1. **Cleanup** - After the PR is merged, the code developer should delete the branch on their fork and close the issue.

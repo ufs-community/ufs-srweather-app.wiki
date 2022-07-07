@@ -282,12 +282,27 @@ All changes should be associated with a GitHub Issue. If developers are working 
 
 ## Testing
 
-The `ufs-srweather-app` repository uses the established workflow end-to-end (WE2E) testing framework (see the User's Guide chapter on [WE2E tests](https://ufs-srweather-app.readthedocs.io/en/develop/WE2Etests.html)) to implement two tiers of testing: fundamental and comprehensive. **Fundamental testing** consists of a lightweight set of tests that can be automated and run regularly on each [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platform. These are mostly low-resolution tests and cover a wide scope of capabilities to ensure that there are no major, obvious faults in the underlying code. **Comprehensive testing** includes the entire set of WE2E tests. 
+The `ufs-srweather-app` repository uses the established workflow end-to-end (WE2E) testing framework (see the User's Guide chapter on [WE2E tests](https://ufs-srweather-app.readthedocs.io/en/develop/WE2Etests.html)) to implement two tiers of testing: fundamental and comprehensive. **Fundamental testing** consists of a lightweight set of tests that can be automated and run regularly on each [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platform. These tests verify that there are no major, obvious faults in the underlying code when running common combinations of grids, input data, and physics suites. **Comprehensive testing** includes the entire set of WE2E tests. 
 
 Before opening a PR, a minimum set of tests should be run: 
- * At least one end-to-end test (preferably a fundamental test suite) should be run on at least one supported platform
-    * Code owners should run the fundamental test suite on their own PRs.
+ * At least one end-to-end test (preferably the entire fundamental test suite) should be run on at least one supported platform
+    * Code owners should run the entire fundamental test suite on their own PRs either manually or by adding the label ``run_we2e_fundamental_tests`` to their PR. 
  * Any new functionality should be tested explicitly, and tests should be described in detail in the PR message. Depending on the impact of this functionality, this test should be added to the WE2E suite of fundamental or comprehensive tests. 
+
+**Testing on Jenkins**
+
+[Jenkins](https://www.jenkins.io/) is an "open source automation server" that allows users to automate code testing. In the SRW App, developers with write, maintain, or admin [roles](https://docs.github.com/en/organizations/managing-access-to-your-organizations-repositories/repository-roles-for-an-organization) on the SRW App repository can add labels to their PR that automatically initiate particular test suites. 
+
+The following automated testing labels are available (or will be soon) for the SRW App:
+   * `run_ci`
+   * Coming Soon: `run_we2e_comprehensive_tests`
+   * Coming Soon: `run_we2e_fundamental_tests`
+
+Developers with permissions should run the fundamental test suites on their own PRs by adding the `run_we2e_fundamental_tests` label to their PR once it becomes available. Developers without the appropriate permissions should communicate with the code management team to ensure that the fundamental tests are run on their PR. 
+
+The results of the tests can be viewed by anyone on GitHub. Users must scroll down to the bottom of the PR, where PR approvals, checks, and conflicts are listed. Under checks, GitHub will list which checks have passed and which have failed. Users can click on "Details" beside each check to see the Jenkins log files. This will take users to the Jenkins page with information on their PR's tests. 
+
+Once on the [Jenkins](https://jenkins-epic.woc.noaa.gov) page specific to the PR check in question, users can view all of the testing output, including "artifacts" from the build. To do this, users must click on the arrow icon in the top right corner of the page. Then, in the lefthand navigation menu, they can click on _S3 Artifacts_ and download any files listed there for in-depth review.
 
 **Updating the Testing Suite:** When new capabilities are added or new bugs/issues are discovered, WE2E tests should be created and/or modified to verify that new features are not broken in subsequent PRs. For example, if a new physics suite is introduced, it may be possible to alter an existing test rather than creating an entirely new test. Code developers introducing new capabilities should work with code managers to provide the proper configuration files, data, and other information necessary to create new tests for these capabilities.
 

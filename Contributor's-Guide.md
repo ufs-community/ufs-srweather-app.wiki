@@ -41,7 +41,7 @@ Scientists from multiple labs and organizations have volunteered to review pull 
 
 ## Contribution Process
 
-The steps below should be followed in order to make changes to the `develop` branch of the `ufs-srweather-app` repository. Communication with code managers and the code management team throughout the process is encouraged.
+The steps below should be followed in order to make changes to the `develop` branch of the `ufs-srweather-app` or `regional_workflow` repository. Communication with code managers and the code management team throughout the process is encouraged.
 
 1. **Issue** - Open an issue to document changes. Click [here](https://github.com/ufs-community/ufs-srweather-app/issues/new/choose) to open a new `ufs-srweather-app` issue or see the section on _Opening an Issue_ below for detailed instructions. 
 1. **GitFlow** - Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model) procedures for development. 

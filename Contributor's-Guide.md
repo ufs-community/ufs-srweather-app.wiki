@@ -246,7 +246,7 @@ The ``regional_workflow`` repository must not contain source code for compiled p
 
 **Workflow Design:** Follow the [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards) for what is incorporated in each layer of the workflow. This is particularly important in the `scripts` directory. 
 
-**Modulefiles:** All official platforms should have an environment file that can be sourced to provide the appropriate python packages and other settings for the platform. 
+**Modulefiles:** All official platforms should have a modulefile that can be sourced to provide the appropriate python packages and other settings for the platform. 
 
 **Management of the Configuration File:** New configurable options must be consistent with existing configurable options. Add necessary checks on acceptable options where applicable. Add appropriate default values.
 

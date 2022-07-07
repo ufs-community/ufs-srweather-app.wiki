@@ -11,13 +11,13 @@ Pre-configured platforms are platforms where all of the required software librar
 
 | Platform            | Compilers used          | HPC-Stack/spack-stack Installation | System Documentation                                                |
 |---------------------|-------------------------|------------------------------------|-----------------------------------|
-| Cheyenne            | Intel 19.1.1  | /glade/p/ral/jntp/GMTB/tools/hpc-stack-v1.2.0/modulefiles/stack | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
-| Cheyenne            | GNU 10.1.0     | /glade/p/ral/jntp/GMTB/tools/hpc-stack-v1.2.0/modulefiles/stack    | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
+| Cheyenne            | Intel 19.1.1  | /glade/work/epicufsrt/GMTB/tools/intel/2022.1/hpc-stack-v1.2.0_6eb6/modulefiles/stack | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
+| Cheyenne            | GNU 10.1.0     | /glade/work/epicufsrt/GMTB/tools/gnu/11.2.0/hpc-stack-v1.2.0/modulefiles/stack    | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
 | Hera                | Intel 18.0.5.274  | /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
 | Jet (k-jet)         | Intel 18.0.5.274  | /lfs4/HFIP/hfv3gfs/nwprod/hpc-stack/libs/modulefiles/stack | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
 | Orion               | Intel 18.0.5  | /apps/contrib/NCEP/libs/hpc-stack/modulefiles/stack        | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       
 | Gaea        | Intel-18.0.6.288 |  /lustre/f2/pdata/ncep_shared/hpc-stack/modulefiles/stack    | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
-| NOAA Cloud  | Intel-oneapi   |  /contrib/spack-stack/apps/srw-app-test/modulefiles/Core    | https://clouddocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page     |
+| NOAA Cloud  | Intel-oneapi   |  /contrib/spack/apps/ufs-srw-public-v2/modulefiles/Core    | https://clouddocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page     |
 
 ## Support Level 2:  Configurable Platforms
 

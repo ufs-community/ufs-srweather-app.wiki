@@ -282,12 +282,12 @@ All changes should be associated with a GitHub Issue. If developers are working 
 
 ## Testing
 
-The `ufs-srweather-app` repository uses the established workflow end-to-end (WE2E) testing framework (see the User's Guide chapter on [WE2E tests](https://ufs-srweather-app.readthedocs.io/en/develop/WE2Etests.html)) to implement two tiers of testing: fundamental and comprehensive. **Fundamental testing** consists of a lightweight set of tests that can be automated and run regularly on each [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platform. These tests verify that there are no major, obvious faults in the underlying code when running common combinations of grids, input data, and physics suites. **Comprehensive testing** includes the entire set of WE2E tests. 
+The `ufs-srweather-app` repository uses the established workflow end-to-end (WE2E) testing framework (see the User's Guide chapter on [WE2E tests](https://ufs-srweather-app.readthedocs.io/en/develop/WE2Etests.html)) to implement two tiers of testing: fundamental and comprehensive. **Fundamental testing** consists of a lightweight set of tests that can be automated and run regularly on each [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platform. These tests verify that there are no major, obvious faults in the underlying code when running common combinations of grids, input data, and physics suites. **Comprehensive testing** includes the entire set of WE2E tests and covers a broader range of capabilities, configurations, and components. 
 
 Before opening a PR, a minimum set of tests should be run: 
  * At least one end-to-end test (preferably the entire fundamental test suite) should be run on at least one supported platform
     * Code owners should run the entire fundamental test suite on their own PRs either manually or by adding the label ``run_we2e_fundamental_tests`` to their PR. 
- * Any new functionality should be tested explicitly, and tests should be described in detail in the PR message. Depending on the impact of this functionality, this test should be added to the WE2E suite of fundamental or comprehensive tests. 
+ * Any new functionality should be tested explicitly, and these tests should be described in detail in the PR message. Depending on the impact of this functionality, new tests should be added to the WE2E suite of fundamental or comprehensive tests. 
 
 **Testing on Jenkins**
 
@@ -295,8 +295,8 @@ Before opening a PR, a minimum set of tests should be run:
 
 The following automated testing labels are available (or will be soon) for the SRW App:
    * `run_ci`
-   * Coming Soon: `run_we2e_comprehensive_tests`
-   * Coming Soon: `run_we2e_fundamental_tests`
+   * _Coming Soon:_ `run_we2e_comprehensive_tests`
+   * _Coming Soon:_ `run_we2e_fundamental_tests`
 
 Developers with permissions should run the fundamental test suites on their own PRs by adding the `run_we2e_fundamental_tests` label to their PR once it becomes available. Developers without the appropriate permissions should communicate with the code management team to ensure that the fundamental tests are run on their PR. 
 

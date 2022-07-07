@@ -2,7 +2,7 @@
 
 **Release Notes**
 
-The UFS Community is proud to announce the public release (version 2.0.0) of the UFS Short-Range Weather Application. This newly updated weather application is designed for short-range (up to two days) regional forecasts located anywhere on the globe. It contains the Common Community Physics Package (CCPP) v6.0.0, version 10.1.0 of the Unified Post Processor (UPP), and version 3.0.0 of the UFS Weather Model. Documentation has been significantly enhanced, and numerous test cases with all associated data files are now available to the public. The application is highly portable and detailed instructions describe how to build and run on a wide variety of platforms, including Ubuntu Linux and MacOS.
+The UFS Community is proud to announce the public release (version 2.0.0) of the UFS Short-Range Weather Application. This newly updated weather application is designed for short-range (up to two days) regional forecasts located anywhere on the globe. It contains the Common Community Physics Package (CCPP) v6.0.0, version 10.1.0 of the Unified Post Processor (UPP), and version 3.0.0 of the UFS Weather Model. Documentation has been significantly enhanced, and numerous test cases with all associated data files are now available to the public. The application is highly portable, and detailed instructions describe how to build and run on a wide variety of platforms, including Ubuntu Linux and MacOS.
 
 **Known Issues**
 

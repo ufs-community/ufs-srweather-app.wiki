@@ -33,7 +33,8 @@
 #### Models
  * [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]
  * [[UFS Subseasonal to Seasonal Model|https://github.com/ufs-community/ufs-s2s-model/wiki]]
- * [[UFS Hurricane Analysis and Forecast System Model|https://github.com/ufs-community/ufs-hafs-model/wiki]]
+ * [[UFS Hurricane Analysis and Forecast System Model|https://github.com/ufs-community/HAFS]]
 
 #### Utilities
- * [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack) - builds bundled library dependencies
+ * [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack) - builds bundled library dependencies using a script-based method
+ * [spack-stack](https://github.com/NOAA-EMC/spack-stack) - builds bundled library dependencies using a Spack-based package installation method

@@ -37,7 +37,7 @@ where `[machine]` is `wcoss_dell_p3`, `hera`, or `orion`.
 
 5. Set up the user-specific configuration:
 ```
-   cd ../regional_workflow/ush
+   cd regional_workflow/ush
    cp config.community.sh config.sh (or, cp config.nco.sh config.sh)
 ```
 Edit `config.sh` as needed. 

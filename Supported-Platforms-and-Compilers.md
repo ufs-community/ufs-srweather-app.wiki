@@ -7,7 +7,7 @@ Four levels of support have been defined for the UFS Short Range Weather (SRW) A
 
 ## Support Level 1:  Pre-Configured Platforms
 
-Pre-configured platforms are platforms where all of the required libraries for building community releases of UFS models and applications are available in a central place. That means bundled libraries (NCEPLIBS) and third-party libraries (NCEP-external) have both been built. Applications and models are expected to build and run out of the box. Users must have access to these systems in order to use them.
+Pre-configured platforms are platforms where all of the required software libraries for building community releases of UFS models and applications are available in a central place via HPC-Stack or spack-stack. Applications and models are expected to build and run out of the box. Users must have access to these systems in order to use them.
 
 | Platform            | Compilers used          | HPC-Stack/spack-stack Installation | System Documentation                                                |
 |---------------------|-------------------------|------------------------------------|-----------------------------------|

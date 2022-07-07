@@ -270,8 +270,8 @@ All changes should be associated with a GitHub Issue. If developers are working 
  * Modifications should not break any existing supported capabilities on any supported platforms.
  * Developers will not be required to run tests on *all* supported platforms, but if a failure is pointed out by another reviewer (or by automated testing), then the developer should work with reviewers and code managers to ensure that the problem is resolved prior to merging.
  * If possible, developers should run a fundamental test suite (see the Testing section below) on at least one supported platform and report on the outcome in the PR template.
- * If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather-app` should be opened to update the regional_workflow hash. 
- * Update the `.rst` documentation files where appropriate as part of the PR. If necessary, contributors may update the documentation in a subsequent PR. In these cases, the contributor should open an issue reflecting the need for documentation and include the issue number and explanation in the Documentation section of the initial PR template. 
+ * If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather-app` should be opened to update the `regional_workflow` hash. 
+ * Update the `.rst` documentation files where appropriate as part of the PR. If necessary, contributors may update the documentation in a subsequent PR. In these cases, the contributor should open an issue reflecting the need for documentation and include the issue number and explanation in the Documentation section of their initial PR. 
 
 **Guidelines for New Features:**
 

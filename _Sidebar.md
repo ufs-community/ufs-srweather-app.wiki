@@ -25,9 +25,10 @@
 ### Wiki Links
  * [[UFS|https://github.com/ufs-community/ufs/wiki]]
 
-#### Applications (include workflow)
+#### Applications & Workflows
  * [[UFS Medium Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
- * [[UFS Short Range Weather Application|https://github.com/ufs-community/ufs-srweather-app/wiki]]
+ * [[Regional Workflow|https://github.com/ufs-community/regional_workflow/wiki]]
+ * [[Global Workflow|https://github.com/NOAA-EMC/global-workflow/wiki]]
 
 #### Models
  * [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]

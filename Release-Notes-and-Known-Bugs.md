@@ -6,7 +6,8 @@ The UFS Community is proud to announce the public release (version 2.0.0) of the
 
 **Known Issues**
 
-On MacOS, users must run `brew install bash` (before using brew to upgrade bash) and `brew install gsed`.
+On MacOS, users must run `brew install bash` before using brew to upgrade bash. 
+MacOS users also need to run `brew install gsed`.
 
 Bash/dash issue: 
 On some systems, `.sh` points to bin/dash instead of bin/bash. On these systems, users can run `sed -i -e 's/bin\/sh/bin\/bash/g' *.sh` to resolve the issue. 

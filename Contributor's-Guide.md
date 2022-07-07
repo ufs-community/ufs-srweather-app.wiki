@@ -248,7 +248,7 @@ The ``regional_workflow`` repository must not contain source code for compiled p
 
 **Modulefiles:** All official platforms should have a modulefile that can be sourced to provide the appropriate python packages and other settings for the platform. 
 
-**Management of the Configuration File:** New configurable options must be consistent with existing configurable options. Add necessary checks on acceptable options where applicable. Add appropriate default values.
+**Management of the Configuration File:** New configurable options must be consistent with existing configurable options and be documented in `docs/UsersGuide/source/ConfigWorkflow.rst`. Add necessary checks on acceptable options where applicable. Add appropriate default values in `config_defaults.sh`.
 
 **Management of Template Files:** If a new configurable option is required in an existing template, it must be handled similarly to its counterparts in the scripts that fill in the template.
 

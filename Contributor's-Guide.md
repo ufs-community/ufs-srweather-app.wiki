@@ -208,7 +208,7 @@ All of the above examples concisely describe the changes contained in the pull r
 
 ### General
 
-Platform-specific settings should be handled only through configuration and module files, not in code or scripts.
+Platform-specific settings should be handled only through configuration and modulefiles, not in code or scripts.
 
 ### SRW Application
 
@@ -222,11 +222,11 @@ Externals.cfg
 Build system
  * Each component should build with CMake
  * Each component should build with Intel compilers on official [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platforms and with GNU or Intel compilers on other platforms. 
- * Each component should have a mechanism for platform independence (i.e., no hard-coded machine-specific settings outside of established environment, configuration, and module files). 
+ * Each component should have a mechanism for platform independence (i.e., no hard-coded machine-specific settings outside of established environment, configuration, and modulefiles). 
  * Each component should build with the latest release of the [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack). 
 
-Module files (env files)
- * Each component should build using the common modules located in the ``env/srw_common`` file.
+Modulefiles
+ * Each component should build using the common modules located in the ``modulefiles/srw_common`` file.
 
 
 ### Regional Workflow
@@ -246,7 +246,7 @@ The ``regional_workflow`` repository must not contain source code for compiled p
 
 **Workflow Design:** Follow the [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards) for what is incorporated in each layer of the workflow. This is particularly important in the `scripts` directory. 
 
-**Module files (env files):** All official platforms should have an environment file that can be sourced to provide the appropriate python packages and other settings for the platform. 
+**Modulefiles:** All official platforms should have an environment file that can be sourced to provide the appropriate python packages and other settings for the platform. 
 
 **Management of the Configuration File:** New configurable options must be consistent with existing configurable options. Add necessary checks on acceptable options where applicable. Add appropriate default values.
 

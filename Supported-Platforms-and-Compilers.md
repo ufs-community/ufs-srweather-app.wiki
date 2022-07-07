@@ -21,7 +21,7 @@ Pre-configured platforms are platforms where all of the required software librar
 
 ## Support Level 2:  Configurable Platforms
 
-Configurable platforms are platforms where HPC-Stack or spack-stack are not available in a central place but are expected to install successfully. Applications and models are expected to build and run once the required software stack is built. Users must have access to these systems in order to use them.  
+Configurable platforms are platforms where HPC-Stack or spack-stack are not available in a centralized location but are expected to install successfully. Applications and models are expected to build and run once the required software stack is built. Users must have access to these systems in order to use them.  
 
 | Platform            | Compilers used          | System Documentation                                                |
 |---------------------|-------------------------|---------------------------------------------------------------------|

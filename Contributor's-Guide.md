@@ -118,7 +118,7 @@ For all issue reports, indicate whether this is an issue that you plan to work o
 
 All changes to the SRW App `develop` branch should be handled via GitHub’s “Pull Request” (PR) functionality from a branch in the developer’s fork. Developers must follow the template PR instructions below and provide links to the relevant GitHub issue(s). They must also indicate which tests were run on which machines. 
 
-Pull requests will be reviewed and approved by at least two code managers. When a PR has met the requirements and been approved by code reviewers, a code manager will merge the PR. 
+Pull requests will be reviewed and approved by at least two code reviewers. When a PR has met the requirements and been approved by code reviewers, a code manager will merge the PR. 
 
 
 **Note:**

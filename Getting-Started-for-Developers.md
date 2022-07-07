@@ -82,6 +82,6 @@ Development of the UFS Short-Range Weather App and its subcomponents, such as th
     ```
 You are ready to begin development by modifying or adding files.
 
-Information about code development in the ``regional_workflow`` repository is [here](https://github.com/NOAA-EMC/regional_workflow/wiki/Code-development-and-review-in-the-regional_workflow-repository).
+Guidelines for code development in the ``ufs-srweather-app`` and ``regional_workflow`` repositories are [here](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide).
 
 Information about code development in the UFS Weather Model is [here](https://github.com/ufs-community/ufs-weather-model/wiki/Developing-Code).

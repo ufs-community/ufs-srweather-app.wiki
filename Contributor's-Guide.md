@@ -53,7 +53,7 @@ The steps below should be followed in order to make changes to the `develop` bra
    * **textonly/[name]:** Changes elements of the repository that do not impact program output or log files (e.g., changes to README, documentation, comments, changing quoted Registry elements, white space alignment). Any change which does not impact the compiled code in any way should fall under this category.
          
 1. **Development** - Perform and test changes in the branch. Document work in the issue and mention the issue number in commit messages to link your work to the issue (e.g., ``commit -m "Issue #23 - <commit message>"``). Test code modifications on as many platforms as possible, and request help with further testing from the code management team when unable to test on all platforms. Document changes to the workflow and capabilities (preferably in the ``.rst`` files) so that the SRW App documentation stays up-to-date. 
-1. **Pull request** - When ready to merge changes back to the ``develop`` branch, the code developer should initiate a pull request (PR) of the feature branch into the ``develop`` branch. Read [here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) about pull requests in GitHub. When a PR is initiated, the PR Template autofills. Developers should use the template to provide information about the PR in the proper fields. See the guidelines in the Making a Pull Request section for more details on making a good pull request. Developers should also tag all relevant reviewers from the code management team to the PR.
+1. **Pull request** - When ready to merge changes back to the ``develop`` branch, the code developer should initiate a pull request (PR) of the feature branch into the ``develop`` branch. Read [here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) about pull requests in GitHub. When a PR is initiated, the PR Template autofills. Developers should use the template to provide information about the PR in the proper fields. See the guidelines in the _Making a Pull Request_ section for more details on making a good pull request. Developers should also tag all relevant reviewers from the code management team to the PR.
 1. **Merge** - When review and testing are complete, a code manager will merge the PR into `develop`. PRs that are not ready for merging should have a "Work in Progress" label on them. 
 1. **Cleanup** - After the PR is merged, the code developer should delete the branch on their fork and close the issue.
 
@@ -93,8 +93,6 @@ Choose from three options:
 
 1. [Feature Request](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=): New features and feature enhancements fall under this category. Propose features and enhancements using the following template. Optional sections may be deleted.
 
-        .. code-block:: console
-
             ## Description
             Provide a clear and concise description of the problem to be solved.
 
@@ -109,7 +107,7 @@ Choose from three options:
             Directly reference any issues or PRs in this or other repositories 
             that this is related to, and describe how they are related.
 
-1. [Text-Only Changes](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=textonly&template=textonly_request.md&title=): Propose text-only changes using the "Text-only request" template. This template's content is the same as for the "Feature Request" template above. 
+1. [Text-Only Changes](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=textonly&template=textonly_request.md&title=): Propose text-only changes using the "Text-only request" template. This template's content is the same as the "Feature Request" template above. 
 
 1. [Other](https://github.com/ufs-community/ufs-srweather-app/issues/new): Open a blank issue, and use the "Feature Request" template above as a starting point to describe the issue. 
 
@@ -132,7 +130,7 @@ Pull requests will be reviewed and approved by at least two code managers. When 
 
 #### PR Template
 
-Here is the template that is provided when developers click "Create pull request:"
+Here is the template that is provided when developers click "Create pull request":
 
     - Update develop to head at ufs-community
     - Use this template to give a detailed message describing the change 
@@ -177,7 +175,7 @@ Here is the template that is provided when developers click "Create pull request
 
 #### Additional Guidance
 
-**TITLE:** Titles should start with the branch name in brackets and should give code reviewers a clear idea of what the change will do in approximately 5-10 words. Some examples:
+**TITLE:** Titles should start with the branch name in brackets and should give code reviewers a clear idea of what the change will do in approximately 5-10 words. Some good examples:
 
     * [develop] Make thompson_mynn_lam3km ccpp suite available
     * [release/public-v2] Add a build_linux_compiler modulefile
@@ -187,7 +185,7 @@ Here is the template that is provided when developers click "Create pull request
 All of the above examples concisely describe the changes contained in the pull request. The title will not get cut off in emails and web pages. In contrast, here are some made-up (but plausible) examples of BAD pull request titles:
 
     * Bug fixes (Bug fixes on what part of the code?)
-    * Changes to surface scheme (What kind of changes? What surface scheme?)
+    * Changes to surface scheme (What kind of changes? Which surface scheme?)
 
 **DESCRIPTION OF CHANGES:** The first line of the description should be a single-line "purpose" for this change. Note the type of change (i.e., bug fix, feature, enhancement, text-only). Summarize the problem, proposed solution, and required changes. If this is an enhancement or new feature, describe why the change is important.
 
@@ -200,7 +198,7 @@ All of the above examples concisely describe the changes contained in the pull r
 * **Indicate the scope of the PR.** If the PR is extremely minor (e.g., change to the README file), indicate this in the PR message. If it is an extensive PR, the developer should test it on as many platforms as possible and stress the necessity that it be tested on systems for which they do not have access.
 * **Clarify in the PR message where the code has been tested.** At a minimum, code should be tested on the platform where code modification has taken place. It should also be tested on machines where code modifications will impact results. If the developer does not have access to these platforms, this should be noted in the PR. 
 * **Follow separation of concerns.** For example, module loads are only handled in the appropriate modulefiles, Rocoto always sets the work directory, j-jobs make the work directory, and ex-scripts require the work directory to exist.
-* **Label PR status appropriately.** If the PR is not completely ready to be merged please add a "Work In Progress" label. Urgent PRs should be marked "high priority." All PRs should have a type label (e.g., "bug," "enhancement"). Labels can be added on the right-hand side of a submitted PR request by clicking on the gear icon beside "Labels" (below the list of Reviewers).
+* **Label PR status appropriately.** If the PR is not completely ready to be merged please add a "Work In Progress" label. Urgent PRs should be marked "high priority." If the PR is not completely ready to be merged please add a "Work in Progress" label. Urgent PRs should be marked "high priority." All PRs should have a type label (e.g., "bug," "enhancement"). Labels can be added on the right-hand side of a submitted PR request by clicking on the gear icon beside "Labels" (below the list of Reviewers). If users do not have the permissions to add a label to their PR, they should request that appropriate labels be added as part of their PR description.
 * **Target subject matter experts (SMEs) among the code management team.** When possible, tag team members who are familiar with the modifications made in the PR so that the code management team can provide effective and streamlined PR reviews and approvals. Developers can tag SMEs by selecting the gear icon next to "Assignees" (under the Reviewers list) and adding the appropriate names. 
 * **Schedule a live code review** if the PR is exceptionally complex in order to brief members of the code management team on the PR either in-person or through a teleconference. Developers should indicate in the PR message that they are interested in a live code review if they believe that it would be beneficial. 
 

@@ -1,16 +1,18 @@
 # SRW App Contributor's Guide
 
-This Contributor's Guide consists of five sections: 
+This Contributor's Guide consists of several sections: 
  1. Background
  1. Contribution Process
     * Opening an Issue
     * Making a Pull Request
  1. Code and Configuration Standards
- 1. Contributor Requirements
+    * General
+    * SRW App Guidelines
+    * Regional Workflow Guidelines
  1. Testing
 
 ## Background
-
+------------------
 
 ### Authoritative branch
 
@@ -49,6 +51,7 @@ Scientists from multiple labs and organizations have volunteered to review pull 
     
 
 ## Contribution Process
+----------------------------
 
 The steps below should be followed in order to make changes to the `develop` branch of the `ufs-srweather-app` or `regional_workflow` repositories. Communication with code managers and the code management team throughout the process is encouraged.
 
@@ -70,7 +73,9 @@ The steps below should be followed in order to make changes to the `develop` bra
 
 ### Opening an Issue
 
-To open an issue, click on [New Issue](https://github.com/ufs-community/ufs-srweather-app/issues/new/choose) within the `ufs-srweather-app` GitHub repository and/or within the `regional_workflow` repository (depending on where the changes will be made). 
+All changes should be associated with a GitHub Issue. If developers are working on a change, they should search the existing issues in the appropriate repository (`ufs-srweather-app` and/or `regional_workflow`). If an issue does not exist for the work they are doing, they should create one prior to opening a new pull request. 
+
+To open an issue, click on "New Issue" within the `ufs-srweather-app` GitHub repository and/or within the `regional_workflow` repository (depending on where the changes will be made). 
 
 Choose from three options: 
 1. [Bug Report](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=bug&template=bug_report.md&title=): Report specific problems ("bugs") in the code using the following template:
@@ -130,7 +135,7 @@ Pull requests will be reviewed and approved by at least two code reviewers, at l
 
 **Note:**
 
- * If a developer wants to make use of automated testing, any SRW App + regional_workflow dependencies must be opened in PRs from dependent branches of forks belonging to the same user.
+ * If a developer wants to make use of automated testing, any `ufs-srweather-app` + `regional_workflow` dependencies must be opened in PRs from dependent branches of forks belonging to the same user.
  * The `Externals.cfg` file should point to any dependent branches in `regional_workflow` (and other components, if necessary) while those branches are under review. Once the corresponding `regional_workflow` PR has been merged, the developer should update the references in their `Externals.cfg` file to reflect the appropriate hashes in the authoritative repositories. 
  * Developers should mention in their `ufs-srweather-app` PR description that they are temporarily pointing to a branch/hash in their fork of `regional_worklfow` and that it will be updated once the corresponding `regional_workflow` PR is merged.
 
@@ -194,14 +199,14 @@ All of the above examples concisely describe the changes contained in the pull r
     * Bug fixes (Bug fixes on what part of the code?)
     * Changes to surface scheme (What kind of changes? Which surface scheme?)
 
-**DESCRIPTION OF CHANGES:** The first line of the description should be a single-line "purpose" for this change. Note the type of change (i.e., bug fix, feature, enhancement, text-only). Summarize the problem, proposed solution, and required changes. If this is an enhancement or new feature, describe why the change is important.
+**DESCRIPTION OF CHANGES:** The first line of the description should be a single-line "purpose" for this change. Note the type of change (i.e., bug fix, feature/enhancement, text-only). Summarize the problem, proposed solution, and required changes. If this is an enhancement or new feature, describe why the change is important.
 
 **DOCUMENTATION:** Developers should include documentation on new capabilities and enhancements by updating the appropriate `.rst` documentation files in their fork prior to the PR. These documentation updates should be noted in the "Documentation" section of the PR message. If necessary, contributors may submit the `.rst` documentation in a subsequent PR. In these cases, the developers should include any existing documentation in the "Documentation" section of the initial PR message or as a file attachment to the PR. Then, the contributor should open an issue reflecting the need for official `.rst` documentation updates and include the issue number and explanation in the "Documentation" section of the initial PR template.
  
 
 #### Tips, Best Practices, and Protocols to Follow When Issuing a PR
 
-* **Label PR status appropriately.** If the PR is not completely ready to be merged, please add a "Work In Progress" label. Urgent PRs should be marked "high priority." Urgent PRs should be marked "high priority." All PRs should have a type label (e.g., "bug," "enhancement"). Labels can be added on the right-hand side of a submitted PR request by clicking on the gear icon beside "Labels" (below the list of Reviewers). If users do not have the permissions to add a label to their PR, they should request in their PR description that a code manager add the appropriate labels.
+* **Label PR status appropriately.** If the PR is not completely ready to be merged, please add a "Work In Progress" label. Urgent PRs should be marked "high priority." All PRs should have a type label (e.g., "bug," "enhancement"). Labels can be added on the right-hand side of a submitted PR request by clicking on the gear icon beside "Labels" (below the list of reviewers). If users do not have the permissions to add a label to their PR, they should request in their PR description that a code manager add the appropriate labels.
 * **Indicate urgency.** If a PR is particularly urgent, this information should be provided in the PR "Description" section, and multiple code management team members should be tagged to draw attention to this PR. After submitting the PR, a "high priority" label should be added to it. 
 * **Indicate the scope of the PR.** If the PR is extremely minor (e.g., change to the README file), indicate this in the PR message. If it is an extensive PR, the developer should test it on as many platforms as possible and stress the necessity that it be tested on systems for which they do not have access.
 * **Clarify in the PR message where the code has been tested.** At a minimum, code should be tested on the platform where code modification has taken place. It should also be tested on machines where code modifications will impact results. If the developer does not have access to these platforms, this should be noted in the PR. 
@@ -210,41 +215,44 @@ All of the above examples concisely describe the changes contained in the pull r
 * **Schedule a live code review** if the PR is exceptionally complex in order to brief members of the code management team on the PR either in-person or through a teleconference. Developers should indicate in the PR message that they are interested in a live code review if they believe that it would be beneficial. 
 
 
-
 ## Code and Configuration Standards
 
-### General
+### General Policies
 
-Platform-specific settings should be handled only through configuration and modulefiles, not in code or scripts.
+* Platform-specific settings should be handled only through configuration and modulefiles, not in code or scripts.
+* For changes to the `scripts`, `ush`, or `jobs` directories, developers should follow the [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards) for what is incorporated into each layer. 
+* Developers should ensure that their contributions work with the most recent version of the `ufs-srweather-app`, including all the specific up-to-date hashes of each subcomponent.
+* Modifications should not break any existing supported capabilities on any supported platforms.
+* Update the `.rst` documentation files where appropriate as part of the PR. The documentation files reside in `ufs-srweather-app`, so changes to `regional_workflow` that require documentation need a corresponding PR to `ufs-srweather-app`. If necessary, contributors may update the documentation in a subsequent PR. In these cases, the contributor should open an issue reflecting the need for documentation and include the issue number and explanation in the Documentation section of their initial PR. 
 
-### SRW Application
+### SRW Application Guidelines
 
 Externals.cfg
  * All externals live in a single ``Externals.cfg`` file.
- * Externals should point only to authoritative repositories for the given code base.
-
+ * All entries in `Externals.cfg` must point only to authoritative repositories. In other words, entries must point to either a [UFS Community GitHub organization](https://github.com/ufs-community) repository or another NOAA project organization repository. 
    * Temporary exceptions are made for a PR into the `develop` branch of `ufs-srweather-app` that is dependent on another PR (e.g., a `regional_workflow` PR from the same contributor). When the component PR is merged, the contributor must update the corresponding `ufs-srweather-app` PR with the hash of the component's authoritative repository.
  * Only a single hash will be maintained for any given external code base. All externals should point to this static hash (not to the top of a branch). 
     
 Build system
- * Each component should build with CMake
- * Each component should build with Intel compilers on official [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platforms and with GNU or Intel compilers on other platforms. 
- * Each component should have a mechanism for platform independence (i.e., no hard-coded machine-specific settings outside of established environment, configuration, and modulefiles). 
- * Each component should build with the latest release of the [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack). 
+ * Each component must build with CMake
+ * Each component must build with Intel compilers on official [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platforms and with GNU or Intel compilers on other platforms. 
+ * Each component must have a mechanism for platform independence (i.e., no hard-coded machine-specific settings outside of established environment, configuration, and modulefiles). 
+ * Each component must build with the standard supported NCEPLIBS environment (currently [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack)). 
 
 Modulefiles
- * Each component should build using the common modules located in the ``modulefiles/srw_common`` file.
+ * Each component must build using the common modules located in the ``modulefiles/srw_common`` file.
 
+### Regional Workflow Guidelines
 
-### Regional Workflow
-
-The ``regional_workflow`` repository must not contain source code for compiled programs. Only scripts, configuration files, and documentation should reside in this repository. 
+If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather-app` should be opened to update the `regional_workflow` hash.
 
 **General Coding Standards:** 
 
+ * The ``regional_workflow`` repository must not contain source code for compiled programs. Only scripts and configuration files should reside in this repository. 
  * All bash scripts must explicitly be `#!/bin/bash` scripts. They should *not* be login-enabled (i.e., scripts should *not* use the `-l` flag).
  * MacOS does not have all Linux utilities by default. Developers should ensure that they do not break any MacOS capabilities with their contribution.
  * All code must be indented appropriately and conform to the style of existing scripts (e.g., local variables should be lowercase, global variables should be uppercase).
+ 
 
 **Python Coding Standards:** 
 
@@ -262,39 +270,15 @@ The ``regional_workflow`` repository must not contain source code for compiled p
 **Namelist Management:** Namelists in `ufs-srweather-app` and `regional_workflow` are generated using a Python tool and managed by setting YAML configuration parameters. This allows for the management of multiple configuration settings with maximum flexibility and minimum duplication of information. 
 
 
-
-## Contributor Requirements
-
-### Preparing Code for Contribution to the UFS SRW Application
-
-All changes should be associated with a GitHub Issue. If developers are working on a change, they should search the existing issues in the appropriate repository (`ufs-srweather-app` and/or `regional_workflow`). If an issue does not exist for the work they are doing, they should create one prior to opening a new pull request.
-
-**Guidelines for All Modifications:**
-
- * All changes should adhere to the Code and Configuration Standards detailed in the _Code and Configuration Standards_ section (above). 
- * For changes to the `scripts`, `ush`, or `jobs` directories (within `ufs-srweather-app` or `regional_workflow`), developers should follow the [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards) for what is incorporated into each layer. 
- * Developers should ensure that their contributions work with the most recent version of the `ufs-srweather-app`, including all the specific up-to-date hashes of each subcomponent.
- * Modifications should not break any existing supported capabilities on any supported platforms.
- * Developers will not be required to run tests on *all* supported platforms, but if a failure is pointed out by another reviewer (or by automated testing), then the developer should work with reviewers and code managers to ensure that the problem is resolved prior to merging.
- * If possible, developers should run a fundamental test suite (see the Testing section below) on at least one supported platform and report on the outcome in the PR template.
- * If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather-app` should be opened to update the `regional_workflow` hash. 
- * Update the `.rst` documentation files where appropriate as part of the PR. If necessary, contributors may update the documentation in a subsequent PR. In these cases, the contributor should open an issue reflecting the need for documentation and include the issue number and explanation in the Documentation section of their initial PR. 
-
-**Guidelines for New Features:**
-
- * Components should have a mechanism for portability and platform-independence; code that is included in the SRW App should not be tied to specific platforms. 
- * New components should be able to build using the standard supported NCEPLIBS environment (currently [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack)).
- * New entries in `Externals.cfg` should only be repositories from “official” sources; either the [UFS Community GitHub organization](https://github.com/ufs-community) or another NOAA project organization.
- * Document how to use the new component, and include this information in the PR. 
-
 ## Testing
 
 The `ufs-srweather-app` repository uses the established workflow end-to-end (WE2E) testing framework (see the User's Guide chapter on [WE2E tests](https://ufs-srweather-app.readthedocs.io/en/develop/WE2Etests.html)) to implement two tiers of testing: fundamental and comprehensive. **Fundamental testing** consists of a lightweight set of tests that can be automated and run regularly on each [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platform. These tests verify that there are no major, obvious faults in the underlying code when running common combinations of grids, input data, and physics suites. **Comprehensive testing** includes the entire set of WE2E tests and covers a broader range of capabilities, configurations, and components. 
 
 Before opening a PR, a minimum set of tests should be run: 
- * At least one end-to-end test (preferably the entire fundamental test suite) should be run on at least one supported platform
-    * Code owners should run the entire fundamental test suite on their own PRs either manually or by adding the label ``run_we2e_fundamental_tests`` to their PR. 
- * Any new functionality should be tested explicitly, and these tests should be described in detail in the PR message. Depending on the impact of this functionality, new tests should be added to the WE2E suite of fundamental or comprehensive tests. 
+ * The fundamental test suite should be run on at least one supported platform, and the developer should report on the outcome in the PR template.
+    * Developers will not be required to run tests on *all* supported platforms, but if a failure is pointed out by another reviewer (or by automated testing), then the developer should work with reviewers and code managers to ensure that the problem is resolved prior to merging.
+    * Code owners should run the entire fundamental test suite on their own PRs either manually or by adding the label ``run_we2e_fundamental_tests`` to their PR (once the label becomes available). 
+ * Any new functionality must be tested explicitly, and these tests should be described in detail in the PR message. Depending on the impact of this functionality, new tests should be added to the WE2E suite of fundamental or comprehensive tests. 
 
 **Testing on Jenkins**
 

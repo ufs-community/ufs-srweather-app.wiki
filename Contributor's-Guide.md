@@ -229,9 +229,9 @@ All of the above examples concisely describe the changes contained in the pull r
 
 Externals.cfg
  * All externals live in a single ``Externals.cfg`` file.
- * All entries in `Externals.cfg` must point only to authoritative repositories. In other words, entries must point to either a [UFS Community GitHub organization](https://github.com/ufs-community) repository or another NOAA project organization repository. 
-   * Temporary exceptions are made for a PR into the `develop` branch of `ufs-srweather-app` that is dependent on another PR (e.g., a `regional_workflow` PR from the same contributor). When the component PR is merged, the contributor must update the corresponding `ufs-srweather-app` PR with the hash of the component's authoritative repository.
  * Only a single hash will be maintained for any given external code base. All externals should point to this static hash (not to the top of a branch). 
+ * All new entries in `Externals.cfg` must point only to authoritative repositories. In other words, entries must point to either a [UFS Community GitHub organization](https://github.com/ufs-community) repository or another NOAA project organization repository. 
+   * Temporary exceptions are made for a PR into the `develop` branch of `ufs-srweather-app` that is dependent on another PR (e.g., a `regional_workflow` PR from the same contributor). When the component PR is merged, the contributor must update the corresponding `ufs-srweather-app` PR with the hash of the component's authoritative repository.
     
 Build system
  * Each component must build with CMake
@@ -257,13 +257,13 @@ If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather
 **Python Coding Standards:** 
 
  * All Python code contributions should come with an appropriate `environment.yaml` file for the feature. 
- * Keep the use of external Python packages to a minimum for necessary workflow tasks. Currently these include `f90nml`, `pyyaml`, and `jinja`. 
+ * Keep the use of external Python packages to a minimum for necessary workflow tasks. Currently, these include `f90nml`, `pyyaml`, and `jinja`. 
 
 **Workflow Design:** Follow the [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards) for what is incorporated in each layer of the workflow. This is particularly important in the `scripts` directory. 
 
 **Modulefiles:** All official platforms should have a modulefile that can be sourced to provide the appropriate python packages and other settings for the platform. 
 
-**Management of the Configuration File:** New configurable options must be consistent with existing configurable options and be documented in `docs/UsersGuide/source/ConfigWorkflow.rst`. Add necessary checks on acceptable options where applicable. Add appropriate default values in `config_defaults.sh`.
+**Management of the Configuration File:** New configurable options must be consistent with existing configurable options and be documented in `ufs-srweather-app/docs/UsersGuide/source/ConfigWorkflow.rst`. Add necessary checks on acceptable options where applicable. Add appropriate default values in `config_defaults.sh`.
 
 **Management of Template Files:** If a new configurable option is required in an existing template, it must be handled similarly to its counterparts in the scripts that fill in the template.
 
@@ -275,10 +275,10 @@ If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather
 The `ufs-srweather-app` repository uses the established workflow end-to-end (WE2E) testing framework (see the User's Guide chapter on [WE2E tests](https://ufs-srweather-app.readthedocs.io/en/develop/WE2Etests.html)) to implement two tiers of testing: fundamental and comprehensive. **Fundamental testing** consists of a lightweight set of tests that can be automated and run regularly on each [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platform. These tests verify that there are no major, obvious faults in the underlying code when running common combinations of grids, input data, and physics suites. **Comprehensive testing** includes the entire set of WE2E tests and covers a broader range of capabilities, configurations, and components. 
 
 Before opening a PR, a minimum set of tests should be run: 
- * The fundamental test suite should be run on at least one supported platform, and the developer should report on the outcome in the PR template.
+ * Developers should run at least one end-to-end test (preferably the entire fundamental test suite) on at least one supported platform and report on the outcome in the PR template.
     * Developers will not be required to run tests on *all* supported platforms, but if a failure is pointed out by another reviewer (or by automated testing), then the developer should work with reviewers and code managers to ensure that the problem is resolved prior to merging.
     * Code owners should run the entire fundamental test suite on their own PRs either manually or by adding the label ``run_we2e_fundamental_tests`` to their PR (once the label becomes available). 
- * Any new functionality must be tested explicitly, and these tests should be described in detail in the PR message. Depending on the impact of this functionality, new tests should be added to the WE2E suite of fundamental or comprehensive tests. 
+ * Any new functionality must be tested explicitly, and any new tests should be described in detail in the PR message. Depending on the impact of this functionality, new tests should be added to the WE2E suite of fundamental or comprehensive tests. 
 
 **Testing on Jenkins**
 

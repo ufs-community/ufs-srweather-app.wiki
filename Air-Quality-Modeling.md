@@ -1,4 +1,4 @@
-### Quick Start Guide
+### Quick Start Guide (Online-CMAQ)
 1. Clone the `rrfs-cmaq_uwm` branch: 
 ```
    git clone -b rrfs-cmaq_uwm https://github.com/chan-hoo/ufs-srweather-app
@@ -10,7 +10,7 @@
    ./manage_externals/checkout_externals
 ```
 
-3. Build RRFS-CMAQ:
+3. Build Online-CMAQ:
 ```
    ./devbuild.sh -p=[machine] -a=ATMAQ
 ```

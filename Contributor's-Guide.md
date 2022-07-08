@@ -48,8 +48,7 @@ The steps below should be followed in order to make changes to the `develop` bra
 1. **Fork the repository** - Read more [here](https://docs.github.com/en/get-started/quickstart/fork-a-repo) about forking in GitHub.
 1. **Create a branch** - Create a branch in your fork of the authoritative repository. Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model) conventions when creating the branch. Branches should be named as follows, where [name] is a one-word description of the branch:
    * **bugfix/[name]:** Fixes a demonstrably incorrect portion of code
-   * **feature/[name]:** Adds a new feature to the code
-   * **enhancement/[name]:** Improves an existing portion of the code
+   * **feature/[name]:** Adds a new feature to the code or improves an existing portion of the code
    * **textonly/[name]:** Changes elements of the repository that do not impact program output or log files (e.g., changes to README, documentation, comments, changing quoted Registry elements, white space alignment). Any change that does not impact the compiled code in any way should fall under this category.
          
 1. **Development** - Perform and test changes in the branch. Document work in the issue and mention the issue number in commit messages to link your work to the issue (e.g., ``commit -m "Issue #23 - <commit message>"``). Test code modifications on as many platforms as possible, and request help with further testing from the code management team when unable to test on all Level 1 platforms. Document changes to the workflow and capabilities in the ``.rst`` files so that the SRW App documentation stays up-to-date. 

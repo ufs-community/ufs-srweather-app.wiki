@@ -30,4 +30,5 @@
 
 ## Merging
 * Is at least one of the code reviewers a code manager? (If not, request that a code manager review the PR before merging.)
+* If code has changed since the PR was opened, ensure that appropriate tests were re-run.
 * Did the code owner conducting the merge check with the PR author to ensure that it is ready for merging (e.g., no last-minute minor fixes coming in)? 

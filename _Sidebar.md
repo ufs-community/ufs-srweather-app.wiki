@@ -11,7 +11,7 @@
 ### Developer Information
  * [Getting Started for Developers](Getting-Started-for-Developers)
  * [Contributor's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide)
- * [Code Manager's Guide](Code-Management)
+ * [Code Manager's Guide](Code Manager's Guide)
 
 ### [Air Quality Modeling (online-CMAQ)](Air-Quality-Modeling)
 

@@ -18,10 +18,11 @@
 
 ## Testing
 * Has the PR been sufficiently tested? 
-   * Which platform(s) did the user test on?/ Which platforms still require testing?
+   * Was at least one end-to-end test run on at least one supported platform? 
    * Has all new functionality been tested explicitly? 
+   * Which platform(s) did the user test on?/Which platforms still require testing?
    * Did the user run the fundamental test suite? (Code manager discretion: in minor PRs, running a subset of tests may be acceptable.) 
-   * Which (if any) comprehensive tests were run? (Code manager discretion whether to require comprehensive tests.)
+   * Which (if any) comprehensive tests were run? (Code manager discretion whether to require some/all comprehensive tests.)
 
 ## Documentation
 * Did the user update the ``.rst`` documentation files with information related to their PR?

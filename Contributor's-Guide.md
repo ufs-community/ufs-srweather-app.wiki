@@ -61,7 +61,7 @@ The steps below should be followed in order to make changes to the `develop` bra
 
 ### Opening an Issue
 
-To open an issue, click on [New Issue](https://github.com/ufs-community/ufs-srweather-app/issues/new/choose) within the `ufs-srweather-app` GitHub repository. For changes to the `regional_workflow`, the same process applies within the `regional_workflow` repository. 
+To open an issue, click on [New Issue](https://github.com/ufs-community/ufs-srweather-app/issues/new/choose) within the `ufs-srweather-app` GitHub repository and/or within the `regional_workflow` repository (depending on where the changes will be made). 
 
 Choose from three options: 
 1. [Bug Report](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=bug&template=bug_report.md&title=): Report specific problems ("bugs") in the code using the following template:

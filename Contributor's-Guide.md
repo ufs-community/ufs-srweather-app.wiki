@@ -265,7 +265,7 @@ If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather
 
 **Management of the Configuration File:** New configurable options must be consistent with existing configurable options and be documented in `ufs-srweather-app/docs/UsersGuide/source/ConfigWorkflow.rst`. Add necessary checks on acceptable options where applicable. Add appropriate default values in `config_defaults.sh`.
 
-**Management of Template Files:** If a new configurable option is required in an existing template, it must be handled similarly to its counterparts in the scripts that fill in the template.
+**Management of Template Files:** If a new configurable option is required in an existing template, it must be handled similarly to its counterparts in the scripts that fill in the template. For example, if a new type of namelist is introduced for a new application component, it should make use of the existing `jinja` framework for populating namelist settings.
 
 **Namelist Management:** Namelists in `ufs-srweather-app` and `regional_workflow` are generated using a Python tool and managed by setting YAML configuration parameters. This allows for the management of multiple configuration settings with maximum flexibility and minimum duplication of information. 
 

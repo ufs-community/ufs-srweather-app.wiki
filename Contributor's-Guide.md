@@ -1,13 +1,13 @@
 # SRW App Contributor's Guide
 
-This Contributor's Guide consists of four sections: 
- * Background
- * Contribution Process
+This Contributor's Guide consists of five sections: 
+ 1. Background
+ 1. Contribution Process
     * Opening an Issue
     * Making a Pull Request
- * Code and Configuration Standards
- * Contributor Requirements
- * Testing
+ 1. Code and Configuration Standards
+ 1. Contributor Requirements
+ 1. Testing
 
 ## Background
 

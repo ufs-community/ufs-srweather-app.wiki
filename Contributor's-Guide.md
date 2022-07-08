@@ -1,5 +1,14 @@
 # SRW App Contributor's Guide
 
+This Contributor's Guide consists of four sections: 
+ * Background
+ * Contribution Process
+    * Opening an Issue
+    * Making a Pull Request
+ * Code and Configuration Standards
+ * Contributor Requirements
+ * Testing
+
 ## Background
 
 
@@ -113,7 +122,6 @@ Choose from three options:
 For all issue reports, indicate whether this is an issue that you plan to work on and eventually submit a PR for or whether you are merely making a suggestion. After filling out the issue report, click on "Submit new issue." 
 
 ### Making a Pull Request
----------------------------
 
 All changes to the SRW App `develop` branch should be handled via GitHub’s “Pull Request” (PR) functionality from a branch in the developer’s fork. Developers must follow the template PR instructions below and provide links to the relevant GitHub issue(s). They must also indicate which tests were run on which machines. 
 

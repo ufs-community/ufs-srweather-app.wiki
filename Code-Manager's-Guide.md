@@ -1,11 +1,11 @@
-#Guidelines for Code Managers and Reviewers
+# Guidelines for Code Managers and Reviewers
 
 ## General
-Is the developer's branch updated to HEAD of ``develop``?
-Is the branch appropriately named using a `bugfix/`, `feature/`, or `textonly/` prefix? (If not, remind user.)
-Is there an open issue that this PR addresses? (Code manager discretion: Ask user to create issue or remind user to do so next time.) 
-Have appropriate labels been added to the PR? (This is most important if the contributor does not have permissions to add labels.)
-If this is a ``regional_workflow`` PR, has a corresponding PR to ``ufs-srweather-app`` been opened to update the ``regional_workflow`` hash and any required documentation? 
+* Is the developer's branch updated to HEAD of ``develop``?
+* Is the branch appropriately named using a `bugfix/`, `feature/`, or `textonly/` prefix? (If not, remind user.)
+* Is there an open issue that this PR addresses? (Code manager discretion: Ask user to create issue or remind user to do so next time.) 
+* Have appropriate labels been added to the PR? (This is most important if the contributor does not have permissions to add labels.)
+* If this is a ``regional_workflow`` PR, has a corresponding PR to ``ufs-srweather-app`` been opened to update the ``regional_workflow`` hash and any required documentation? 
 
 ## Code
 * Does the code contribution follow the Code and Configuration Standards laid out in the Contributor's Guide wiki? For example: 

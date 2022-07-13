@@ -275,10 +275,11 @@ If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather
 The `ufs-srweather-app` repository uses the established workflow end-to-end (WE2E) testing framework (see the User's Guide chapter on [WE2E tests](https://ufs-srweather-app.readthedocs.io/en/develop/WE2Etests.html)) to implement two tiers of testing: fundamental and comprehensive. **Fundamental testing** consists of a lightweight set of tests that can be automated and run regularly on each [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platform. These tests verify that there are no major, obvious faults in the underlying code when running common combinations of grids, input data, and physics suites. **Comprehensive testing** includes the entire set of WE2E tests and covers a broader range of capabilities, configurations, and components. Eventually, new tests will be added, including regression tests and unit tests. 
 
 Before opening a PR, a minimum set of tests should be run: 
- * Developers should run at least one end-to-end test (preferably the entire fundamental test suite) on at least one supported platform and report on the outcome in the PR template.
-    * Developers will not be required to run tests on *all* supported platforms, but if a failure is pointed out by another reviewer (or by automated testing), then the developer should work with reviewers and code managers to ensure that the problem is resolved prior to merging.
-    * Code owners should run the entire fundamental test suite on their own PRs either manually or by adding the label ``run_we2e_fundamental_tests`` to their PR (once the label becomes available). 
+ * Developers must run the fundamental test suite manually on at least one supported platform and report on the outcome in the PR template.
+    * Developers will not be required to run tests on *all* supported platforms, but if a failure is pointed out by another reviewer (or by automated testing), then the developer should work with reviewers and code managers to ensure that the problem is resolved prior to merging. 
+ * If the PR impacts functionality tested in the comprehensive WE2E tests (beyond the fundamental test suite), the developer must run those impacted tests on the PR. 
  * Any new functionality must be tested explicitly, and any new tests should be described in detail in the PR message. Depending on the impact of this functionality, new tests should be added to the WE2E suite of fundamental or comprehensive tests. 
+ * _Coming Soon:_ When the above tests are complete, a code manager will add the `run_we2e_comprehensive_tests` to initiate fundamental testing on all Level 1 platforms via Jenkins (see below). 
 
 **Testing on Jenkins**
 
@@ -287,11 +288,9 @@ Before opening a PR, a minimum set of tests should be run:
 The following automated testing labels are available (or will be soon) for the SRW App:
    * `run_ci`
    * _Coming Soon:_ `run_we2e_comprehensive_tests`
-   * _Coming Soon:_ `run_we2e_fundamental_tests`
+   * _Coming Soon:_ `run_we2e_fundamental_tests` 
 
-Developers with permissions should run the fundamental test suites on their own PRs by adding the `run_we2e_fundamental_tests` label to their PR once it becomes available. Developers without the appropriate permissions should communicate with the code management team to ensure that the fundamental tests are run on their PR. 
-
-The results of the tests can be viewed by anyone on GitHub. Users must scroll down to the bottom of the PR, where PR approvals, checks, and conflicts are listed. Under checks, GitHub will list which checks have passed and which have failed. Users can click on "Details" beside each check to see the Jenkins log files. This will take users to the Jenkins page with information on their PR's tests. 
+Once the label is added to the PR and the tests are run, the results of the tests can be viewed by anyone on GitHub. Users must scroll down to the bottom of the PR, where PR approvals, checks, and conflicts are listed. Under checks, GitHub will list which checks have passed and which have failed. Users can click on "Details" beside each check to see the Jenkins log files. This will take users to the Jenkins page with information on their PR's tests. 
 
 Once on the [Jenkins](https://jenkins-epic.woc.noaa.gov) page specific to the PR check in question, users can view all of the testing output, including "artifacts" from the build. To do this, users must click on the arrow icon in the top right corner of the page. Then, in the lefthand navigation menu, they can click on _S3 Artifacts_ and download any files listed there for in-depth review.
 

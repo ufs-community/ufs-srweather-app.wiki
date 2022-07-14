@@ -277,8 +277,8 @@ The `ufs-srweather-app` repository uses the established workflow end-to-end (WE2
 Before opening a PR, a minimum set of tests should be run: 
  * Developers must run the fundamental test suite manually on at least one supported platform and report on the outcome in the PR template.
     * Developers will not be required to run tests on *all* supported platforms, but if a failure is pointed out by another reviewer (or by automated testing), then the developer should work with reviewers and code managers to ensure that the problem is resolved prior to merging. 
- * If the PR impacts functionality tested in the comprehensive WE2E tests (beyond the fundamental test suite), the developer must run those impacted tests on the PR. 
- * Any new functionality must be tested explicitly, and any new tests should be described in detail in the PR message. Depending on the impact of this functionality, new tests should be added to the WE2E suite of fundamental or comprehensive tests. 
+ * If the PR impacts functionality contained within comprehensive WE2E tests not included in the fundamental test suite, the developer must run those tests on the PR.
+ * Any new functionality must be tested explicitly, and any new tests should be described in detail in the PR message. Depending on the impact of this functionality, new tests should be added to the suite of comprehensive WE2E tests, followed by a discussion with code managers on whether they should also be included as fundamental tests.
  * _Coming Soon:_ When the above tests are complete, a code manager will add the `run_we2e_comprehensive_tests` to initiate fundamental testing on all Level 1 platforms via Jenkins (see below). 
 
 **Testing on Jenkins**
@@ -294,5 +294,6 @@ Once the label is added to the PR and the tests are run, the results of the test
 
 Once on the [Jenkins](https://jenkins-epic.woc.noaa.gov) page specific to the PR check in question, users can view all of the testing output, including "artifacts" from the build. To do this, users must click on the arrow icon in the top right corner of the page. Then, in the lefthand navigation menu, they can click on _S3 Artifacts_ and download any files listed there for in-depth review.
 
-**Updating the Testing Suite:** When new capabilities are added or new bugs/issues are discovered, WE2E tests should be created and/or modified to verify that new features are not broken in subsequent PRs. For example, if a new physics suite is introduced, it may be possible to alter an existing test rather than creating an entirely new test. Code developers introducing new capabilities should work with code managers to provide the proper configuration files, data, and other information necessary to create new tests for these capabilities.
+**Updating the Testing Suite:** 
 
+When new capabilities are added or new bugs/issues are discovered, WE2E tests should be created and/or modified to verify that new features are not broken in subsequent PRs. For example, if a new physics suite is introduced, it may be possible to alter an existing test rather than creating an entirely new test. Code developers introducing new capabilities should work with code managers to provide the proper configuration files, data, and other information necessary to create new tests for these capabilities.

@@ -1,6 +1,7 @@
 ### [Home](Home)
 * [SRW App User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/)
 * [Contributor's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide)
+* [Code Reviewer's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide)
 
 ### [[Supported Platforms and Compilers|https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers]]
 
@@ -11,7 +12,7 @@
 ### Developer Information
  * [Getting Started for Developers](Getting-Started-for-Developers)
  * [Contributor's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide)
- * [Code Manager's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide)
+ * [Code Reviewer's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide)
 
 ### [Air Quality Modeling (online-CMAQ)](Air-Quality-Modeling)
 

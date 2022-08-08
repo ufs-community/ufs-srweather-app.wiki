@@ -31,7 +31,7 @@ Scientists from multiple labs and organizations have volunteered to review pull 
 | **Organization** | **Code Managers**                                | **Areas of Expertise**          |
 |------------------|--------------------------------------------------|---------------------------------|
 | EMC              | Chan-Hoo Jeon (@chan-hoo)                        |
-|                  | Ben Blake (@BenjaminBlake-NOAA)                  |
+|                  | Ben Blake (@BenjaminBlake-NOAA)                  | Output visualization |
 |                  | Ratko Vasic (@RatkoVasic-NOAA)                   |
 | EPIC             | Mark Potts (@mark-a-potts)                       | HPC systems |
 |                  | Jong Kim (@jkbk2004)                             | UFS Weather Model configuration, forecast sensitivity analysis, data assimilation |
@@ -41,10 +41,10 @@ Scientists from multiple labs and organizations have volunteered to review pull 
 | GLERL            | David Wright (@dmwright526)                      | FVCOM Integration, Output Visualization, Preprocessing Tasks |
 | GSL              | Jeff Beck (@JeffBeck-NOAA)                       | SRW App configuration/workflow, code management, meteorological evaluation |
 |                  | Gerard Ketefian (@gsketefian)                    | `regional_workflow` scripts, jinja templates, and verification tasks |
-|                  | Linlin Pan (@panll)                              |
+|                  | Linlin Pan (@panll)                              | Workflow, CCPP/physics, and verification |
 |                  | Christina Holt (@christinaholtNOAA)              | Workflow, conda environment support, and testing |
 |                  | Christopher Harrop (@christopherwharrop-noaa)    | Rocoto |
-|                  | Daniel Abdi (@danielabdi-noaa)                   |
+|                  | Daniel Abdi (@danielabdi-noaa)                   | Workflow generation, testing RRFS on the cloud, environment modules |
 | NCAR             | Mike Kavulich (@mkavulich)                       | CCPP/physics |
 |                  | Will Mayfield (@willmayfield)                    | Verification/METplus tasks, regional_workflow (esp. on Cheyenne) |
 | NSSL             | Yunheng Wang (@ywangwof)                         |
@@ -58,10 +58,10 @@ The steps below should be followed in order to make changes to the `develop` bra
 1. **Issue** - Open an issue to document changes. Click [here](https://github.com/ufs-community/ufs-srweather-app/issues/new/choose) to open a new `ufs-srweather-app` issue or see the section on _Opening an Issue_ below for detailed instructions. 
 1. **GitFlow** - Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model) procedures for development. 
 1. **Fork the repository** - Read more [here](https://docs.github.com/en/get-started/quickstart/fork-a-repo) about forking in GitHub.
-1. **Create a branch** - Create a branch in your fork of the authoritative repository. Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model) conventions when creating the branch. Branches should be named as follows, where [name] is a one-word description of the branch:
+1. **Create a branch** - Create a branch in your fork of the authoritative repository. Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model) conventions when creating the branch. All development should take place on a branch, *not* on `develop`. Branches should be named as follows, where [name] is a one-word description of the branch:
    * **bugfix/[name]:** Fixes a demonstrably incorrect portion of code
    * **feature/[name]:** Adds a new feature to the code or improves an existing portion of the code
-   * **textonly/[name]:** Changes elements of the repository that do not impact program output or log files (e.g., changes to README, documentation, comments, changing quoted Registry elements, white space alignment). Any change that does not impact the compiled code in any way should fall under this category.
+   * **text/[name]:** Changes elements of the repository that do not impact program output or log files (e.g., changes to README, documentation, comments, changing quoted Registry elements, white space alignment). Any change that does not impact the compiled code in any way should fall under this category.
          
 1. **Development** - Perform and test changes in the branch. Document work in the issue and mention the issue number in commit messages to link your work to the issue (e.g., ``commit -m "Issue #23 - <commit message>"``). Test code modifications on as many platforms as possible, and request help with further testing from the code management team when unable to test on all Level 1 platforms. Document changes to the workflow and capabilities in the ``.rst`` files so that the SRW App documentation stays up-to-date. 
 1. **Pull request** - When ready to merge changes back to the ``develop`` branch, the code developer should initiate a pull request (PR) of the feature branch into the ``develop`` branch. Read [here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) about pull requests in GitHub. When a PR is initiated, the PR Template autofills. Developers should use the template to provide information about the PR in the proper fields. See the guidelines in the _Making a Pull Request_ section for more details on making a good pull request. Developers should also tag all relevant reviewers from the code management team on the PR.

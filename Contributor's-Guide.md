@@ -47,7 +47,7 @@ Scientists from multiple labs and organizations have volunteered to review pull 
 |                  | Daniel Abdi (@danielabdi-noaa)                   | Workflow generation, testing RRFS on the cloud, environment modules |
 | NCAR             | Mike Kavulich (@mkavulich)                       | CCPP/physics |
 |                  | Will Mayfield (@willmayfield)                    | Verification/METplus tasks, regional_workflow (esp. on Cheyenne) |
-| NSSL             | Yunheng Wang (@ywangwof)                         |
+| NSSL             | Yunheng Wang (@ywangwof)                         | HPC systems, code management and regional workflow especially on Stampede, Jet and NSSL computers |
     
 
 ## Contribution Process

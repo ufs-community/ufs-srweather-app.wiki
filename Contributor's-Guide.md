@@ -38,7 +38,7 @@ Scientists from multiple labs and organizations have volunteered to review pull 
 |                  | Natalie Perlin (@natalie-perlin)                 | Generic Linux/Mac installations, hpc-stack/spack-stack |
 |                  | Gillian Petro (@gspetro-NOAA)                    | Documentation |
 |                  | Edward Snyder (@EdwardSnyder-NOAA)               | WE2E testing, input data |
-| GLERL.           | David Wright (@dmwright526)                      | FVCOM Integration, Output Visualization, Preprocessing Tasks |
+| GLERL            | David Wright (@dmwright526)                      | FVCOM Integration, Output Visualization, Preprocessing Tasks |
 | GSL              | Jeff Beck (@JeffBeck-NOAA)                       | SRW App configuration/workflow, code management, meteorological evaluation |
 |                  | Gerard Ketefian (@gsketefian)                    | `regional_workflow` scripts, jinja templates, and verification tasks |
 |                  | Linlin Pan (@panll)                              |

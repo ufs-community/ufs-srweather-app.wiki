@@ -33,7 +33,7 @@ Scientists from multiple labs and organizations have volunteered to review pull 
 | EMC              | Chan-Hoo Jeon (@chan-hoo)                        |
 |                  | Ben Blake (@BenjaminBlake-NOAA)                  |
 |                  | Ratko Vasic (@RatkoVasic-NOAA)                   |
-| EPIC             | Mark Potts (@mark-a-potts)                       |
+| EPIC             | Mark Potts (@mark-a-potts)                       | HPC systems |
 |                  | Jong Kim (@jkbk2004)                             | UFS Weather Model configuration, forecast sensitivity analysis, data assimilation |
 |                  | Natalie Perlin (@natalie-perlin)                 | Generic Linux/Mac installations, hpc-stack/spack-stack |
 |                  | Gillian Petro (@gspetro-NOAA)                    | Documentation |

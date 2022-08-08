@@ -137,7 +137,7 @@ Pull requests will be reviewed and approved by at least two code reviewers, at l
 
  * If a developer wants to make use of automated testing, any `ufs-srweather-app` + `regional_workflow` dependencies must be opened in PRs from dependent branches of forks belonging to the same user.
  * The `Externals.cfg` file should point to any dependent branches in `regional_workflow` (and other components, if necessary) while those branches are under review. Once the corresponding `regional_workflow` PR has been merged, the developer should update the references in their `Externals.cfg` file to reflect the appropriate hashes in the authoritative repositories. 
- * Developers should mention in their `ufs-srweather-app` PR description that they are temporarily pointing to a branch/hash in their fork of `regional_worklfow` and that it will be updated once the corresponding `regional_workflow` PR is merged.
+ * Developers should mention in their `ufs-srweather-app` PR description that they are temporarily pointing to a branch/hash in their fork of `regional_workflow` and that it will be updated once the corresponding `regional_workflow` PR is merged.
 
 
 #### PR Template

@@ -28,25 +28,25 @@ The `develop` branch is protected by the code management team:
 Scientists from multiple labs and organizations have volunteered to review pull requests for the `develop` branch:
 
     
-| **Organization** | **Code Managers**                                |
-| -----------------|--------------------------------------------------|
+| **Organization** | **Code Managers**                                | **Areas of Expertise**          |
+|------------------|--------------------------------------------------|---------------------------------|
 | EMC              | Chan-Hoo Jeon (@chan-hoo)                        |
 |                  | Ben Blake (@BenjaminBlake-NOAA)                  |
 |                  | Ratko Vasic (@RatkoVasic-NOAA)                   |
 | EPIC             | Mark Potts (@mark-a-potts)                       |
-|                  | Jong Kim (@jkbk2004)                             |
-|                  | Natalie Perlin (@natalie-perlin)                 |
-|                  | Gillian Petro (@gspetro-NOAA)                    |
-|                  | Edward Snyder (@EdwardSnyder-NOAA)               |
-| GLERL/UM         | David Wright (@dmwright526)                      |
-| GSL              | Jeff Beck (@JeffBeck-NOAA)                       |
-|                  | Gerard Ketefian (@gsketefian)                    |
+|                  | Jong Kim (@jkbk2004)                             | UFS Weather Model configuration, forecast sensitivity analysis, data assimilation |
+|                  | Natalie Perlin (@natalie-perlin)                 | Generic Linux/Mac installations, hpc-stack/spack-stack |
+|                  | Gillian Petro (@gspetro-NOAA)                    | Documentation |
+|                  | Edward Snyder (@EdwardSnyder-NOAA)               | WE2E testing, input data |
+| GLERL.           | David Wright (@dmwright526)                      | FVCOM Integration, Output Visualization, Preprocessing Tasks |
+| GSL              | Jeff Beck (@JeffBeck-NOAA)                       | SRW App configuration/workflow, code management, meteorological evaluation |
+|                  | Gerard Ketefian (@gsketefian)                    | `regional_workflow` scripts, jinja templates, and verification tasks |
 |                  | Linlin Pan (@panll)                              |
-|                  | Christina Holt (@christinaholtNOAA)              |
-|                  | Christopher Harrop (@christopherwharrop-noaa)    |
+|                  | Christina Holt (@christinaholtNOAA)              | Workflow, conda environment support, and testing |
+|                  | Christopher Harrop (@christopherwharrop-noaa)    | Rocoto |
 |                  | Daniel Abdi (@danielabdi-noaa)                   |
-| NCAR             | Mike Kavulich (@mkavulich)                       |
-|                  | Will Mayfield (@willmayfield)                    |
+| NCAR             | Mike Kavulich (@mkavulich)                       | CCPP/physics |
+|                  | Will Mayfield (@willmayfield)                    | Verification/METplus tasks, regional_workflow (esp. on Cheyenne) |
 | NSSL             | Yunheng Wang (@ywangwof)                         |
     
 

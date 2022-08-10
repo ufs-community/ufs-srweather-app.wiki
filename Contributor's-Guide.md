@@ -30,9 +30,9 @@ Scientists from multiple labs and organizations have volunteered to review pull 
     
 | **Organization** | **Code Managers**                                | **Areas of Expertise**          |
 |------------------|--------------------------------------------------|---------------------------------|
-| EMC              | Chan-Hoo Jeon (@chan-hoo)                        |
-|                  | Ben Blake (@BenjaminBlake-NOAA)                  | Output visualization |
-|                  | Ratko Vasic (@RatkoVasic-NOAA)                   |
+| EMC              | Chan-Hoo Jeon (@chan-hoo)                        | Workflow, NCO requirements, and operational platform testing |
+|                  | Ben Blake (@BenjaminBlake-NOAA)                  | Output visualization, Rocoto |
+|                  | Ratko Vasic (@RatkoVasic-NOAA)                   | Workflow, NCO requirements, and operational platform testing |
 | EPIC             | Mark Potts (@mark-a-potts)                       | HPC systems |
 |                  | Jong Kim (@jkbk2004)                             | UFS Weather Model configuration, forecast sensitivity analysis, data assimilation |
 |                  | Natalie Perlin (@natalie-perlin)                 | Generic Linux/Mac installations, hpc-stack/spack-stack |
@@ -42,8 +42,8 @@ Scientists from multiple labs and organizations have volunteered to review pull 
 | GSL              | Jeff Beck (@JeffBeck-NOAA)                       | SRW App configuration/workflow, code management, meteorological evaluation |
 |                  | Gerard Ketefian (@gsketefian)                    | `regional_workflow` scripts, jinja templates, and verification tasks |
 |                  | Linlin Pan (@panll)                              | Workflow, CCPP/physics, and verification |
-|                  | Christina Holt (@christinaholtNOAA)              | Workflow, conda environment support, and testing |
-|                  | Christopher Harrop (@christopherwharrop-noaa)    | Rocoto |
+|                  | Christina Holt (@christinaholtNOAA)              | Workflow, conda environment support, testing, and code management |
+|                  | Christopher Harrop (@christopherwharrop-noaa)    | Rocoto, code management, and testing |
 |                  | Daniel Abdi (@danielabdi-noaa)                   | Workflow generation, testing RRFS on the cloud, environment modules |
 | NCAR             | Mike Kavulich (@mkavulich)                       | CCPP/physics |
 |                  | Will Mayfield (@willmayfield)                    | Verification/METplus tasks, regional_workflow (esp. on Cheyenne) |

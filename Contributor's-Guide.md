@@ -80,102 +80,102 @@ To open an issue, click on "New Issue" within the `ufs-srweather-app` GitHub rep
 Choose from three options: 
 1. [Bug Report](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=bug&template=bug_report.md&title=): Report specific problems ("bugs") in the code using the following template:
 
-            <!-- Please remove unwanted/unrelated/irrelevant information such as comments.
-            Please copy any output files into a public Github gist (see https://gist.github.com/) and link 
-            to the gist, rather than relying on paths that might change. -->
+        <!-- Please remove unwanted/unrelated/irrelevant information such as comments.
+        Please copy any output files into a public Github gist (see https://gist.github.com/) and link 
+        to the gist, rather than relying on paths that might change. -->
 
-            Your bug may already be reported!
-            Please search on the [Issue tracker](https://github.com/ufs-community/ufs-srweather-app/issues) 
-            before creating a new issue. If an issue already exists, please use that issue to add any 
-            additional information.
+        Your bug may already be reported!
+        Please search on the [Issue tracker](https://github.com/ufs-community/ufs-srweather-app/issues) 
+        before creating a new issue. If an issue already exists, please use that issue to add any 
+        additional information.
 
-            ## Expected behavior
-            <!-- Tell us what should happen. -->
+        ## Expected behavior
+        <!-- Tell us what should happen. -->
 
-            ## Current behavior
-            <!-- Tell us what happens instead of the expected behavior. -->
+        ## Current behavior
+        <!-- Tell us what happens instead of the expected behavior. -->
 
-            ## Machines affected
-            <!--- Please provide any relevant information about your setup, including machine/compiler 
-            combination. -->
-            <!-- Reference other issues or PRs in other repositories that this issue is related to, and how 
-            they are related. -->
+        ## Machines affected
+        <!--- Please provide any relevant information about your setup, including machine/compiler 
+        combination. -->
+        <!-- Reference other issues or PRs in other repositories that this issue is related to, and how 
+        they are related. -->
 
-            ## Steps To Reproduce
-            <!--- Provide a link to a live example, a code snippet, and/or an explicit set of steps to 
-            reproduce this bug.
+        ## Steps To Reproduce
+        <!--- Provide a link to a live example, a code snippet, and/or an explicit set of steps to 
+        reproduce this bug.
             1. Step 1
             2. Step 2
             3. See the bug... -->
 
-            ## Detailed Description of Fix (optional)
-            <!--- Provide a detailed description of the change or addition you are proposing. -->
+        ## Detailed Description of Fix (optional)
+        <!--- Provide a detailed description of the change or addition you are proposing. -->
 
-            ## Additional Information (optional)
-            <!-- Any other relevant information that we should know to correctly understand and reproduce 
-            the issue. 
-            Please describe in as much detail as possible. -->
+        ## Additional Information (optional)
+        <!-- Any other relevant information that we should know to correctly understand and reproduce 
+        the issue. 
+        Please describe in as much detail as possible. -->
 
-            ## Possible Implementation (optional)
-            <!--- Suggest an idea for implementing addition or change. -->
+        ## Possible Implementation (optional)
+        <!--- Suggest an idea for implementing addition or change. -->
 
-            ## Output (optional)
-            <!-- Please include any relevant log files, screenshots or other output here. -->
+        ## Output (optional)
+        <!-- Please include any relevant log files, screenshots or other output here. -->
 
 
 1. [Feature Request](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=): New features and feature enhancements fall under this category. Propose features and enhancements using the following template. Optional sections may be deleted.
 
-            <!-- Please remove unwanted/unrelated/irrelevant information such as comments.
-            Please copy any output files into a public Github gist (see https://gist.github.com/) 
-            and link to the gist, rather than relying on paths that might change. -->
+        <!-- Please remove unwanted/unrelated/irrelevant information such as comments.
+        Please copy any output files into a public Github gist (see https://gist.github.com/) 
+        and link to the gist, rather than relying on paths that might change. -->
 
-            Your issue may already be reported!
-            Please search on the [Issue tracker](https://github.com/ufs-community/ufs-srweather-app/issues) 
-            before creating a new issue. If an issue already exists, please use that issue to add any 
-            additional information.
+        Your issue may already be reported!
+        Please search on the [Issue tracker](https://github.com/ufs-community/ufs-srweather-app/issues) 
+        before creating a new issue. If an issue already exists, please use that issue to add any 
+        additional information.
 
-            ## Description
-            <!-- Provide a clear and concise description of the problem to be solved. -->
-            <!-- What problem needs to be fixed? -->
-            <!-- What new capability needs to be added? --> 
+        ## Description
+        <!-- Provide a clear and concise description of the problem to be solved. -->
+        <!-- What problem needs to be fixed? -->
+        <!-- What new capability needs to be added? --> 
 
-            ## Solution
-            <!-- Add a clear and concise description of the proposed solution. -->
+        ## Solution
+        <!-- Add a clear and concise description of the proposed solution. -->
 
-            ## Requirements**
-            <!-- What does the new code need to accomplish? Does it require an update 
-            to a version of software (e.g. modules of NCEPLibs, NetCDF, etc.), components 
-            (e.g. UFS-Weather-Model), or system tools (e.g. python3) -->
+        ## Requirements**
+        <!-- What does the new code need to accomplish? Does it require an update 
+        to a version of software (e.g. modules of NCEPLibs, NetCDF, etc.), components 
+        (e.g. UFS-Weather-Model), or system tools (e.g. python3) -->
 
-            ## Acceptance Criteria (Definition of Done)
-            <!-- What does it mean for this feature to be finished? -->
+        ## Acceptance Criteria (Definition of Done)
+        <!-- What does it mean for this feature to be finished? -->
 
-            ## Dependencies (optional)
-            <!-- Directly reference any issues or PRs in this or other repositories that this 
-            issue is related to, and describe how they are related. -->
-            <!-- Does this block progress on other issues? Add this issue as a dependency to 
-            other issues as appropriate e.g. #IssueNumber has a dependency on this issue -->
+        ## Dependencies (optional)
+        <!-- Directly reference any issues or PRs in this or other repositories that this 
+        issue is related to, and describe how they are related. -->
+        <!-- Does this block progress on other issues? Add this issue as a dependency to 
+        other issues as appropriate e.g. #IssueNumber has a dependency on this issue -->
 
-            ## Alternative Solutions (optional)
-            <!-- If applicable, add a description of any alternative solutions or features 
-            you've considered. -->
+        ## Alternative Solutions (optional)
+        <!-- If applicable, add a description of any alternative solutions or features 
+        you've considered. -->
 
 
 1. [Text-Only Changes](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=textonly&template=textonly_request.md&title=): Propose text-only changes using the "Text-only request" template. Optional sections may be deleted.
 
-            ## Description
-            <!-- Provide a clear and concise description of the problem to be solved. -->
+        ## Description
+        <!-- Provide a clear and concise description of the problem to be solved. -->
 
-            ## Solution
-            <!-- Add a clear and concise description of the proposed solution. -->
+        ## Solution
+        <!-- Add a clear and concise description of the proposed solution. -->
 
-            ## Alternatives (optional)
-            <!-- If applicable, add a description of any alternative solutions or features you've 
-            considered. -->
+        ## Alternatives (optional)
+        <!-- If applicable, add a description of any alternative solutions or features you've 
+        considered. -->
 
-            ## Related to (optional)
-            <!-- Directly reference any issues or PRs in this or other repositories that this is 
-            related to, and describe how they are related. -->
+        ## Related to (optional)
+        <!-- Directly reference any issues or PRs in this or other repositories that this is 
+        related to, and describe how they are related. -->
 
 1. [Other](https://github.com/ufs-community/ufs-srweather-app/issues/new): Open a blank issue, and use the "Feature Request" template above as a starting point to describe the issue. 
 

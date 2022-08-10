@@ -257,7 +257,7 @@ If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather
 **Python Coding Standards:** 
 
  * All Python code contributions should come with an appropriate `environment.yaml` file for the feature. 
- * Keep the use of external Python packages to a minimum for necessary workflow tasks. Currently, these include `f90nml`, `pyyaml`, and `jinja`. 
+ * Keep the use of external Python packages to a minimum for necessary workflow tasks. Currently, these include `f90nml`, `pyyaml`, and `Jinja2`. 
 
 **Workflow Design:** Follow the [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards) for what is incorporated in each layer of the workflow. This is particularly important in the `scripts` directory. 
 

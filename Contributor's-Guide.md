@@ -155,12 +155,20 @@ Choose from three options:
             you've considered. -->
 
 
+1. [Text-Only Changes](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=textonly&template=textonly_request.md&title=): Propose text-only changes using the "Text-only request" template. Optional sections may be deleted.
 
+            ## Description
+            <!-- Provide a clear and concise description of the problem to be solved. -->
 
+            ## Solution
+            <!-- Add a clear and concise description of the proposed solution. -->
 
+            ## Alternatives (optional)
+            <!-- If applicable, add a description of any alternative solutions or features you've considered. -->
 
-
-1. [Text-Only Changes](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=textonly&template=textonly_request.md&title=): Propose text-only changes using the "Text-only request" template. This template's content is the same as the "Feature Request" template above. 
+            ## Related to (optional)
+            <!-- Directly reference any issues or PRs in this or other repositories that this is related to, 
+            and describe how they are related. -->
 
 1. [Other](https://github.com/ufs-community/ufs-srweather-app/issues/new): Open a blank issue, and use the "Feature Request" template above as a starting point to describe the issue. 
 

@@ -81,12 +81,13 @@ Choose from three options:
 1. [Bug Report](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=bug&template=bug_report.md&title=): Report specific problems ("bugs") in the code using the following template:
 
             <!-- Please remove unwanted/unrelated/irrelevant information such as comments.
-            Please copy any output files into a public Github gist (see https://gist.github.com/) and link to the gist, 
-            rather than relying on paths that might change. -->
+            Please copy any output files into a public Github gist (see https://gist.github.com/) and link 
+            to the gist, rather than relying on paths that might change. -->
 
             Your bug may already be reported!
-            Please search on the [Issue tracker](https://github.com/ufs-community/ufs-srweather-app/issues) before creating a new issue. 
-            If an issue already exists, please use that issue to add any additional information.
+            Please search on the [Issue tracker](https://github.com/ufs-community/ufs-srweather-app/issues) 
+            before creating a new issue. If an issue already exists, please use that issue to add any 
+            additional information.
 
             ## Expected behavior
             <!-- Tell us what should happen. -->
@@ -95,11 +96,14 @@ Choose from three options:
             <!-- Tell us what happens instead of the expected behavior. -->
 
             ## Machines affected
-            <!--- Please provide any relevant information about your setup, including machine/compiler combination. -->
-            <!-- Reference other issues or PRs in other repositories that this issue is related to, and how they are related. -->
+            <!--- Please provide any relevant information about your setup, including machine/compiler 
+            combination. -->
+            <!-- Reference other issues or PRs in other repositories that this issue is related to, and how 
+            they are related. -->
 
             ## Steps To Reproduce
-            <!--- Provide a link to a live example, a code snippet, and/or an explicit set of steps to reproduce this bug.
+            <!--- Provide a link to a live example, a code snippet, and/or an explicit set of steps to 
+            reproduce this bug.
             1. Step 1
             2. Step 2
             3. See the bug... -->
@@ -108,7 +112,8 @@ Choose from three options:
             <!--- Provide a detailed description of the change or addition you are proposing. -->
 
             ## Additional Information (optional)
-            <!-- Any other relevant information that we should know to correctly understand and reproduce the issue. 
+            <!-- Any other relevant information that we should know to correctly understand and reproduce 
+            the issue. 
             Please describe in as much detail as possible. -->
 
             ## Possible Implementation (optional)
@@ -126,7 +131,8 @@ Choose from three options:
 
             Your issue may already be reported!
             Please search on the [Issue tracker](https://github.com/ufs-community/ufs-srweather-app/issues) 
-            before creating a new issue. If an issue already exists, please use that issue to add any additional information.
+            before creating a new issue. If an issue already exists, please use that issue to add any 
+            additional information.
 
             ## Description
             <!-- Provide a clear and concise description of the problem to be solved. -->
@@ -164,11 +170,12 @@ Choose from three options:
             <!-- Add a clear and concise description of the proposed solution. -->
 
             ## Alternatives (optional)
-            <!-- If applicable, add a description of any alternative solutions or features you've considered. -->
+            <!-- If applicable, add a description of any alternative solutions or features you've 
+            considered. -->
 
             ## Related to (optional)
-            <!-- Directly reference any issues or PRs in this or other repositories that this is related to, 
-            and describe how they are related. -->
+            <!-- Directly reference any issues or PRs in this or other repositories that this is 
+            related to, and describe how they are related. -->
 
 1. [Other](https://github.com/ufs-community/ufs-srweather-app/issues/new): Open a blank issue, and use the "Feature Request" template above as a starting point to describe the issue. 
 
@@ -195,12 +202,14 @@ Here is the template that is provided when developers click "Create pull request
     - Update develop to head at ufs-community
     - Use this template to give a detailed message describing the change you want to make to the code.
     - You may delete any sections labeled "optional" and any instructions within <!-- these sections -->.
-    - If you are unclear on what should be written here, see https://github.com/wrf-model/WRF/wiki/Making-a-good-pull-request-message for 
-      some guidance and review the Code Contributor's Guide at https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide. 
+    - If you are unclear on what should be written here, see 
+      https://github.com/wrf-model/WRF/wiki/Making-a-good-pull-request-message for some guidance and review 
+      the Code Contributor's Guide at https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide. 
     - Code reviewers will assess the PR based on the criteria laid out in the Code Reviewer's Guide 
       (https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide). 
-    - The title of this pull request should be a brief summary (ideally less than 100 characters) of the changes included 
-      in this PR. Please also include the branch to which this PR is being issued (e.g., "[develop]: Updated UFS_UTILS hash").
+    - The title of this pull request should be a brief summary (ideally less than 100 characters) of the 
+      changes included in this PR. Please also include the branch to which this PR is being issued 
+      (e.g., "[develop]: Updated UFS_UTILS hash").
     - Use the "Preview" tab to see what your PR will look like when you hit "Create pull request"
 
     # --- Delete this line and those above before hitting "Create pull request" ---
@@ -216,8 +225,9 @@ Here is the template that is provided when developers click "Create pull request
     - [ ] This change requires a documentation update
 
     ## TESTS CONDUCTED: 
-    <!-- Explicitly state what tests were run on these changes, or if any are still pending (for README or other text-only changes, 
-    just put "None required"). Make note of the compilers used, the platform/machine, and other relevant details as necessary. 
+    <!-- Explicitly state what tests were run on these changes, or if any are still pending (for README 
+    or other text-only changes, just put "None required"). Make note of the compilers used, the 
+    platform/machine, and other relevant details as necessary. 
     For more complicated changes, or those resulting in scientific changes, please be explicit! -->
     <!-- Add an X to check off a box. -->
 
@@ -240,13 +250,14 @@ Here is the template that is provided when developers click "Create pull request
     - ufs-community/ufs-weather-model/pull/<pr_number> -->
 
     ## DOCUMENTATION:
-    <!-- If this PR is contributing new capabilities that need to be documented, please also include updates to the RST files 
+    <!-- If this PR is contributing new capabilities that need to be documented, please also include 
+    updates to the RST files 
     (docs/UsersGuide/source) as supporting material. -->
 
     ## ISSUE: 
-    <!-- If this PR is resolving or referencing one or more issues, in this repository or elsewhere, list them here 
-    (Remember, issues must always be created before starting work on a PR branch!). For example, "Fixes issue mentioned in #123" 
-    or "Related to bug in https://github.com/ufs-community/other_repository/pull/63" -->
+    <!-- If this PR is resolving or referencing one or more issues, in this repository or elsewhere, 
+    list them here (Remember, issues must always be created before starting work on a PR branch!). 
+    For example, "Fixes issue mentioned in #123" or "Related to bug in https://github.com/ufs-community/other_repository/pull/63" -->
 
     ## CHECKLIST
     <!-- Add an X to check off a box. -->

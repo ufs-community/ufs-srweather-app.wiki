@@ -203,8 +203,9 @@ Here is the template that is provided when developers click "Create pull request
     - Use this template to give a detailed message describing the change you want to make to the code.
     - You may delete any sections labeled "optional" and any instructions within <!-- these sections -->.
     - If you are unclear on what should be written here, see 
-      https://github.com/wrf-model/WRF/wiki/Making-a-good-pull-request-message for some guidance and review 
-      the Code Contributor's Guide at https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide. 
+      https://github.com/wrf-model/WRF/wiki/Making-a-good-pull-request-message for some 
+      guidance and review the Code Contributor's Guide at 
+      https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide. 
     - Code reviewers will assess the PR based on the criteria laid out in the Code Reviewer's Guide 
       (https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide). 
     - The title of this pull request should be a brief summary (ideally less than 100 characters) of the 
@@ -255,16 +256,18 @@ Here is the template that is provided when developers click "Create pull request
     (docs/UsersGuide/source) as supporting material. -->
 
     ## ISSUE: 
-    <!-- If this PR is resolving or referencing one or more issues, in this repository or elsewhere, 
-    list them here (Remember, issues must always be created before starting work on a PR branch!). 
-    For example, "Fixes issue mentioned in #123" or "Related to bug in https://github.com/ufs-community/other_repository/pull/63" -->
+    <!-- If this PR is resolving or referencing one or more issues, in this repository or 
+    elsewhere, list them here (Remember, issues must always be created before starting work 
+    on a PR branch!). For example, "Fixes issue mentioned in #123" or "Related to bug in 
+    https://github.com/ufs-community/other_repository/pull/63" -->
 
     ## CHECKLIST
     <!-- Add an X to check off a box. -->
     - [ ] My code follows the style guidelines in the Contributor's Guide
     - [ ] I have performed a self-review of my own code using the Code Reviewer's Guide
     - [ ] I have commented my code, particularly in hard-to-understand areas
-    - [ ] My changes need updates to the documentation. I have made corresponding changes to the documentation
+    - [ ] My changes need updates to the documentation. I have made corresponding changes to the 
+          documentation
     - [ ] My changes do not require updates to the documentation (explain).
     - [ ] My changes generate no new warnings
     - [ ] New and existing tests pass with my changes

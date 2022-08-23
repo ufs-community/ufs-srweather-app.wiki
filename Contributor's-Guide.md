@@ -30,7 +30,7 @@ Scientists from multiple labs and organizations have volunteered to review pull 
     
 | **Organization** | **Code Managers**                                | **Areas of Expertise**          |
 |------------------|--------------------------------------------------|---------------------------------|
-| EMC              | Chan-Hoo Jeon (@chan-hoo)                        | Workflow, NCO requirements, and operational platform testing |
+| EMC              | Chan-Hoo Jeon (@chan-hoo)                        | Workflow, NCO requirements, Operational platform testing, and Air Quality Modeling (Online-CMAQ) |
 |                  | Ben Blake (@BenjaminBlake-NOAA)                  | Output visualization, Rocoto |
 |                  | Ratko Vasic (@RatkoVasic-NOAA)                   | Workflow, NCO requirements, and operational platform testing |
 | EPIC             | Mark Potts (@mark-a-potts)                       | HPC systems |

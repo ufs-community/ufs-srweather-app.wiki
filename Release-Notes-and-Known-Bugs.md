@@ -6,14 +6,22 @@ The UFS Community is proud to announce the public release (version 2.0.0) of the
 
 **Known Issues**
 
-On MacOS, users must run `brew install bash` before using brew to upgrade bash. 
-MacOS users also need to run `brew install gsed`.
+* On MacOS, users must run `brew install bash` before using brew to upgrade bash. MacOS users also need to run `brew install gsed`.
 
-Bash/dash issue: 
-On some systems, `.sh` points to bin/dash instead of bin/bash. On these systems, users can run `sed -i -e 's/bin\/sh/bin\/bash/g' *.sh` to resolve the issue. 
+* Bash/dash issue: On some systems, `.sh` points to bin/dash instead of bin/bash. On these systems, users can run `sed -i -e 's/bin\/sh/bin\/bash/g' *.sh` to resolve the issue. 
 
-On Gaea:
-The staged data path in `regional_workflow/ush/machine/gaea.sh` must be updated from **ncep** to **ncep_shared** if users do not have access to the `ncep` directory. To do this, change `staged_data_dir` to `"/lustre/f2/pdata/ncep_shared/UFS_SRW_App/v2p0/"`.
+* On Gaea: The staged data path in `regional_workflow/ush/machine/gaea.sh` must be updated from **ncep** to **ncep_shared** if users do not have access to the `ncep` directory. To do this, change `staged_data_dir` to `"/lustre/f2/pdata/ncep_shared/UFS_SRW_App/v2p0/"`.
+
+* When users build the HPC-Stack for use with the SRW App v2.0.0, they should clone the HPC-Stack `srw-public-v2` branch as follows: 
+
+    git clone -b release/srw-public-v2 https://github.com/NOAA-EMC/hpc-stack.git
+
+* Known WE2E Test Failures: Some failed tests will pass if run a second time individually. The following tests consistently fail:
+
+    | Platform | Test  | Failure Stage | Error Message | What was done? | 
+    |----------|-------|---------------|---------------|----------------|
+    | Cheyenne (gnu) | specify_DOT_OR_USCORE | run_fcst | FATAL from PE4: set_group_update: mpp_domains_stack overflow, call mpp_domains_set_stack_size( 3013795) from all PEs. | Increased domains_stack_size in input.nml and the test still crashes | 
+    | Jet (Intel) | pregen_grid_orog_sfc_climo | run_fcst | FATAL from PE4: NetCDF: Start+count exceeds dimension bound: netcdf_read_data_2d: file:INPUT/C403_grid.tile7.halo3.nc- variable:x | | 
 
 ## 16 September 2021: Short-Range Weather (SRW) Application v1.0.1
 

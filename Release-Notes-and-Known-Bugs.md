@@ -13,8 +13,7 @@ Bash/dash issue:
 On some systems, `.sh` points to bin/dash instead of bin/bash. On these systems, users can run `sed -i -e 's/bin\/sh/bin\/bash/g' *.sh` to resolve the issue. 
 
 On Gaea:
-The staged data path in `regional_workflow/ush/machine/gaea.sh` must be updated from **ncep** to **ncep_shared**. 
-Change `staged_data_dir` to `"/lustre/f2/pdata/ncep_shared/UFS_SRW_App/v2p0/"`.
+The staged data path in `regional_workflow/ush/machine/gaea.sh` must be updated from **ncep** to **ncep_shared** if users do not have access to the `ncep` directory. To do this, change `staged_data_dir` to `"/lustre/f2/pdata/ncep_shared/UFS_SRW_App/v2p0/"`.
 
 ## 16 September 2021: Short-Range Weather (SRW) Application v1.0.1
 

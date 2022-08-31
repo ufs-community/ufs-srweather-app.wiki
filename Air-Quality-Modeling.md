@@ -32,6 +32,11 @@ where `[machine]` is `hera`, or `orion`.
 ```
 Sample scripts can be found in `regional_workflow/ush/sample_config/`. Make sure that `EXEC_SUBDIR="exec"` is added to `config.sh`.
 
+> Set the following parameters in `config.sh` for the automatic re-submission by `cron`:
+```
+USE_CRON_TO_RELAUNCH="TRUE"
+CRON_RELAUNCH_INTVL_MNTS="5"
+
 5. Load the python environment for the workflow:
 ```
    module use ../../modulefiles
@@ -45,7 +50,7 @@ where `[machine]` is `hera` or `orion`.
    python3 generate_FV3LAM_wflow.py
 ```
 
-7. Run the workflow only if `:
+7. Run the workflow only if `USE_CRON_TO_RELAUNCH="TRUE"` was not set in `config.sh`:
 ```
    cd [EXPT_BASEDIR]/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh

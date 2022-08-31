@@ -64,10 +64,7 @@ In addition, activate conda environment only on `hera` or `orion`:
 ```
 
 7. Generate the workflow:
-```
-   ./generate_FV3LAM_wflow.sh
-```
-or
+
 ```
    python3 generate_FV3LAM_wflow.py
 ```
@@ -82,4 +79,4 @@ or
 ### References
 - [UFS SRW App Users' Guide](https://drive.google.com/file/d/1zyCvHmuL_LWx0Yto6B1GXF04m-n6Kbs2/view?usp=sharing) for the develop branch of the UFS SRW App and Regional Workflow (Chan-Hoo Jeon, NOAA/NCEP/EMC).
 
-- Sample configuration files (`config.sh`): https://github.com/chan-hoo/regional_workflow_config
+- Sample configuration files (`config.sh`): https://github.com/chan-hoo/regional_workflow_config/tree/main/for_EMC_operational/hera

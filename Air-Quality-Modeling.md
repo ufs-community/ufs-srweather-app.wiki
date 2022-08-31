@@ -16,13 +16,13 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
 
 3. Build Online-CMAQ:
 ```
-   ./devbuild.sh -p=[machine] -a=ATMAQ
+   ./devbuild.sh -p=[machine] -a=ATMAQ --bin-dir=exec
 ```
 where `[machine]` is `hera`, or `orion`.
 
 - To install the `canopy` version of the ufs-weather-model:
 ```
-   ./devbuild.sh -p=[machine] -a=ATMAQ --canopy
+   ./devbuild.sh -p=[machine] -a=ATMAQ --bin-dir=exec --canopy
 ```
 
 4. Set up the user-specific configuration:
@@ -30,7 +30,7 @@ where `[machine]` is `hera`, or `orion`.
    cd regional_workflow/ush
    cp [sample script] config.sh
 ```
-Sample scripts can be found in `regional_workflow/ush/sample_config/`.
+Sample scripts can be found in `regional_workflow/ush/sample_config/`. Make sure that `EXEC_SUBDIR="exec"` is added to `config.sh`.
 
 5. Load the python environment for the workflow:
 ```
@@ -38,14 +38,14 @@ Sample scripts can be found in `regional_workflow/ush/sample_config/`.
    module load wflow_[machine]
    conda activate regional_workflow
 ```
-where `[machine]` is `hera`, or `orion`.
+where `[machine]` is `hera` or `orion`.
 
 6. Generate the workflow:
 ```
    python3 generate_FV3LAM_wflow.py
 ```
 
-7. Run the workflow:
+7. Run the workflow only if `:
 ```
    cd [EXPT_BASEDIR]/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh

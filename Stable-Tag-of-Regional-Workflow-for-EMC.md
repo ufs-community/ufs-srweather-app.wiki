@@ -48,8 +48,6 @@ USE_CRON_TO_RELAUNCH="TRUE"
 CRON_RELAUNCH_INTVL_MNTS="5"
 ```
 
-> Sample scripts can be found on https://github.com/chan-hoo/regional_workflow_config
-
 
 6. Load the python environment for the workflow:
 ```

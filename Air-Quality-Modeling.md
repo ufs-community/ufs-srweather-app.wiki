@@ -36,6 +36,7 @@ Sample scripts can be found in `regional_workflow/ush/sample_config/`. Make sure
 ```
 USE_CRON_TO_RELAUNCH="TRUE"
 CRON_RELAUNCH_INTVL_MNTS="5"
+```
 
 5. Load the python environment for the workflow:
 ```

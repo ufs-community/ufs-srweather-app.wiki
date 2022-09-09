@@ -30,3 +30,4 @@ Users can also get expert help through the UFS Community Forums.
 
 A description of how to contribute, test, and review code for the `ufs-srweather-app` repository can be found [here](https://ufs-srweather-app.readthedocs.io/en/develop/ContributorsGuide.html). (Ctrl-click to open in a new tab or window.)
 
+Developers wanting to move development from forks of the old regional_workflow repository can find information [on this page](https://github.com/ufs-community/ufs-srweather-app/wiki/Procedure-for-merging-branches-from-old-regional_workflow-repository-to-ufs-srweather-app#Procedure-for-user-forks).

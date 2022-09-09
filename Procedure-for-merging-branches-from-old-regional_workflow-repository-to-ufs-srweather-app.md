@@ -40,13 +40,7 @@ Users who have existing work in a branch of their regional_workflow fork need no
    - ![Screenshot of fork page, with "sync fork" option highlighted](https://i.imgur.com/SNhYpgi.png)
 
 4. Do not be intimidated by the number of commands. Most of these are either for general repository cleanup, or safety to ensure that you do not lose any work.
-5. Users whose changes include any of the following files will need to manually apply their changes. Contact [kavulich@ucar.edu](mailto:kavulich@ucar.edu) if you have questions:
- - .github/CODEOWNERS
- - .github/ISSUE_TEMPLATE/bug_report.md
- - .github/ISSUE_TEMPLATE/feature_request.md
- - .github/PULL_REQUEST_TEMPLATE
- - LICENSE.md
- - README.md
+5. **If you suspect something has gone wrong in this process, contact [kavulich@ucar.edu](mailto:kavulich@ucar.edu). This procedure will not affect your original regional_workflow fork on GitHub, so it should always be possible to recover lost work if something goes wrong.**
 
 ## Procedure
 
@@ -78,23 +72,25 @@ git filter-repo --path global_shared.v15.0.0/ --invert-paths
 git filter-repo --path sorc/ --invert-paths
 git filter-repo --path util/ --invert-paths
 ```
+ - These “git filter-repo” commands are not part of the merge; this is an opportunistic cleanup operation being performed as described in [the public notice document](https://docs.google.com/document/d/17n4YD4T9ZL9IlkSQQf1cedcUbiL2THLIY_d2NG02ysQ/edit#)
  - "git-filter-repo" is a fairly easy-to-install tool ([https://github.com/newren/git-filter-repo](https://github.com/newren/git-filter-repo)), but see the README in that repository to ensure you are on a platform that meets the requirements
 ```
 cd ../ufs-srweather-app/
+git remote add rw ../regional_workflow
+git fetch rw
 export branch_to_merge=branchname
 ```
  - Replace "branchname" with the branch you wish to bring over from your regional_workflow fork.
 ```
-git checkout 032afc2b
+git checkout $branch_to_merge
 ```
- - For reference, `032afc2b` is the commit in ufs-srweather-app right before the merge
+ - If this `git checkout` command fails, you likely have an identical named branch in your ufs-srweather-app fork already. The easiest way to get around this is to rename the branch in your regional_workflow fork, and start this process over again.
 ```
-git checkout -b $branch_to_merge
-git remote add rw ../regional_workflow
-git fetch rw
-git merge rw/$branch_to_merge --allow-unrelated-histories -Xours
+git rebase -i 30adef2
 ```
- - The `-Xours` flag used in the above command indicates that merge conflicts should be ignored, and the ufs-srweather-app version of conflicting files should be kept. Users whose changes include any of the following files will need to manually apply their changes:
+ - This is the most "dangerous" step, as the `rebase` command always comes with a chance of losing data. The `git rebase` command involves taking commits from the branch you are currently on, and applying them onto the "source" commit (in this case, `30adef2`). This command should bring up a text editor with a list of commits from your working branch, which will be applied in sequence. After saving and quitting, the rebase procedure will start, and with each applied commit, you may have to resolve merge conflicts. If anything looks incorrect (for example, too many or not enough commits are listed compared to what you expected from this branch), contact [kavulich@ucar.edu](mailto:kavulich@ucar.edu) for further guidance.
+ - For reference, `30adef2` is the commit in ufs-srweather-app right after the merge. You can replace this with "develop" if you like, but this may result in more complicated merge conflicts.
+ - As mentioned above, you will likely get merge conflicts if you have changed any of the following files:
    - .github/CODEOWNERS
    - .github/ISSUE_TEMPLATE/bug_report.md
    - .github/ISSUE_TEMPLATE/feature_request.md
@@ -103,12 +99,11 @@ git merge rw/$branch_to_merge --allow-unrelated-histories -Xours
    - README.md
  - More information on conflicts available in [Public notice: merger of regional_workflow and ufs-srweather-app repositories](https://docs.google.com/document/d/17n4YD4T9ZL9IlkSQQf1cedcUbiL2THLIY_d2NG02ysQ/edit#)
 ```
-git cherry-pick 30adef2
-git push
+git push -u origin $branch_to_merge
 ```
  - You may be prompted by git to use the `--set-upstream`; if this happens use the suggested `git push` command printed on the screen.
 
-Your fork’s branch(es) is (are) now up-to-date with the main, combined ufs-srweather-app repository. If you have development in one or both of your forks that you need to continue going forward, simply re-run all the commands starting from the line `export branch_to_merge=branchname`
+Your fork’s branch is now up-to-date with the main, combined ufs-srweather-app repository. If you have development in additional branches that you also need to bring over, simply re-run all the commands starting from the line `export branch_to_merge=branchname`
 
 # Acknowledgements
-This document was authored by Michael Kavulich (@mkavulich); contact him with any questions. Special thanks to Daniel Abdi for his testing and comments on the user fork procedure, and Christina Holt, Venita Hagerty, and Mark Potts for their work and feedback in migrating automated testing to the new repository.
+This document was authored by Michael Kavulich ([kavulich@ucar.edu](mailto:kavulich@ucar.edu)); contact him with any questions. Special thanks to Daniel Abdi for his testing and comments on the user fork procedure, and Christina Holt, Venita Hagerty, and Mark Potts for their work and feedback in migrating automated testing to the new repository.

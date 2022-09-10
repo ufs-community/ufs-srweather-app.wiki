@@ -28,14 +28,15 @@ where `[machine]` is `hera`, or `orion`.
 4. Set up the user-specific configuration:
 ```
    cd regional_workflow/ush
-   cp [sample script] config.sh
+   cp [sample script] config.yaml
 ```
-Sample scripts can be found in `regional_workflow/ush/sample_config/`. Make sure that `EXEC_SUBDIR="exec"` is added to `config.sh`.
+Sample scripts can be found in `regional_workflow/ush/sample_config/`. Make sure that `EXEC_SUBDIR="exec"` is added to `config.yaml`.
 
-> Set the following parameters in `config.sh` for the automatic re-submission by `cron`:
+> Set the following parameters in `config.yaml` for the automatic re-submission by `cron`:
 ```
-USE_CRON_TO_RELAUNCH="TRUE"
-CRON_RELAUNCH_INTVL_MNTS="5"
+workflow:
+  USE_CRON_TO_RELAUNCH: true
+  CRON_RELAUNCH_INTVL_MNTS: 3
 ```
 
 5. Load the python environment for the workflow:

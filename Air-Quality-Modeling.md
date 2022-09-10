@@ -52,7 +52,7 @@ where `[machine]` is `hera` or `orion`.
    python3 generate_FV3LAM_wflow.py
 ```
 
-7. Run the workflow only if `USE_CRON_TO_RELAUNCH="TRUE"` was not set in `config.sh`:
+7. Run the workflow only if `USE_CRON_TO_RELAUNCH: true` was not set in `config.yaml`:
 ```
    cd [EXPT_BASEDIR]/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh

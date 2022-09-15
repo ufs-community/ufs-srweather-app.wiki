@@ -1,4 +1,7 @@
 ## Announcements
+* Repository change: 8 September 2022
+
+The regional_workflow repository has been deprecated and its contents and history merged into this repository. The details of this process can be found in the [public announcement document](https://docs.google.com/document/d/17n4YD4T9ZL9IlkSQQf1cedcUbiL2THLIY_d2NG02ysQ/edit). Users with remaining work in their fork of the regional_workflow repository can reference [this page](https://github.com/ufs-community/ufs-srweather-app/wiki/Procedure-for-merging-branches-from-old-regional_workflow-repository-to-ufs-srweather-app) for instructions on migrating that work to the new, merged repository.
 
 * Code Release: 23 June 2022
 

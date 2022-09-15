@@ -40,7 +40,7 @@ Scientists from multiple labs and organizations have volunteered to review pull 
 |                  | Edward Snyder (@EdwardSnyder-NOAA)               | WE2E testing, input data |
 | GLERL            | David Wright (@dmwright526)                      | FVCOM Integration, Output Visualization, Preprocessing Tasks |
 | GSL              | Jeff Beck (@JeffBeck-NOAA)                       | SRW App configuration/workflow, code management, meteorological evaluation |
-|                  | Gerard Ketefian (@gsketefian)                    | `regional_workflow` scripts, jinja templates, and verification tasks |
+|                  | Gerard Ketefian (@gsketefian)                    | Workflow scripts, jinja templates, and verification tasks |
 |                  | Linlin Pan (@panll)                              | Workflow, CCPP/physics, and verification |
 |                  | Christina Holt (@christinaholtNOAA)              | Workflow, conda environment support, testing, and code management |
 |                  | Christopher Harrop (@christopherwharrop-noaa)    | Rocoto, code management, and testing |

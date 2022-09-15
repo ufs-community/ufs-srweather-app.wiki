@@ -16,7 +16,7 @@ This Contributor's Guide consists of several sections:
 
 ### Authoritative branch
 
-The `ufs-srweather-app` and `regional_workflow` repositories each maintain a main branch for development called `develop`. The HEAD of `develop` reflects the latest development changes. It points to regularly updated hashes for individual sub-components. Pull requests (PRs) will be merged to `develop`. 
+The `ufs-srweather-app` repository maintains a main branch for development called `develop`. The HEAD of `develop` reflects the latest development changes. It points to regularly updated hashes for individual sub-components. Pull requests (PRs) will be merged to `develop`. 
 
 The `develop` branch is protected by the code management team:
 1. Pull requests for this branch require approval by at least two code reviewers.

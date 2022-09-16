@@ -41,7 +41,7 @@ workflow:
 
 5. Load the python environment for the workflow:
 ```
-   module use ../../modulefiles
+   module use ../modulefiles
    module load wflow_[machine]
    conda activate regional_workflow
 ```

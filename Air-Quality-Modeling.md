@@ -60,4 +60,4 @@ where `[machine]` is `hera` or `orion`.
 
 
 ### References
-- [UFS SRW App Users' Guide](https://drive.google.com/file/d/1zyCvHmuL_LWx0Yto6B1GXF04m-n6Kbs2/view?usp=sharing) for the develop branch of the UFS SRW App and Regional Workflow (Chan-Hoo Jeon, NOAA/NCEP/EMC).
+- [UFS SRW App Users' Guide](https://drive.google.com/file/d/1zyCvHmuL_LWx0Yto6B1GXF04m-n6Kbs2/view?usp=sharing) for the develop branch of the UFS SRW App and the online-cmaq branch of Online-CMAQ (Chan-Hoo Jeon, NOAA/NCEP/EMC).

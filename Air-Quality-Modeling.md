@@ -5,7 +5,7 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
 ### Quick Start Guide (Online-CMAQ)
 1. Clone the "**online-cmaq**" branch: 
 ```
-   git clone -b online-cmaq_old https://github.com/chan-hoo/ufs-srweather-app
+   git clone -b online-cmaq https://github.com/chan-hoo/ufs-srweather-app
    cd ufs-srweather-app
 ```
 
@@ -27,10 +27,10 @@ where `[machine]` is `hera`, or `orion`.
 
 4. Set up the user-specific configuration:
 ```
-   cd regional_workflow/ush
+   cd ush
    cp [sample script] config.yaml
 ```
-Sample scripts can be found in `regional_workflow/ush/sample_config/`. Make sure that `EXEC_SUBDIR="exec"` is added to `config.yaml`.
+Sample scripts can be found in `ush/sample_config/`. Make sure that `EXEC_SUBDIR="exec"` is added to `config.yaml`.
 
 > Set the following parameters in `config.yaml` for the automatic re-submission by `cron`:
 ```

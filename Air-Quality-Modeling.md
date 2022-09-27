@@ -7,6 +7,7 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
 ```
    git clone -b online-cmaq https://github.com/chan-hoo/ufs-srweather-app
    cd ufs-srweather-app
+   git checkout 160114a
 ```
 
 2. Check out the common external components:

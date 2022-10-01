@@ -7,7 +7,6 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
 ```
    git clone -b online-cmaq https://github.com/chan-hoo/ufs-srweather-app
    cd ufs-srweather-app
-   git checkout 160114a
 ```
 
 2. Check out the common external components:
@@ -17,13 +16,13 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
 
 3. Build Online-CMAQ:
 ```
-   ./devbuild.sh -p=[machine] -a=ATMAQ --bin-dir=exec
+   ./devbuild.sh -p=[machine] -a=ATMAQ
 ```
 where `[machine]` is `hera`, or `orion`.
 
 - To install the `canopy` version of the ufs-weather-model:
 ```
-   ./devbuild.sh -p=[machine] -a=ATMAQ --bin-dir=exec --canopy
+   ./devbuild.sh -p=[machine] -a=ATMAQ --canopy
 ```
 
 4. Set up the user-specific configuration:
@@ -31,7 +30,7 @@ where `[machine]` is `hera`, or `orion`.
    cd ush
    cp [sample script] config.yaml
 ```
-Sample scripts can be found in `ush/sample_config/`. Make sure that `EXEC_SUBDIR="exec"` is added to `config.yaml`.
+Sample scripts can be found in `ush/sample_config/`. 
 
 > Set the following parameters in `config.yaml` for the automatic re-submission by `cron`:
 ```

@@ -392,16 +392,16 @@ Before opening a PR, a minimum set of tests should be run:
  * If the PR impacts functionality contained within comprehensive WE2E tests not included in the fundamental test suite, the developer must run those tests on the PR.
  * Any new functionality must be tested explicitly, and any new tests should be described in detail in the PR message. Depending on the impact of this functionality, new tests should be added to the suite of comprehensive WE2E tests, followed by a discussion with code managers on whether they should also be included as fundamental tests.
     * In some cases, it may be possible to modify a current test instead of creating a completely new test. Code developers introducing new capabilities should work with code managers to provide the proper configuration files, data, and other information necessary to create new tests for these capabilities.
- * _Coming Soon:_ When the above tests are complete, a code manager will add the `run_we2e_comprehensive_tests` to initiate fundamental testing on all Level 1 platforms via Jenkins (see below). 
+ * When the above tests are complete and the PR has been approved by at least one code manager, a code manager will add the `run_we2e_comprehensive_tests` label to initiate fundamental testing on all Level 1 platforms via Jenkins (see below). 
 
 **Testing on Jenkins**
 
-[Jenkins](https://www.jenkins.io/) is an "open source automation server" that allows users to automate code testing. In the SRW App, developers with write, maintain, or admin [roles](https://docs.github.com/en/organizations/managing-access-to-your-organizations-repositories/repository-roles-for-an-organization) on the SRW App repository can add labels to their PR that automatically initiate particular test suites. 
+[Jenkins](https://www.jenkins.io/) is an "open source automation server" that allows users to automate code testing.  For the Jenkins automated testing labels, it should be noted that **ONLY** code managers should apply these labels and only after at least one code manager has given approval to the PR.  The PR will not be merged until all Jenkins-based builds and testing have successfully passed.
 
 The following automated testing labels are available (or will be soon) for the SRW App:
    * `run_ci`
+   * `run_we2e_fundamental_tests`
    * _Coming Soon:_ `run_we2e_comprehensive_tests`
-   * _Coming Soon:_ `run_we2e_fundamental_tests` 
 
 Once a testing label is added to the PR and the tests are run, the results of the tests can be viewed by anyone on GitHub. Users must scroll down to the bottom of the PR, where PR approvals, checks, and conflicts are listed. Under checks, GitHub will list which checks have passed and which have failed. Users can click on "Details" beside each check to see the Jenkins log files. This will take users to the Jenkins page with information on their PR's tests. 
 

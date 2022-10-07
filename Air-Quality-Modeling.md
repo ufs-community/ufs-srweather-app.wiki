@@ -38,6 +38,7 @@ workflow:
   USE_CRON_TO_RELAUNCH: true
   CRON_RELAUNCH_INTVL_MNTS: 3
 ```
+This means that `cron' submit the launch script every 3 minutes. Note that you should create your crontab with "crontab -e" if this is your first time to use `cron'.
 
 5. Load the python environment for the workflow:
 ```
@@ -52,12 +53,12 @@ where `[machine]` is `hera` or `orion`.
    python3 generate_FV3LAM_wflow.py
 ```
 
-7. Run the workflow only if `USE_CRON_TO_RELAUNCH: true` was not set in `config.yaml`:
+7. Run the workflow only if `USE_CRON_TO_RELAUNCH: true` was not set in `config.yaml`(see Step 4 for the automatic resubmission by cron):
 ```
    cd [EXPT_BASEDIR]/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh
 ```
-
+Repeat this launch command until you have `SUCCESS` or `FAILURE` on your terminal window. 
 
 ### References
 - [UFS SRW App Users' Guide](https://drive.google.com/file/d/1zyCvHmuL_LWx0Yto6B1GXF04m-n6Kbs2/view?usp=sharing) for the develop branch of the UFS SRW App and the online-cmaq branch of Online-CMAQ (Chan-Hoo Jeon, NOAA/NCEP/EMC).

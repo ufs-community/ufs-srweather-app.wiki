@@ -392,7 +392,7 @@ Before opening a PR, a minimum set of tests should be run:
  * If the PR impacts functionality contained within comprehensive WE2E tests not included in the fundamental test suite, the developer must run those tests on the PR.
  * Any new functionality must be tested explicitly, and any new tests should be described in detail in the PR message. Depending on the impact of this functionality, new tests should be added to the suite of comprehensive WE2E tests, followed by a discussion with code managers on whether they should also be included as fundamental tests.
     * In some cases, it may be possible to modify a current test instead of creating a completely new test. Code developers introducing new capabilities should work with code managers to provide the proper configuration files, data, and other information necessary to create new tests for these capabilities.
- * When the above tests are complete and the PR has been approved by at least one code manager, a code manager will add the `run_we2e_fundamental_tests` label to initiate fundamental testing on all Level 1 platforms via Jenkins (see below). 
+ * When the above tests are complete and the PR has been approved by at least one code manager, a code manager will add the `run_we2e_fundamental_tests` label to initiate fundamental testing on all Level 1 platforms via Jenkins (see below).
 
 **Testing on Jenkins**
 
@@ -405,3 +405,5 @@ The following automated testing labels are available (or will be soon) for the S
 Once a testing label is added to the PR and the tests are run, the results of the tests can be viewed by anyone on GitHub. Users must scroll down to the bottom of the PR, where PR approvals, checks, and conflicts are listed. Under checks, GitHub will list which checks have passed and which have failed. Users can click on "Details" beside each check to see the Jenkins log files. This will take users to the Jenkins page with information on their PR's tests. 
 
 Once on the [Jenkins](https://jenkins-epic.woc.noaa.gov) page specific to the PR check in question, users can view all of the testing output, including "artifacts" from the build. To do this, users must click on the arrow icon in the top right corner of the page. Then, in the lefthand navigation menu, they can click on _S3 Artifacts_ and download any files listed there for in-depth review.
+
+If the Jenkins tests fail, then the developer will need to make the necessary corrections to their PR.  Unfortunately, removing and adding the label back won't kick off the Jenkins test. For re-runs, the job will need to be manually re-run through Jenkins.

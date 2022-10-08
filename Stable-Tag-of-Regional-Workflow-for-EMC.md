@@ -49,20 +49,18 @@ CRON_RELAUNCH_INTVL_MNTS="3"
 
 6. Load the python environment for the workflow:
 
-- On `hera` or `orion`:
-```
-   module use ../../modulefiles
-   module load wflow_[machine]
-```
-In addition, activate conda environment on `hera` or `orion`:
-```
-   conda activate regional_workflow
-```
 - On `wcoss2`:
 ```
    source ../../versions/run.ver.wcoss2
    module use ../../modulefiles
    module load wflow_wcoss2
+```
+
+- On `hera` or `orion`:
+```
+   module use ../../modulefiles
+   module load wflow_[machine]
+   conda activate regional_workflow
 ```
 
 7. Generate the workflow:

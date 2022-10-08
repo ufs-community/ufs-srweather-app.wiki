@@ -1,4 +1,4 @@
-Target platforms (machines) of this wiki page: `hera`, `orion`
+Target platforms (machines) of this wiki page: `wcoss2`, `hera`, and `orion`
 
 ### Quick Start Guide
 1. Retrieve the **develop** branch of the UFS Short Range Weather Application (SRW App) repository: 
@@ -10,16 +10,15 @@ Target platforms (machines) of this wiki page: `hera`, `orion`
 
 2. Check out the stable hash of UFS SRW App:
 ```
-   git checkout 032afc2
+   git checkout 27b14f7
 ```
    - This hash will check out the following hashes of the external components that are specified in `Externals.cfg`:
 
         | Component   |  Hash        |
         | ----------- | ------------ |
-        | regional_workflow | b17ac12 |
-        | UFS_UTILS | c5cfcf4 |
-        | ufs-weather-model | 65cf401 |
-        | UPP | 8767929 |
+        | UFS_UTILS | ca9bed8 |
+        | ufs-weather-model | 52072c5 |
+        | UPP | a644aaa |
 
 
 3. Check out the external components:
@@ -30,33 +29,39 @@ Target platforms (machines) of this wiki page: `hera`, `orion`
  
 4. Set up the build environment and build executables:
 ```
-   ./devbuild.sh --platform=[machine] --bin-dir=exec
+   ./devbuild.sh --platform=[machine]
 ```
-where `[machine]` is `hera` or `orion`.
+where `[machine]` is `wcoss2`, `hera`, or `orion`.
 
 
 5. Set up the user-specific configuration:
 ```
-   cd regional_workflow/ush
-   cp config.community.sh config.sh (or, cp config.nco.sh config.sh)
+   cd ush
+   cp config.community.yaml config.yaml (or, cp config.nco.yaml config.yaml)
 ```
-Edit `config.sh` as needed. Make sure that `EXEC_SUBDIR="exec"` is added to `config.sh`. 
+Edit `config.yaml` as needed. 
 
-> Set the following parameters in `config.sh` for the automatic re-submission by `cron`:
+> Set the following parameters in `config.sh` for the automatic initial-submission and re-submission by `cron` (every 3 minutes in the following example):
 ```
 USE_CRON_TO_RELAUNCH="TRUE"
-CRON_RELAUNCH_INTVL_MNTS="5"
+CRON_RELAUNCH_INTVL_MNTS="3"
 ```
 
 
 6. Load the python environment for the workflow:
+- On `wcoss2`:
+```
+   source ../../versions/run.ver.wcoss2
+   module use ../../modulefiles
+   module load wflow_wcoss2
+```
+
+- On `hera` or `orion`:
 ```
    module use ../../modulefiles
    module load wflow_[machine]
 ```
-where `[machine]` is `hera` or `orion`.
-
-In addition, activate conda environment only on `hera` or `orion`:
+In addition, activate conda environment on `hera` or `orion`:
 ```
    conda activate regional_workflow
 ```
@@ -77,4 +82,4 @@ In addition, activate conda environment only on `hera` or `orion`:
 ### References
 - [UFS SRW App Users' Guide](https://drive.google.com/file/d/1zyCvHmuL_LWx0Yto6B1GXF04m-n6Kbs2/view?usp=sharing) for the develop branch of the UFS SRW App and Regional Workflow (Chan-Hoo Jeon, NOAA/NCEP/EMC).
 
-- Sample configuration files (`config.sh`): https://github.com/chan-hoo/regional_workflow_config/tree/main/for_EMC_operational/hera
+- Sample configuration files (`config.yaml`): https://github.com/chan-hoo/ufs-srw-app_sample_config

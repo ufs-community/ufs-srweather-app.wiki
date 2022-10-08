@@ -32,7 +32,7 @@ where `[machine]` is `hera`, or `orion`.
 ```
 Sample scripts can be found in `ush/sample_config/`. 
 
-> Set the following parameters in `config.yaml` for the automatic re-submission by `cron`:
+> Set the following parameters in `config.yaml` for the automatic initial-submission and re-submission by `cron`:
 ```
 workflow:
   USE_CRON_TO_RELAUNCH: true

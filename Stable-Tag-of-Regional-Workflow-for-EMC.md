@@ -51,14 +51,14 @@ CRON_RELAUNCH_INTVL_MNTS="3"
 
 - On `wcoss2`:
 ```
-   source ../../versions/run.ver.wcoss2
-   module use ../../modulefiles
+   source ../versions/run.ver.wcoss2
+   module use ../modulefiles
    module load wflow_wcoss2
 ```
 
 - On `hera` or `orion`:
 ```
-   module use ../../modulefiles
+   module use ../modulefiles
    module load wflow_[machine]
    conda activate regional_workflow
 ```
@@ -71,7 +71,7 @@ CRON_RELAUNCH_INTVL_MNTS="3"
 
 8. Run the workflow only if `USE_CRON_TO_RELAUNCH="TRUE"` was not set in `config.sh`:
 ```
-   cd ../../../expt_dirs/[EXPT_SUBDIR]
+   cd ../../expt_dirs/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh
 ```
 

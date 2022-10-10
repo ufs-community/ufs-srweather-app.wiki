@@ -18,7 +18,7 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
 ```
    ./devbuild.sh -p=[machine] -a=ATMAQ
 ```
-where `[machine]` is `hera`, or `orion`.
+where `[machine]` is `hera`, `wcoss2`, or `orion`.
 
 - To install the `canopy` version of the ufs-weather-model:
 ```
@@ -41,6 +41,14 @@ workflow:
 This means that `cron` submit the launch script every 3 minutes. Note that you should create your crontab with "crontab -e" first if this is your first time to use `cron`.
 
 5. Load the python environment for the workflow:
+- On WCOSS2:
+```
+   source ../versions/run.ver.wcoss2
+   module use ../modulefiles
+   module load wflow_wcoss2
+```
+
+- On Hera or Orion:
 ```
    module use ../modulefiles
    module load wflow_[machine]

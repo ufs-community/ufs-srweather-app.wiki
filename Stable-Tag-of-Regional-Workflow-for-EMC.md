@@ -41,7 +41,7 @@ where `[machine]` is `wcoss2`, `hera`, or `orion`.
 ```
 Edit `config.yaml` as needed. 
 
-> Set the following parameters in `config.sh` for the automatic initial-submission and re-submission by `cron` (every 3 minutes in the following example):
+> Set the following parameters in `config.yaml` for the automatic initial-submission and re-submission by `cron` (every 3 minutes in the following example):
 ```
 USE_CRON_TO_RELAUNCH="TRUE"
 CRON_RELAUNCH_INTVL_MNTS="3"
@@ -69,7 +69,7 @@ CRON_RELAUNCH_INTVL_MNTS="3"
    python3 generate_FV3LAM_wflow.py
 ```
 
-8. Run the workflow only if `USE_CRON_TO_RELAUNCH="TRUE"` was not set in `config.sh`:
+8. Run the workflow only if `USE_CRON_TO_RELAUNCH="TRUE"` was not set in `config.yaml`:
 ```
    cd ../../expt_dirs/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh

@@ -69,7 +69,7 @@ CRON_RELAUNCH_INTVL_MNTS="3"
    python3 generate_FV3LAM_wflow.py
 ```
 
-8. Run the workflow only if `USE_CRON_TO_RELAUNCH="TRUE"` was not set in `config.yaml`:
+8. Run the workflow repeatedly only if `USE_CRON_TO_RELAUNCH="TRUE"` was not set in `config.yaml`:
 ```
    cd ../../expt_dirs/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh

@@ -48,7 +48,7 @@ This means that `cron` submit the launch script every 3 minutes. Note that you s
    module load wflow_wcoss2
 ```
 
-- On Hera or Orion:
+- On Hera / Orion:
 ```
    module use ../modulefiles
    module load wflow_[machine]

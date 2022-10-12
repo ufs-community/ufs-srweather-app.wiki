@@ -1,4 +1,4 @@
-Target platforms (machines) of this wiki page: `wcoss2`, `hera`, and `orion`
+Target platforms (machines) of this wiki page: WCOSS2, Hera, and Orion
 
 ### Quick Start Guide
 1. Retrieve the **develop** branch of the UFS Short Range Weather Application (SRW App) repository: 
@@ -50,14 +50,14 @@ workflow:
 
 6. Load the python environment for the workflow:
 
-- On `wcoss2`:
+- On WCOSS2:
 ```
    source ../versions/run.ver.wcoss2
    module use ../modulefiles
    module load wflow_wcoss2
 ```
 
-- On `hera` or `orion`:
+- On Hera / Orion:
 ```
    module use ../modulefiles
    module load wflow_[machine]

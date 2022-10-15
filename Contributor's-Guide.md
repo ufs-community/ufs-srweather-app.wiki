@@ -46,7 +46,7 @@ Scientists from multiple labs and organizations have volunteered to review pull 
 |                  | Christina Holt (@christinaholtNOAA)              | Workflow, conda environment support, testing, and code management |
 |                  | Christopher Harrop (@christopherwharrop-noaa)    | Rocoto, code management, and testing |
 |                  | Daniel Abdi (@danielabdi-noaa)                   | Workflow generation, testing RRFS on the cloud, environment modules |
-| NCAR             | Mike Kavulich (@mkavulich)                       | CCPP/physics |
+| NCAR             | Mike Kavulich (@mkavulich)                       | Workflow, CCPP/physics, code management, WE2E testing |
 |                  | Will Mayfield (@willmayfield)                    | Verification/METplus tasks, regional_workflow (esp. on Cheyenne) |
 | NSSL             | Yunheng Wang (@ywangwof)                         | HPC systems, code management and regional workflow especially on Stampede, Jet and NSSL computers |
     

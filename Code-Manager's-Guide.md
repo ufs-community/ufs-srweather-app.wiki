@@ -11,7 +11,7 @@
 * Does the code contribution follow the Code and Configuration Standards laid out in the Contributor's Guide wiki? For example: 
    * Externals point to appropriate hash of authoritative repositories.
    * Platform-specific settings are handled only through configuration and modulefiles, not in code or scripts.
-   * SRW: Components build using the common modules located in the ``modulefiles/srw_common`` file.
+   * SRW: Components build using the common modules located in the ``modulefiles/srw_common.lua`` file.
    * Regional Workflow: All bash scripts must explicitly be ``#!/bin/bash`` scripts (and not login enabled).
 * Does the contribution follow [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards/) for the ``scripts``, ``jobs``, and ``ush`` directories?
 * Does the code break supported capabilities on any supported platforms?

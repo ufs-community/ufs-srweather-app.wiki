@@ -10,7 +10,7 @@ Target platforms (machines) of this wiki page: WCOSS2, Hera, and Orion
 
 2. Check out the stable hash of UFS SRW App:
 ```
-   git checkout a1782a2
+   git checkout 50008ba
 ```
    - This hash will check out the following hashes of the external components that are specified in `Externals.cfg`:
 

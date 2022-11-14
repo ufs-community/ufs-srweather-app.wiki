@@ -16,7 +16,7 @@ This Contributor's Guide consists of several sections:
 
 ### Authoritative branch
 
-The `ufs-srweather-app` repository maintains a main branch for development called `develop`. The HEAD of `develop` reflects the latest development changes. It points to regularly updated hashes for individual sub-components. Pull requests (PRs) will be merged to `develop`. 
+The `ufs-srweather-app` repository maintains a main branch for development called `develop`. The HEAD of `develop` reflects the latest development changes. It points to regularly updated hashes for individual subcomponents. Pull requests (PRs) will be merged to `develop`. 
 
 The `develop` branch is protected by the code management team:
 1. Pull requests for this branch require approval by at least two code reviewers.
@@ -406,4 +406,4 @@ Once a testing label is added to the PR and the tests are run, the results of th
 
 Once on the [Jenkins](https://jenkins-epic.woc.noaa.gov) page specific to the PR check in question, users can view all of the testing output, including "artifacts" from the build. To do this, users must click on the arrow icon in the top right corner of the page. Then, in the lefthand navigation menu, they can click on _S3 Artifacts_ and download any files listed there for in-depth review.
 
-If the Jenkins tests fail, then the developer will need to make the necessary corrections to their PR.  Unfortunately, removing and adding the label back won't kick off the Jenkins test. For re-runs, the job will need to be manually re-run through Jenkins.
+If the Jenkins tests fail, then the developer will need to make the necessary corrections to their PR. Unfortunately, removing and adding the label back will not kick off the Jenkins test. Instead, the job will need to be manually re-run through Jenkins.

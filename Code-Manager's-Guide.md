@@ -1,5 +1,8 @@
 # Guidelines for Code Managers and Reviewers
 
+## Important Note
+**For all reviewers** - only approve a pull request if are fine with the changes as they are.  If changes are desired or required, please don't toggle the Approve option in the review.
+
 ## General
 * Is the developer's branch updated to HEAD of ``develop``?
 * Is the branch appropriately named using a `bugfix/`, `feature/`, or `text/` prefix? (If not, remind user.)

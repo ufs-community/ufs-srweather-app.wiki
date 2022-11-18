@@ -25,7 +25,7 @@ Configurable platforms are platforms where HPC-Stack or spack-stack are not avai
 
 | Platform            | Compilers used          | System Documentation                                                |
 |---------------------|-------------------------|---------------------------------------------------------------------|
-| Stampede2           | Intel-18.0.2            | https://www.tacc.utexas.edu/systems/stampede2                       |
+|           |             |                        |
 
 Special instructions are provided for Stampede2 at the following URL: https://github.com/ywangwof/ufs-srweather-app/wiki/Getting-Started-on-Stampede.
 

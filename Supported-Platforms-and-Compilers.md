@@ -27,8 +27,6 @@ Configurable platforms are platforms where HPC-Stack or spack-stack are not avai
 |---------------------|-------------------------|---------------------------------------------------------------------|
 |           |             |                        |
 
-Special instructions are provided for Stampede2 at the following URL: https://github.com/ywangwof/ufs-srweather-app/wiki/Getting-Started-on-Stampede.
-
 ## Support Level 3:  Limited Test Platforms
 
 On limited-test platforms, the required libraries build and the model builds, but only limited testing has been done with running the model.

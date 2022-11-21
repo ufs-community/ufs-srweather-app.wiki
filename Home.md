@@ -18,16 +18,17 @@ The SRW App User's Guide has the most comprehensive information on the SRW App, 
 | Version | Description |
 | :---    | :--- |
 | [Develop Branch/Latest](https://ufs-srweather-app.readthedocs.io/en/develop) | Documentation for the head of the development branch. This may have gaps and errors. |
-| [Release v2.0.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2/) | Documentation for the most recent release (v2.0.0). |
+| [Release v2.1.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.1.0/) | Documentation for the most recent release (v2.1.0). |
+| [Release v2.0.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2/) | Documentation for the v2.0.0 release. |
 | [Release v1.0.1](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1) | Documentation for the v1.0.1 release. |
 | [Release v1.0.0](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0) | Documentation for the v1.0.0 release. |
 
 Users can also get expert help through the UFS Community Forums.
 
-<a href="https://forums.ufscommunity.org/forum/short-range-weatherconvection-allowing-application"><img width="700" alt="image_2004_srw_support_forum" src="https://user-images.githubusercontent.com/3519281/80047749-830b3a00-84cb-11ea-93f7-0d58d8e397c9.png"></a>
+<a href="https://github.com/ufs-community/ufs-srweather-app/discussions"><img width="700" alt="image_2004_srw_support_forum" src="https://user-images.githubusercontent.com/3519281/80047749-830b3a00-84cb-11ea-93f7-0d58d8e397c9.png"></a>
 
 ## Information for Code Developers and Reviewers
 
-A description of how to contribute, test, and review code for the `ufs-srweather-app` repository can be found [here](https://ufs-srweather-app.readthedocs.io/en/develop/ContributorsGuide.html). (Ctrl-click to open in a new tab or window.)
+A description of how to contribute, test, and review code for the `ufs-srweather-app` repository can be found [here](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide). (Ctrl-click to open in a new tab or window.)
 
 Developers wanting to move development from forks of the old regional_workflow repository can find information [on this page](https://github.com/ufs-community/ufs-srweather-app/wiki/Procedure-for-merging-branches-from-old-regional_workflow-repository-to-ufs-srweather-app#Procedure-for-user-forks).

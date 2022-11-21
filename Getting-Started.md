@@ -25,7 +25,7 @@ Depending on what you are doing, you may need different versions of the Users Gu
 
 Users can also get expert help through a community forum.
 
-<a href="https://forums.ufscommunity.org/forum/short-range-weatherconvection-allowing-application"><img width="700" alt="image_2004_srw_support_forum" src="https://user-images.githubusercontent.com/3519281/80047749-830b3a00-84cb-11ea-93f7-0d58d8e397c9.png"></a>
+<a href="https://github.com/ufs-community/ufs-srweather-app/discussions"><img width="700" alt="image_2004_srw_support_forum" src="https://user-images.githubusercontent.com/3519281/80047749-830b3a00-84cb-11ea-93f7-0d58d8e397c9.png"></a>
 
 ## Information for Code Developers and Reviewers
 

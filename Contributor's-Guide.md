@@ -8,7 +8,6 @@ This Contributor's Guide consists of several sections:
  1. Code and Configuration Standards
     * General
     * SRW App Guidelines
-    * Regional Workflow Guidelines
  1. Testing
 
 ## Background
@@ -54,7 +53,7 @@ Scientists from multiple labs and organizations have volunteered to review pull 
 ## Contribution Process
 ----------------------------
 
-The steps below should be followed in order to make changes to the `develop` branch of the `ufs-srweather-app` or `regional_workflow` repositories. Communication with code managers and the code management team throughout the process is encouraged.
+The steps below should be followed in order to make changes to the `develop` branch of the `ufs-srweather-app` repository. Communication with code managers and the code management team throughout the process is encouraged.
 
 1. **Issue** - Open an issue to document changes. Click [here](https://github.com/ufs-community/ufs-srweather-app/issues/new/choose) to open a new `ufs-srweather-app` issue or see the section on _Opening an Issue_ below for detailed instructions. 
 1. **GitFlow** - Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model) procedures for development. 
@@ -74,9 +73,9 @@ The steps below should be followed in order to make changes to the `develop` bra
 
 ### Opening an Issue
 
-All changes should be associated with a GitHub Issue. If developers are working on a change, they should search the existing issues in the appropriate repository (`ufs-srweather-app` and/or `regional_workflow`). If an issue does not exist for the work they are doing, they should create one prior to opening a new pull request. 
+All changes should be associated with a GitHub Issue. If developers are working on a change, they should search the existing issues in the `ufs-srweather-app` repository. If an issue does not exist for the work they are doing, they should create one prior to opening a new pull request. 
 
-To open an issue, click on "New Issue" within the `ufs-srweather-app` GitHub repository and/or within the `regional_workflow` repository (depending on where the changes will be made). 
+To open an issue, click on "New Issue" within the `ufs-srweather-app` GitHub repository. 
 
 Choose from three options: 
 1. [Bug Report](https://github.com/ufs-community/ufs-srweather-app/issues/new?assignees=&labels=bug&template=bug_report.md&title=): Report specific problems ("bugs") in the code using the following template:
@@ -186,15 +185,7 @@ For all issue reports, indicate whether this is an issue that you plan to work o
 
 All changes to the SRW App `develop` branch should be handled via GitHub’s “Pull Request” (PR) functionality from a branch in the developer’s fork. Developers must follow the template PR instructions below and provide links to the relevant GitHub issue(s). They must also indicate which tests were run on which machines. 
 
-Pull requests will be reviewed and approved by at least two code reviewers, at least one of whom must be a code manager. When a PR has met the contribution and testing requirements and has been approved by two code reviewers, a code manager will merge the PR. 
-
-
-**Note:**
-
- * If a developer wants to make use of automated testing, any `ufs-srweather-app` + `regional_workflow` dependencies must be opened in PRs from dependent branches of forks belonging to the same user.
- * The `Externals.cfg` file should point to any dependent branches in `regional_workflow` (and other components, if necessary) while those branches are under review. Once the corresponding `regional_workflow` PR has been merged, the developer should update the references in their `Externals.cfg` file to reflect the appropriate hashes in the authoritative repositories. 
- * Developers should mention in their `ufs-srweather-app` PR description that they are temporarily pointing to a branch/hash in their fork of `regional_workflow` and that it will be updated once the corresponding `regional_workflow` PR is merged.
-
+Pull requests will be reviewed and approved by at least two code reviewers, at least one of whom must be a code manager. When a PR has met the contribution and testing requirements and has been approved by two code reviewers, a code manager will merge the PR.
 
 #### PR Template
 
@@ -246,8 +237,7 @@ Here is the template that is provided when developers click "Create pull request
     - [ ] comprehensive tests (specify *which* if a subset was used)
 
     ## DEPENDENCIES:
-    <!-- Add any links to external PRs (e.g. regional_workflow and/or UFS PRs). For example:
-    - ufs-community/regional_workflow/pull/<pr_number>
+    <!-- Add any links to external PRs (e.g. UFS PRs). For example:
     - ufs-community/UFS_UTILS/pull/<pr_number>
     - ufs-community/ufs-weather-model/pull/<pr_number> -->
 
@@ -335,7 +325,7 @@ All of the above examples concisely describe the changes contained in the pull r
 * For changes to the `scripts`, `ush`, or `jobs` directories, developers should follow the [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards) for what is incorporated into each layer. 
 * Developers should ensure that their contributions work with the most recent version of the `ufs-srweather-app`, including all the specific up-to-date hashes of each subcomponent.
 * Modifications should not break any existing supported capabilities on any supported platforms.
-* Update the `.rst` documentation files where appropriate as part of the PR. The documentation files reside in `ufs-srweather-app`, so changes to `regional_workflow` that require documentation need a corresponding PR to `ufs-srweather-app`. If necessary, contributors may update the documentation in a subsequent PR. In these cases, the contributor should open an issue reflecting the need for documentation and include the issue number and explanation in the Documentation section of their initial PR. 
+* Update the `.rst` documentation files where appropriate as part of the PR. If necessary, contributors may update the documentation in a subsequent PR. In these cases, the contributor should open an issue reflecting the need for documentation and include the issue number and explanation in the Documentation section of their initial PR. 
 
 ### SRW Application Guidelines
 
@@ -343,7 +333,7 @@ Externals.cfg
  * All externals live in a single ``Externals.cfg`` file.
  * Only a single hash will be maintained for any given external code base. All externals should point to this static hash (not to the top of a branch). 
  * All new entries in `Externals.cfg` must point only to authoritative repositories. In other words, entries must point to either a [UFS Community GitHub organization](https://github.com/ufs-community) repository or another NOAA project organization repository. 
-   * Temporary exceptions are made for a PR into the `develop` branch of `ufs-srweather-app` that is dependent on another PR (e.g., a `regional_workflow` PR from the same contributor). When the component PR is merged, the contributor must update the corresponding `ufs-srweather-app` PR with the hash of the component's authoritative repository.
+   * Temporary exceptions are made for a PR into the `develop` branch of `ufs-srweather-app` that is dependent on another PR (e.g., a `ufs-weather-model` PR from the same contributor). When the component PR is merged, the contributor must update the corresponding `ufs-srweather-app` PR with the hash of the component's authoritative repository.
     
 Build system
  * Each component must build with CMake
@@ -354,13 +344,9 @@ Build system
 Modulefiles
  * Each component must build using the common modules located in the ``modulefiles/srw_common`` file.
 
-### Regional Workflow Guidelines
-
-If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather-app` should be opened to update the `regional_workflow` hash.
-
 **General Coding Standards:** 
 
- * The ``regional_workflow`` repository must not contain source code for compiled programs. Only scripts and configuration files should reside in this repository. 
+ * The ``ufs-srweather-app`` repository must not contain source code for compiled programs. Only scripts and configuration files should reside in this repository. 
  * All bash scripts must explicitly be `#!/bin/bash` scripts. They should *not* be login-enabled (i.e., scripts should *not* use the `-l` flag).
  * MacOS does not have all Linux utilities by default. Developers should ensure that they do not break any MacOS capabilities with their contribution.
  * All code must be indented appropriately and conform to the style of existing scripts (e.g., local variables should be lowercase, global variables should be uppercase).
@@ -379,7 +365,7 @@ If changes are made to `regional_workflow`, a corresponding PR to `ufs-srweather
 
 **Management of Template Files:** If a new configurable option is required in an existing template, it must be handled similarly to its counterparts in the scripts that fill in the template. For example, if a new type of namelist is introduced for a new application component, it should make use of the existing `jinja` framework for populating namelist settings.
 
-**Namelist Management:** Namelists in `ufs-srweather-app` and `regional_workflow` are generated using a Python tool and managed by setting YAML configuration parameters. This allows for the management of multiple configuration settings with maximum flexibility and minimum duplication of information. 
+**Namelist Management:** Namelists in `ufs-srweather-app` are generated using a Python tool and managed by setting YAML configuration parameters. This allows for the management of multiple configuration settings with maximum flexibility and minimum duplication of information. 
 
 
 ## Testing

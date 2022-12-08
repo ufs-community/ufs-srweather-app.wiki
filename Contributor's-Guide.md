@@ -183,7 +183,9 @@ For all issue reports, indicate whether this is an issue that you plan to work o
 
 ### Making a Pull Request
 
-All changes to the SRW App `develop` branch should be handled via GitHub’s “Pull Request” (PR) functionality from a branch in the developer’s fork. Developers must follow the template PR instructions below and provide links to the relevant GitHub issue(s). They must also indicate which tests were run on which machines. 
+All changes to the SRW App `develop` branch should be handled via GitHub’s “Pull Request” (PR) functionality from a branch in the developer’s fork. Developers must follow the template PR instructions below and provide links to the relevant GitHub issue(s). They must also indicate which tests were run on which machines. The bare minimum testing required before opening a PR is to run the fundamental ([tests/WE2E/machine_suites/fundamental](https://github.com/ufs-community/ufs-srweather-app/blob/develop/tests/WE2E/machine_suites/fundamental)) tests on at least one supported machine (additional testing from the comprehensive suite might be required, depending on the nature of the change). To manually run the fundamental tests, please use the following command in the `tests/WE2E` directory:
+
+`./run_WE2E_tests.sh tests_file="machine_suites/fundamental" machine="your_machine" account="your_account"`, where your_machine is the Tier-1 machine you are running the tests on and your_account is the account you charge your computational resources to.
 
 Pull requests will be reviewed and approved by at least two code reviewers, at least one of whom must be a code manager. When a PR has met the contribution and testing requirements and has been approved by two code reviewers, a code manager will merge the PR.
 

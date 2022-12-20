@@ -38,7 +38,7 @@ Scientists from multiple labs and organizations have volunteered to review pull 
 |                  | Natalie Perlin (@natalie-perlin)                 | Generic Linux/Mac installations, hpc-stack/spack-stack |
 |                  | Gillian Petro (@gspetro-NOAA)                    | Documentation |
 |                  | Edward Snyder (@EdwardSnyder-NOAA)               | WE2E testing, input data |
-| GLERL            | David Wright (@dmwright526)                      | FVCOM Integration, Output Visualization, Preprocessing Tasks |
+| GLERL            | David Wright (@dmwright526)                      | FVCOM integration, output visualization, preprocessing tasks |
 | GSL              | Jeff Beck (@JeffBeck-NOAA)                       | SRW App configuration/workflow, code management, meteorological evaluation |
 |                  | Gerard Ketefian (@gsketefian)                    | Workflow scripts, jinja templates, and verification tasks |
 |                  | Linlin Pan (@panll)                              | Workflow, CCPP/physics, and verification |
@@ -46,8 +46,8 @@ Scientists from multiple labs and organizations have volunteered to review pull 
 |                  | Christopher Harrop (@christopherwharrop-noaa)    | Rocoto, code management, and testing |
 |                  | Daniel Abdi (@danielabdi-noaa)                   | Workflow generation, testing RRFS on the cloud, environment modules |
 | NCAR             | Mike Kavulich (@mkavulich)                       | Workflow, CCPP/physics, code management, WE2E testing |
-|                  | Will Mayfield (@willmayfield)                    | Verification/METplus tasks, regional_workflow (esp. on Cheyenne) |
-| NSSL             | Yunheng Wang (@ywangwof)                         | HPC systems, code management and regional workflow especially on Stampede, Jet and NSSL computers |
+|                  | Will Mayfield (@willmayfield)                    | Verification/METplus tasks, regional workflow (esp. on Cheyenne) |
+| NSSL             | Yunheng Wang (@ywangwof)                         | HPC systems, code management, and regional workflow (especially on Stampede, Jet and NSSL computers) |
     
 
 ## Contribution Process
@@ -63,7 +63,7 @@ The steps below should be followed in order to make changes to the `develop` bra
    * **feature/[name]:** Adds a new feature to the code or improves an existing portion of the code
    * **text/[name]:** Changes elements of the repository that do not impact program output or log files (e.g., changes to README, documentation, comments, changing quoted Registry elements, white space alignment). Any change that does not impact the compiled code in any way should fall under this category.
          
-1. **Development** - Perform and test changes in the branch (not on `develop`!). Document work in the issue and mention the issue number in commit messages to link your work to the issue (e.g., ``commit -m "Issue #23 - <commit message>"``). Test code modifications on as many platforms as possible, and request help with further testing from the code management team when unable to test on all Level 1 platforms. Document changes to the workflow and capabilities in the ``.rst`` files so that the SRW App documentation stays up-to-date. 
+1. **Development** - Perform and test changes in the feature branch (not on `develop`!). Document work in the issue and mention the issue number in commit messages to link your work to the issue (e.g., ``commit -m "Issue #23 - <commit message>"``). Test code modifications on as many platforms as possible, and request help with further testing from the code management team when unable to test on all Level 1 platforms. Document changes to the workflow and capabilities in the ``.rst`` files so that the SRW App documentation stays up-to-date. 
 1. **Pull request** - When ready to merge changes back to the ``develop`` branch, the code developer should initiate a pull request (PR) of the feature branch into the ``develop`` branch. Read [here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) about pull requests in GitHub. When a PR is initiated, the PR Template autofills. Developers should use the template to provide information about the PR in the proper fields. See the guidelines in the _Making a Pull Request_ section for more details on making a good pull request. Developers should also tag all relevant reviewers from the code management team on the PR.
 1. **Merge** - When review and testing are complete, a code manager will merge the PR into `develop`. PRs that are not ready for merging should have a "Work in Progress" label on them. Users who lack the permissions required to add the label can request in their PR that a code manager do so.
 1. **Cleanup** - After the PR is merged, the code developer should delete the branch on their fork and close the issue.
@@ -185,7 +185,7 @@ For all issue reports, indicate whether this is an issue that you plan to work o
 
 All changes to the SRW App `develop` branch should be handled via GitHub’s “Pull Request” (PR) functionality from a branch in the developer’s fork. Developers must follow the template PR instructions below and provide links to the relevant GitHub issue(s). They must also indicate which tests were run on which machines. The bare minimum testing required before opening a PR is to run the fundamental ([tests/WE2E/machine_suites/fundamental](https://github.com/ufs-community/ufs-srweather-app/blob/develop/tests/WE2E/machine_suites/fundamental)) tests on at least one supported machine (additional testing from the comprehensive suite might be required, depending on the nature of the change). To manually run the fundamental tests, please use the following command in the `tests/WE2E` directory:
 
-`./run_WE2E_tests.sh tests_file="machine_suites/fundamental" machine="your_machine" account="your_account"`, where your_machine is the Tier-1 machine you are running the tests on and your_account is the account you charge your computational resources to.
+`./run_WE2E_tests.sh tests_file="machine_suites/fundamental" machine="your_machine" account="your_account"`, where `your_machine` is the Tier-1 machine you are running the tests on, and `your_account` is the account you charge your computational resources to.
 
 Pull requests will be reviewed and approved by at least two code reviewers, at least one of whom must be a code manager. When a PR has met the contribution and testing requirements and has been approved by two code reviewers, a code manager will merge the PR.
 
@@ -305,7 +305,7 @@ All of the above examples concisely describe the changes contained in the pull r
 
 **DESCRIPTION OF CHANGES:** The first line of the description should be a single-line "purpose" for this change. Note the type of change (i.e., bug fix, feature/enhancement, text-only). Summarize the problem, proposed solution, and required changes. If this is an enhancement or new feature, describe why the change is important.
 
-**DOCUMENTATION:** Developers should include documentation on new capabilities and enhancements by updating the appropriate `.rst` documentation files in their fork prior to the PR. These documentation updates should be noted in the "Documentation" section of the PR message. If necessary, contributors may submit the `.rst` documentation in a subsequent PR. In these cases, the developers should include any existing documentation in the "Documentation" section of the initial PR message or as a file attachment to the PR. Then, the contributor should open an issue reflecting the need for official `.rst` documentation updates and include the issue number and explanation in the "Documentation" section of the initial PR template.
+**DOCUMENTATION:** Developers should include documentation on new capabilities and enhancements by updating the appropriate `.rst` documentation files in their fork prior to opening the PR. These documentation updates should be noted in the "Documentation" section of the PR message. If necessary, contributors may submit the `.rst` documentation in a subsequent PR. In these cases, the developers should include any existing documentation in the "Documentation" section of the initial PR message or as a file attachment to the PR. Then, the contributor should open an issue reflecting the need for official `.rst` documentation updates and include the issue number and explanation in the "Documentation" section of the initial PR template.
  
 
 #### Tips, Best Practices, and Protocols to Follow When Issuing a PR
@@ -363,7 +363,7 @@ Modulefiles
 
 **Modulefiles:** All official platforms should have a modulefile that can be sourced to provide the appropriate python packages and other settings for the platform. 
 
-**Management of the Configuration File:** New configurable options must be consistent with existing configurable options and be documented in `ufs-srweather-app/docs/UsersGuide/source/ConfigWorkflow.rst`. Add necessary checks on acceptable options where applicable. Add appropriate default values in `config_defaults.sh`.
+**Management of the Configuration File:** New configurable options must be consistent with existing configurable options and be documented in `ufs-srweather-app/docs/UsersGuide/source/ConfigWorkflow.rst`. Add necessary checks on acceptable options where applicable. Add appropriate default values in `config_defaults.yaml`.
 
 **Management of Template Files:** If a new configurable option is required in an existing template, it must be handled similarly to its counterparts in the scripts that fill in the template. For example, if a new type of namelist is introduced for a new application component, it should make use of the existing `jinja` framework for populating namelist settings.
 
@@ -372,7 +372,7 @@ Modulefiles
 
 ## Testing
 
-The `ufs-srweather-app` repository uses the established workflow end-to-end (WE2E) testing framework (see the User's Guide chapter on [WE2E tests](https://ufs-srweather-app.readthedocs.io/en/develop/WE2Etests.html)) to implement two tiers of testing: fundamental and comprehensive. **Fundamental testing** consists of a lightweight set of tests that can be automated and run regularly on each [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platform. These tests verify that there are no major, obvious faults in the underlying code when running common combinations of grids, input data, and physics suites. **Comprehensive testing** includes the entire set of WE2E tests and covers a broader range of capabilities, configurations, and components. Eventually, new tests will be added, including regression tests and unit tests. 
+The `ufs-srweather-app` repository uses the established workflow end-to-end (WE2E) testing framework (see the User's Guide chapter on [WE2E tests](https://ufs-srweather-app.readthedocs.io/en/develop/WE2Etests.html)) to implement two tiers of testing: fundamental and comprehensive. **Fundamental testing** consists of a lightweight set of tests that can be automated and run regularly on each [Level 1](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) platform. These tests verify that there are no major, obvious faults in the underlying code when running common combinations of grids, input data, and physics suites. **Comprehensive testing** includes the entire set of WE2E tests and covers a broader range of capabilities, configurations, and components. Eventually, new categories of tests will be added, including regression tests and unit tests. 
 
 Before opening a PR, a minimum set of tests should be run: 
  * Developers must run the fundamental test suite manually on at least one supported platform and report on the outcome in the PR template.

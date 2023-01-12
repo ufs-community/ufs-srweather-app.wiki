@@ -43,13 +43,13 @@ This means that `cron` will submit the launch script every 3 minutes. Note that 
    module load wflow_wcoss2
 ```
 
-- On Hera / Orion:
+- On Hera:
 ```
    module use ../modulefiles
    module load wflow_[machine]
    conda activate regional_workflow
 ```
-where `[machine]` is `hera` or `orion`.
+where `[machine]` is `hera`.
 
 5. Generate the workflow:
 ```

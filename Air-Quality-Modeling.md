@@ -13,7 +13,7 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
 ```
    ./devbuild.sh -p=[machine] -a=ATMAQ
 ```
-where `[machine]` is `hera`, `wcoss2`, or `orion`.
+where `[machine]` is `hera`, or `wcoss2`.
 
 - To install the `canopy` version of the ufs-weather-model:
 ```

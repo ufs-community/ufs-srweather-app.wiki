@@ -9,7 +9,12 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
    cd ufs-srweather-app
 ```
 
-2. Build Online-CMAQ:
+2. Check out the external components:
+```
+./manage_externals/checkout_externals
+```
+
+3. Build Online-CMAQ:
 ```
    ./devbuild.sh -p=[machine] -a=ATMAQ
 ```
@@ -20,7 +25,7 @@ where `[machine]` is `hera`, or `wcoss2`.
    ./devbuild.sh -p=[machine] -a=ATMAQ --canopy
 ```
 
-3. Set up the user-specific configuration:
+4. Set up the user-specific configuration:
 ```
    cd ush
    cp [sample script] config.yaml
@@ -35,7 +40,7 @@ workflow:
 ```
 This means that `cron` will submit the launch script every 3 minutes. Note that you should create your crontab with "crontab -e" first if this is your first time to use `cron`.
 
-4. Load the python environment for the workflow:
+5. Load the python environment for the workflow:
 - On WCOSS2:
 ```
    source ../versions/run.ver.wcoss2
@@ -51,12 +56,12 @@ This means that `cron` will submit the launch script every 3 minutes. Note that 
 ```
 where `[machine]` is `hera`.
 
-5. Generate the workflow:
+6. Generate the workflow:
 ```
    python3 generate_FV3LAM_wflow.py
 ```
 
-6. Run the workflow only if `USE_CRON_TO_RELAUNCH: true` was not set in `config.yaml`(see Step 3 for the automatic resubmission by cron):
+7. Run the workflow only if `USE_CRON_TO_RELAUNCH: true` was not set in `config.yaml`(see Step 4 for the automatic resubmission by cron):
 ```
    cd [EXPT_BASEDIR]/[EXPT_SUBDIR]
    ./launch_FV3LAM_wflow.sh

@@ -9,7 +9,7 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
    cd ufs-srweather-app
 ```
 
-2. Check out the specific hash of UFS SRW App if you want:
+2. Check out the specific hash of Online-CMAQ if you want:
 ```
    git checkout 0a10c84
 ```

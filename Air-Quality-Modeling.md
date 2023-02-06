@@ -16,12 +16,12 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
 
 - This will check out the following hashes of the external components that are specified in `Externals.cfg` (as of 02/06/2023):
 
-        | Component   |  Hash        |
-        | ----------- | ------------ |
-        | UFS_UTILS | ca9bed8 |
-        | ufs-weather-model | e051e0e |
-        | NEXUS | 3842818 |
-        | AQM-utils | 5ee63d2 |
+| Component   |  Hash        |
+| ----------- | ------------ |
+| UFS_UTILS | ca9bed8 |
+| ufs-weather-model | e051e0e |
+| NEXUS | 3842818 |
+| AQM-utils | 5ee63d2 |
 
 
 3. Build Online-CMAQ:

@@ -23,6 +23,7 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
 | NEXUS | 3842818 |
 | AQM-utils | 5ee63d2 |
 
+- Replace the above hashes if you want to check out different ones. 
 
 3. Check out the external components:
 ```

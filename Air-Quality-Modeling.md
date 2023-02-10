@@ -9,12 +9,12 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
    cd ufs-srweather-app
 ```
 
-2. Check out the specific hash of Online-CMAQ if you want:
+2. Check the hashes of the external components in `ufs-srweather-app/Externals.cfg`:
 ```
-   git checkout 8764a47
+   vim Externals.cfg
 ```
 
-- This will check out the following hashes of the external components that are specified in `Externals.cfg` (as of 02/06/2023):
+- As can be seen in the file, this will check out the following hashes of the external components that are specified in `Externals.cfg` (as of 02/10/2023):
 
 | Component   |  Hash        |
 | ----------- | ------------ |
@@ -24,6 +24,13 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
 | AQM-utils | 5ee63d2 |
 
 - Replace the above hashes if you want to check out different ones. 
+- If you want to use another branch for development, you can comment out the `hash` line and uncomment the `branch` line with a new `repo_url` address. For example:
+```
+repo_url = https://github.com/chan-hoo/ufs-weather-model
+branch = feature/for_example
+#hash = e051e0e
+```
+
 
 3. Check out the external components:
 ```

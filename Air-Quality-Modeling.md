@@ -11,7 +11,7 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
 
 2. Check out the specific hash of Online-CMAQ if you want:
 ```
-   git checkout 0a10c84
+   git checkout 8764a47
 ```
 
 - This will check out the following hashes of the external components that are specified in `Externals.cfg` (as of 02/06/2023):

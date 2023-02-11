@@ -50,7 +50,7 @@ where `[machine]` is `hera`, or `wcoss2`.
    cd ush
    cp [sample script] config.yaml
 ```
-Sample scripts can be found in `ush/sample_config/`. 
+Sample scripts can be found in `ush/sample_config_AQM/`. 
 
 > Set the following parameters in `config.yaml` for the automatic initial-submission and re-submission by `cron`:
 ```

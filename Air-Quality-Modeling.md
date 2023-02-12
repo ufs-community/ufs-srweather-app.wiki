@@ -48,9 +48,9 @@ where `[machine]` is `hera`, or `wcoss2`.
 5. Set up the user-specific configuration:
 ```
    cd ush
-   cp [sample script] config.yaml
+   cp config.aqm.community.yaml config.yaml
 ```
-Sample scripts can be found in `ush/sample_config_AQM/`. 
+Note that additional sample scripts can be found in [chan-hoo's github repo for online-cmaq](https://github.com/chan-hoo/online-cmaq_sample_config). 
 
 > Set the following parameters in `config.yaml` for the automatic initial-submission and re-submission by `cron`:
 ```

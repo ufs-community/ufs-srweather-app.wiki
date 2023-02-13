@@ -48,7 +48,7 @@ where `[machine]` is `hera`, or `wcoss2`.
 5. Set up the user-specific configuration:
 ```
    cd ush
-   cp config.aqm.community.yaml config.yaml
+   cp config.aqm.community.yaml (or config.aqm.nco.realtime.yaml) config.yaml
 ```
 Note that additional sample scripts can be found in [chan-hoo's github repo for online-cmaq](https://github.com/chan-hoo/online-cmaq_sample_config). 
 

@@ -18,7 +18,7 @@ Note that the latest hash of the `develop` branch might not be tested with the s
    vim Externals.cfg
 ```
 
-- As can be seen in the file, this will check out the following hashes of the external components that are specified in `Externals.cfg` (as of 02/10/2023):
+- As can be seen in the file, this will check out the following hashes of the external components that are specified in `Externals.cfg` (as of 02/15/2023):
 
 | Component   |  Hash        |
 | ----------- | ------------ |

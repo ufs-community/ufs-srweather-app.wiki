@@ -24,7 +24,6 @@ Note that the latest hash of the `develop` branch might not be tested with the s
 | ----------- | ------------ |
 | UFS_UTILS | ca9bed8 |
 | ufs-weather-model | e051e0e |
-| UPP | 2b2c84a |
 | NEXUS | 3842818 |
 | AQM-utils | 5ee63d2 |
 

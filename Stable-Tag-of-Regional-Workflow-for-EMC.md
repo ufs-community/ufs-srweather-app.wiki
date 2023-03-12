@@ -10,15 +10,15 @@ Target platforms (machines) of this wiki page: WCOSS2, Hera, and Orion
 
 2. Check out the stable hash of UFS SRW App:
 ```
-   git checkout bea3633
+   git checkout ff6f103
 ```
    - This hash will check out the following hashes of the external components that are specified in `Externals.cfg`:
 
         | Component   |  Hash        |
         | ----------- | ------------ |
         | UFS_UTILS | ca9bed8 |
-        | ufs-weather-model | 84b28ec |
-        | UPP | a644aaa |
+        | ufs-weather-model | e051e0e |
+        | UPP | 2b2c84a |
 
 
 3. Check out the external components:

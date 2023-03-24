@@ -392,3 +392,14 @@ The following automated testing labels are available (or will be soon) for the S
    * _Coming Soon:_ `run_we2e_comprehensive_tests`
 
 Due to a security issue on Jenkins, where all Jenkins usernames are exposed, the ability to access Jenkins logs to the public has been disabled. Once the Jenkins tests have completed, a member of the EPIC team (who has login credentials to Jenkins) will need to provide the logs for those tests that have failed. If the Jenkins tests fail, then the developer will need to make the necessary corrections to their PR. Unfortunately, removing and adding the label back will not kick off the Jenkins test. Instead, the job will need to be manually re-run through Jenkins (by a member of the EPIC team).
+
+While the output from the Jenkins page itself isn't available for external view, users can still access the directories that the Jenkins tests are run on the various machines so that they can view the tests, monitor progress, and investigate failures.  The location of the experiment directories on the various machines are as follows:
+
+| **Tier-1 Platform** | **Location of Jenkins experiment directories**                                       |
+|---------------------|--------------------------------------------------------------------------------------|
+|Gaea                 |/lustre/f2/dev/wpo/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#         |
+|Jet                  |/mnt/lfs4/HFIP/hfv3gfs/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#     |
+|Orion                |/work/noaa/epic-ps/role-epic-ps/jenkins/workspace/fs-srweather-app_pipeline_PR-#      |
+|Cheyenne Intel       |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2          |
+|Cheyenne GNU         |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#             |
+* where # is the PR number

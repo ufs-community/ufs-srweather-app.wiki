@@ -26,6 +26,8 @@
    * Which platform(s) did the user test on?/Which platforms still require testing?
    * Did the user run the fundamental test suite? (Code manager discretion: in minor PRs, running a subset of tests may be acceptable.) 
    * Which (if any) comprehensive tests were run? (Code manager discretion whether to require some/all comprehensive tests.)
+* Following the approval of a code manager, please ensure that the Jenkins automated test label, `run_we2e_fundamental_tests`, has been added to the PR.  All Jenkins tests must pass before merging changes to develop.
+* If the Jenkins tests need to be aborted due to failures, please reach out to **Kris Booker**, **Bruce Kropp**, or **Mark Potts** to assist.  Also, Jenkins tests can only be resubmitted through the Jenkins API (removing and adding the label won't resubmit the Jenkins tests).  Please reach out to them to resubmit Jenkins tests for a previously failed and updated PR.
 
 ## Documentation
 * Did the user update the ``.rst`` documentation files with information related to their PR?
@@ -35,3 +37,4 @@
 * Is at least one of the code reviewers a code manager? (If not, request that a code manager review the PR before merging.)
 * If code has changed since the PR was opened, ensure that appropriate tests were re-run.
 * Did the code owner conducting the merge check with the PR author to ensure that it is ready for merging (e.g., no last-minute minor fixes coming in)? 
+* Are there any unresolved conversations in the PR?  Please reach out to reviewers who left comments to ensure that they are happy with the changes before merging.

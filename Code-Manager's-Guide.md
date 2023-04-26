@@ -26,7 +26,7 @@
    * Which platform(s) did the user test on?/Which platforms still require testing?
    * Did the user run the fundamental test suite? (Code manager discretion: in minor PRs, running a subset of tests may be acceptable.) 
    * Which (if any) comprehensive tests were run? (Code manager discretion whether to require some/all comprehensive tests.)
-* Following the approval of a code manager, please ensure that the Jenkins automated test label, `run_we2e_fundamental_tests`, has been added to the PR.  All Jenkins tests must pass before merging changes to develop.
+* Following the approval of a code manager, please ensure that the Jenkins automated test label, `run_we2e_coverage_tests`, has been added to the PR.  All Jenkins tests must pass before merging changes to develop.
 * If the Jenkins tests need to be aborted due to failures, please reach out to **Kris Booker**, **Bruce Kropp**, or **Mark Potts** to assist.  Also, Jenkins tests can only be resubmitted through the Jenkins API (removing and adding the label won't resubmit the Jenkins tests).  Please reach out to them to resubmit Jenkins tests for a previously failed and updated PR.
 
 ## Documentation

@@ -14,7 +14,7 @@
  * [Contributor's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide)
  * [Code Reviewer's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide)
 
-### [Air Quality Modeling (Online-CMAQ)](https://github.com/ufs-community/ufs-srweather-app/wiki/Air-Quality-Modeling)
+### [Air Quality Modeling (SRW-AQM)](https://github.com/ufs-community/ufs-srweather-app/wiki/Air-Quality-Modeling)
 
 ### [[Graduate Student Test|https://ufscommunity.org/science/gst/]]
 

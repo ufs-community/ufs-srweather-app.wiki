@@ -2,7 +2,7 @@ The standard SRW App distribution uses the uncoupled version of the UFS Weather 
 
 The AQM is a UFS Application that dynamically couples the Community Multiscale Air Quality (CMAQ) model with the UFS Weather Model through the NUOPC Layer to simulate temporal and spatial variations of atmospheric compositions (e.g., ozone and aerosol compositions). The CMAQ, treated as a column chemistry model, updates concentrations of chemical species (e.g., ozone and aerosol compositions) at each integration time step. The transport terms (e.g., advection and diffusion) of all chemical species are handled by the UFS Weather Model as tracers. 
 
-### Quick Start Guide (Online-CMAQ)
+### Quick Start Guide (UFS-AQM)
 1. Clone the "**develop**" branch of the authoritative repository: 
 ```
    git clone -b develop https://github.com/ufs-community/ufs-srweather-app

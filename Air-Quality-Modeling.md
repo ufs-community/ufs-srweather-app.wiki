@@ -8,7 +8,7 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
    git clone -b develop https://github.com/ufs-community/ufs-srweather-app
    cd ufs-srweather-app
 ```
-Note that the latest hash of the `develop` branch might not be tested with the sample scripts of `Online-CMAQ`. Therefore, if you want to check out the stable (verified) version for `Online-CMAQ`, you can check out the following hash:
+Note that the latest hash of the `develop` branch might not be tested with the sample scripts of `SRW-AQM`. Therefore, if you want to check out the stable (verified) version for `SRW-AQM`, you can check out the following hash:
 ```
    git checkout ab11918
 ```

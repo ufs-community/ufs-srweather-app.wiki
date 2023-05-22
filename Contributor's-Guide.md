@@ -402,5 +402,6 @@ While the output from the Jenkins page itself isn't available for external view,
 |Orion                |/work/noaa/epic-ps/role-epic-ps/jenkins/workspace/fs-srweather-app_pipeline_PR-#      |
 |Cheyenne Intel       |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2          |
 |Cheyenne GNU         |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#             |
-|Hera                 |/scratch1/NCEPDEV/stmp2/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#    |
+|Hera Intel           |/scratch1/NCEPDEV/stmp2/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2 |
+|Hera GNU             |/scratch1/NCEPDEV/stmp2/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#    |
 * where # is the PR number

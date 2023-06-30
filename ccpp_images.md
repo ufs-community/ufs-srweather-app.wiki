@@ -1,5 +1,0 @@
-![sncov_rrfs_ruc](https://github.com/ufs-community/ufs-srweather-app/assets/12705538/118ccbf4-52f5-47de-acc8-01497237d2e2)
-![ruc_ranking](https://github.com/ufs-community/ufs-srweather-app/assets/12705538/9f9f16b4-6fd2-4d0f-8d55-6028f2be5ab6)
-![diff_td2m_lake_rrfs](https://github.com/ufs-community/ufs-srweather-app/assets/12705538/cf470c8d-ed74-4318-9fbf-7fe3df71a5a7)
-![diff_t2m_lake_rrfs](https://github.com/ufs-community/ufs-srweather-app/assets/12705538/30bbca32-82ee-43ff-bb29-ba99841c2f85)
-![Lake_depths_RRFS3km](https://github.com/ufs-community/ufs-srweather-app/assets/12705538/dad1e3d1-86e3-4fb0-b216-eda625a617b0)

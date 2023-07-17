@@ -16,8 +16,9 @@ Pre-configured platforms are platforms where all of the required software librar
 | Hera                | Intel 18.0.5.274  | /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
 | Jet (k-jet)         | Intel 18.0.5.274  | /lfs4/HFIP/hfv3gfs/nwprod/hpc-stack/libs/modulefiles/stack | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
 | Orion               | Intel 18.0.5  | /apps/contrib/NCEP/libs/hpc-stack/modulefiles/stack        | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       
-| Gaea        | Intel-18.0.6.288 |  /lustre/f2/pdata/ncep_shared/hpc-stack/modulefiles/stack    | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
+| Gaea (c3/c4/c5) | Intel-18.0.6.288 |  /lustre/f2/pdata/ncep_shared/hpc-stack/modulefiles/stack    | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
 | NOAA Cloud  | Intel-oneapi   |  /contrib/spack/apps/ufs-srw-public-v2/modulefiles/Core    | https://clouddocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page     |
+Hercules (coming soon!) | Intel 18.0.5 | /work/noaa/epic-ps/role-epic-ps/spack-stack/spack-stack-1.4.0-hercules/envs/unified-env-v2 | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page |
 
 ## Support Level 2:  Configurable Platforms
 

@@ -395,13 +395,13 @@ Due to a security issue on Jenkins, where all Jenkins usernames are exposed, the
 
 While the output from the Jenkins page itself isn't available for external view, users can still access the directories that the Jenkins tests are run on the various machines so that they can view the tests, monitor progress, and investigate failures.  The location of the experiment directories on the various machines are as follows:
 
-| **Tier-1 Platform** | **Location of Jenkins experiment directories**                                       |
-|---------------------|--------------------------------------------------------------------------------------|
-|Gaea                 |/lustre/f2/dev/wpo/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#         |
-|Jet                  |/mnt/lfs4/HFIP/hfv3gfs/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#     |
-|Orion                |/work/noaa/epic-ps/role-epic-ps/jenkins/workspace/fs-srweather-app_pipeline_PR-#      |
-|Cheyenne Intel       |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2          |
-|Cheyenne GNU         |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#             |
-|Hera Intel           |/scratch1/NCEPDEV/stmp2/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2 |
-|Hera GNU             |/scratch1/NCEPDEV/stmp2/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#    |
+| **Tier-1 Platform** | **Location of Jenkins experiment directories**                                              |
+|---------------------|---------------------------------------------------------------------------------------------|
+|Gaea                 |/lustre/f2/dev/wpo/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#                |
+|Jet                  |/mnt/lfs1/NAGAPE/epic/Kristopher.Booker/jenkins/workspace/fs-srweather-app_pipeline_PR-#     |
+|Orion                |/work/noaa/epic-ps/role-epic-ps/jenkins/workspace/fs-srweather-app_pipeline_PR-#             |
+|Cheyenne Intel       |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2                 |
+|Cheyenne GNU         |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#                    |
+|Hera Intel           |/scratch1/NCEPDEV/stmp2/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2        |
+|Hera GNU             |/scratch1/NCEPDEV/stmp2/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#           |
 * where # is the PR number

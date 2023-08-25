@@ -26,8 +26,14 @@
    * Which platform(s) did the user test on?/Which platforms still require testing?
    * Did the user run the fundamental test suite? (Code manager discretion: in minor PRs, running a subset of tests may be acceptable.) 
    * Which (if any) comprehensive tests were run? (Code manager discretion whether to require some/all comprehensive tests.)
-* Following the approval of a code manager, please ensure that the Jenkins automated test label, `run_we2e_coverage_tests`, has been added to the PR.  All Jenkins tests must pass before merging changes to develop.
+
+## Testing requirements before merging a PR into develop
+* Following two approvals, please ensure that the Jenkins automated test label, `run_we2e_coverage_tests`, has been added to the PR.  Please note that the Jet tests will likely fail due to HPSS access.  The Jet coverage WE2E tests will need to be run manually.
 * If the Jenkins tests need to be aborted due to failures, please reach out to **Kris Booker**, **Bruce Kropp**, or **Mark Potts** to assist.  Also, Jenkins tests can only be resubmitted through the Jenkins API (removing and adding the label won't resubmit the Jenkins tests).  Please reach out to them to resubmit Jenkins tests for a previously failed and updated PR.
+* The following tests will need to be manually run before merging:
+  * Jet WE2E coverage tests
+  * The MET_ensemble_verification_only_vx_time_lag WE2E test will need to be run manually on Hera GNU
+  * The custom_ESGgrid_Great_Lakes_snow_8km WE2E test will need to be run manually on Jet
 
 ## Documentation
 * Did the user update the ``.rst`` documentation files with information related to their PR?

@@ -45,6 +45,6 @@ Developers wanting to move development from forks of the old regional_workflow r
 |\|── sorc                |      |     |
 |      └── AQM-utils|           [https://github.com/NOAA-EMC/AQM-utils](https://github.com/NOAA-EMC/AQM-utils)|694a139ac1925cd76a8bb343acb3552b06ffa062|
 |      └── arl_nexus|           [https://github.com/noaa-oar-arl/NEXUS](https://github.com/noaa-oar-arl/NEXUS)|6a7a99403edf903a62143b6f2fb5425f578aab9b|
-|      └── UFS_UTILS|           [https://github.com/ufs-community/UFS_UTILS](https://github.com/ufs-community/UFS_UTILS)|ae483bd31d8fd81d35c3c726e746c55c46a3ef61|
-|      └── ufs-weather-model|           [https://github.com/ufs-community/ufs-weather-model](https://github.com/ufs-community/ufs-weather-model)|24c51d196ed7ec97c4256f7e78a5b0466b52937e|
-|      └── UPP|           [https://github.com/NOAA-EMC/UPP](https://github.com/NOAA-EMC/UPP)|dccb32176930676ef2a258eb65571ab4e3f7e7a4|
+|      └── UFS_UTILS|           [https://github.com/ufs-community/UFS_UTILS](https://github.com/ufs-community/UFS_UTILS)|6a7d534512f33e9fbe789d67a2f95e72422427a9|
+|      └── ufs-weather-model|           [https://github.com/ufs-community/ufs-weather-model](https://github.com/ufs-community/ufs-weather-model)|788897d5947b2f3be21c5210bbe2630612c164da|
+|      └── UPP|           [https://github.com/NOAA-EMC/UPP](https://github.com/NOAA-EMC/UPP)|baa77515f182eb6d6f2f8b57bd1e0ffb742761e8|

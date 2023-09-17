@@ -5,7 +5,7 @@ The AQM is a UFS Application that dynamically couples the Community Multiscale A
 ### Quick Start Guide (SRW-AQM)
 1. Clone the "**develop**" branch of the authoritative repository: 
 ```
-   git clone -b develop https://github.com/ufs-community/ufs-srweather-app
+   git clone -b develop https://github.com/ufs-community/ufs-srweather-app.git
    cd ufs-srweather-app
 ```
 Note that the latest hash of the `develop` branch might not be tested with the sample scripts of `SRW-AQM`. Therefore, if you want to check out the stable (verified) version for `SRW-AQM`, you can check out the following hash:
@@ -77,7 +77,7 @@ This means that `cron` will submit the launch script every 3 minutes. Note that 
 ```
    module use ../modulefiles
    module load wflow_[machine]
-   conda activate regional_workflow
+   conda activate workflow_tools
 ```
 where `[machine]` is `hera`.
 

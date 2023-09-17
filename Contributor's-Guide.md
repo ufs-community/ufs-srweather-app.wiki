@@ -179,7 +179,7 @@ Choose from three options:
 
 1. [Other](https://github.com/ufs-community/ufs-srweather-app/issues/new): Open a blank issue, and use the "Feature Request" template above as a starting point to describe the issue. 
 
-For all issue reports, indicate whether this is an issue that you plan to work on and eventually submit a PR for or whether you are merely making a suggestion. After filling out the issue report, click on "Submit new issue." 
+For all issue reports, indicate whether this is an issue that you plan to work on and eventually submit a PR for or whether you are merely making a suggestion. Additionally, please add a priority label to the issue (low, medium, or high priority).  If you are unable to add labels to your issues, please request that a code manager add a priority for you. If the issue you are making is for a bug fix, work related to a failing test configuration, or an update required for a release (either an operational implementation or public release), please add the `high priority` label. New features that are not required immediately for either an implementation or release, please add the `medium priority` label. Finally, please use the `low priority` label for refactoring work or if you feel that the work is low priority. If you are unable to work the issue and require assistance through EPIC, please make sure to include the `EPIC Support Requested` label. Unfortunately, if the `EPIC Support Requested` label is added to a `high priority` issue, it might take some time before EPIC will work on the issue, since EPIC management needs to account for these issues.  However, after seeing that EPIC is required for high priority issues, management will adapt and have the necessary resources in place to assist. After filling out the issue report, click on "Submit new issue."
 
 ### Making a Pull Request
 
@@ -395,13 +395,13 @@ Due to a security issue on Jenkins, where all Jenkins usernames are exposed, the
 
 While the output from the Jenkins page itself isn't available for external view, users can still access the directories that the Jenkins tests are run on the various machines so that they can view the tests, monitor progress, and investigate failures.  The location of the experiment directories on the various machines are as follows:
 
-| **Tier-1 Platform** | **Location of Jenkins experiment directories**                                       |
-|---------------------|--------------------------------------------------------------------------------------|
-|Gaea                 |/lustre/f2/dev/wpo/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#         |
-|Jet                  |/mnt/lfs4/HFIP/hfv3gfs/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#     |
-|Orion                |/work/noaa/epic-ps/role-epic-ps/jenkins/workspace/fs-srweather-app_pipeline_PR-#      |
-|Cheyenne Intel       |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2          |
-|Cheyenne GNU         |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#             |
-|Hera Intel           |/scratch1/NCEPDEV/stmp2/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2 |
-|Hera GNU             |/scratch1/NCEPDEV/stmp2/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#    |
+| **Tier-1 Platform** | **Location of Jenkins experiment directories**                                              |
+|---------------------|---------------------------------------------------------------------------------------------|
+|Gaea                 |/lustre/f2/dev/wpo/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#                |
+|Jet                  |/mnt/lfs1/NAGAPE/epic/Kristopher.Booker/jenkins/workspace/fs-srweather-app_pipeline_PR-#     |
+|Orion                |/work/noaa/epic-ps/role-epic-ps/jenkins/workspace/fs-srweather-app_pipeline_PR-#             |
+|Cheyenne Intel       |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2                 |
+|Cheyenne GNU         |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#                    |
+|Hera Intel           |/scratch1/NCEPDEV/stmp2/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2        |
+|Hera GNU             |/scratch1/NCEPDEV/stmp2/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#           |
 * where # is the PR number

@@ -397,11 +397,11 @@ While the output from the Jenkins page itself isn't available for external view,
 
 | **Tier-1 Platform** | **Location of Jenkins experiment directories**                                              |
 |---------------------|---------------------------------------------------------------------------------------------|
-|Gaea                 |/lustre/f2/dev/wpo/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#                |
-|Jet                  |/mnt/lfs1/NAGAPE/epic/Kristopher.Booker/jenkins/workspace/fs-srweather-app_pipeline_PR-#     |
-|Orion                |/work/noaa/epic-ps/role-epic-ps/jenkins/workspace/fs-srweather-app_pipeline_PR-#             |
-|Cheyenne Intel       |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2                 |
-|Cheyenne GNU         |/glade/scratch/epicufsrt/jenkins/workspace/fs-srweather-app_pipeline_PR-#                    |
-|Hera Intel           |/scratch1/NCEPDEV/stmp2/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2        |
-|Hera GNU             |/scratch1/NCEPDEV/stmp2/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#           |
+|Gaea                 |/lustre/f2/dev/wpo/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#/gaea           |
+|Gaea C5              |/lustre/f2/dev/wpo/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#/gaea-c5        |
+|Jet                  |/lfs1/NAGAPE/epic/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#/jet             |
+|Orion                |/work/noaa/epic/role-epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#/orion             |
+|Hercules             |/work/noaa/epic/role-epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#/hercules          |
+|Hera Intel           |/scratch2/NAGAPE/epic/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2/hera     |
+|Hera GNU             |/scratch2/NAGAPE/epic/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#/hera        |
 * where # is the PR number

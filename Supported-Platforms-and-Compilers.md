@@ -11,14 +11,17 @@ Pre-configured platforms are platforms where all of the required software librar
 
 | Platform            | Compilers used          | HPC-Stack/spack-stack Installation | System Documentation                                                |
 |---------------------|-------------------------|------------------------------------|-----------------------------------|
-| Cheyenne            | Intel 19.1.1  | /glade/work/epicufsrt/GMTB/tools/intel/2022.1/hpc-stack-v1.2.0_6eb6/modulefiles/stack | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
-| Cheyenne            | GNU 10.1.0     | /glade/work/epicufsrt/GMTB/tools/gnu/11.2.0/hpc-stack-v1.2.0/modulefiles/stack    | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
-| Hera                | Intel 18.0.5.274  | /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
-| Jet (k-jet)         | Intel 18.0.5.274  | /lfs4/HFIP/hfv3gfs/nwprod/hpc-stack/libs/modulefiles/stack | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
-| Orion               | Intel 18.0.5  | /apps/contrib/NCEP/libs/hpc-stack/modulefiles/stack        | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       
-| Gaea | Intel-18.0.6.288 |  /lustre/f2/pdata/ncep_shared/hpc-stack/modulefiles/stack    | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
-| NOAA Cloud  | Intel-oneapi   |  /contrib/spack/apps/ufs-srw-public-v2/modulefiles/Core    | https://clouddocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page     |
-Hercules (coming soon!) | Intel 18.0.5 | /work/noaa/epic-ps/role-epic-ps/spack-stack/spack-stack-1.4.0-hercules/envs/unified-env-v2 | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page |
+| Cheyenne            | Intel 19.1.1  | /glade/work/epicufsrt/contrib/hpc-stack/intel2022.1_ncdf492/modulefiles/stack | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
+| Cheyenne            | GNU 10.1.0     | /glade/work/epicufsrt/contrib/hpc-stack/gnu11.2.0_ncdf492/modulefiles/stack    | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
+| Derecho             |  | /glade/work/epicufsrt/contrib/derecho/hpc-stack/intel-classic-2023.0.0/modulefiles/stack | https://arc.ucar.edu/knowledge_base/74317833 |
+| Hera (Intel)        | Intel 18.0.5.274  | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
+| Hera (GNU) |  | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
+| Hercules | Intel 18.0.5 | /work/noaa/epic/role-epic/spack-stack/hercules/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page |
+| Jet (x-jet)         | Intel 18.0.5.274  | /mnt/lfs4/HFIP/hfv3gfs/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
+| Orion               | Intel 18.0.5  | /work/noaa/epic/role-epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       
+| Gaea (c3/c4) | Intel-18.0.6.288 | /lustre/f2/dev/wpo/role.epic/contrib/spack-stack/spack-stack-1.4.1-c4/envs/unified-env/install/modulefiles/Core | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
+| Gaea (c5) | Intel-18.0.6.288 | /lustre/f2/dev/role.epic/contrib/C5/hpc-stack/intel-classic-2023.1.0/modulefiles/stack | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
+| NOAA Cloud  | Intel-oneapi   | /contrib/EPIC/spack-stack/spack-stack-1.4.1/envs/unified-dev/install/modulefiles/Core | https://clouddocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page     |
 
 ## Support Level 2:  Configurable Platforms
 

@@ -92,6 +92,3 @@ where `[machine]` is `hera`.
    ./launch_FV3LAM_wflow.sh
 ```
 Repeat this launch command until you have `SUCCESS` or `FAILURE` on your terminal window. 
-
-### References
-- [UFS SRW App Users' Guide](https://drive.google.com/file/d/1zyCvHmuL_LWx0Yto6B1GXF04m-n6Kbs2/view?usp=sharing) for the develop branch of the UFS SRW App (Chan-Hoo Jeon, NOAA/NCEP/EMC).

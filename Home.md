@@ -1,6 +1,6 @@
 # Welcome to the UFS Short-Range Weather Application Wiki!
 
-### The recent release of UFS-SRW App v.2.2.0 from October 31, 2023, could be accessed using [ufs-srw-v2.2.0](https://github.com/ufs-community/ufs-srweather-app/tree/ufs-srw-v2.2.0) tag (e2ea410), and corresponds to the [release/public-v2.1.0](https://github.com/ufs-community/ufs-srweather-app/tree/release/public-v2.2.0) release branch.
+### The recent release of UFS-SRW App v2.2.0 from October 31, 2023, could be accessed using [ufs-srw-v2.2.0](https://github.com/ufs-community/ufs-srweather-app/tree/ufs-srw-v2.2.0) tag (e2ea410), and corresponds to the [release/public-v2.2.0](https://github.com/ufs-community/ufs-srweather-app/tree/release/public-v2.2.0) release branch.
 
 ### For a guide to building and running the Short-Range Weather (SRW) Application, [see the SRW App User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop).
 
@@ -25,7 +25,7 @@ The SRW App User's Guide has the most comprehensive information on the SRW App, 
 | :---    | :--- |
 | [Develop Branch/Latest](https://ufs-srweather-app.readthedocs.io/en/develop) | Documentation for the head of the development branch. This may have gaps and errors. |
 | [Release v2.2.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.2.0/) | Documentation for the most recent release (v2.2.0). |
-| [Release v2.1.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.1.0/) | Documentation for the most recent release (v2.1.0). |
+| [Release v2.1.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.1.0/) | Documentation for the most v2.1.0 release. |
 | [Release v2.0.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2/) | Documentation for the v2.0.0 release. |
 | [Release v1.0.1](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1) | Documentation for the v1.0.1 release. |
 | [Release v1.0.0](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0) | Documentation for the v1.0.0 release. |

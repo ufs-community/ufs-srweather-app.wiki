@@ -1,8 +1,8 @@
 # Welcome to the UFS Short-Range Weather Application Wiki!
 
-## The recent release of UFS-SRW App v.2.2.0 (October 31, 2023) is accessed using ufs-srw-v2.1.0 tag (e2ea410) and corresponds to the release/public-v2.1.0 release branch.
+### The recent release of UFS-SRW App v.2.2.0 (October 31, 2023) is accessed using [ufs-srw-v2.1.0](https://github.com/ufs-community/ufs-srweather-app/tree/ufs-srw-v2.0.0) tag (e2ea410), and corresponds to the [release/public-v2.1.0](https://github.com/ufs-community/ufs-srweather-app/tree/release/public-v2.2.0) release branch.
 
-## For a guide to building and running the Short-Range Weather (SRW) Application, [see the SRW App User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop).
+### For a guide to building and running the Short-Range Weather (SRW) Application, [see the SRW App User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop).
 
 
 An official News Release for v2.2.0 could be found in NOAA/EPIC website:

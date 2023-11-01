@@ -37,8 +37,8 @@ On limited-test platforms, the required libraries build and the model builds, bu
  
 | Platform                          | Compilers used                      |
 |-----------------------------------|-------------------------------------|
-| MacOS Monterey 12.6.3             | GNU compiler suite v12.3.0          |
-| MacOS Ventura 13.0.1              | GNU compiler suite v12.3.0          |
+| MacOS/x86_64 Monterey 12.6.3      | GNU compiler suite v12.3.0          |
+| MacOS/arm64 Ventura 13.0.1        | GNU compiler suite v12.3.0          |
 | Linux CentOS 7                    | Intel compilers 2021.5              |
 | Linux Ubuntu 20.04                | GNU compiler suite 10.3.0           |
 

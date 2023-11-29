@@ -4,7 +4,7 @@ Development of the UFS Short-Range Weather App and its subcomponents, such as th
 
 1. [Create a GitHub account](https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work)
 
-2. Create fork(s) via GitHub. It is good practice to create a fork of the repository where you are doing development work, as well as any parent repository. For example, if you are modifying the `ufs-weather-modle` repository, create a fork of the `ufs-weather-model` and the `ufs-srweather-app` repositories:
+2. Create fork(s) via GitHub. It is good practice to create a fork of the repository where you are doing development work, as well as any parent repository. For example, if you are modifying the `ufs-weather-model` repository, create a fork of the `ufs-weather-model` and the `ufs-srweather-app` repositories:
 
    * Login to your GitHub account
    * Go to the authoritative repository website (e.g., https://github.com/ufs-community/ufs-srweather-app or https://github.com/ufs-community/ufs-weather-model)

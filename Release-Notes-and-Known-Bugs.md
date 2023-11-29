@@ -1,3 +1,30 @@
+## 31 October 2023: Short-Range Weather (SRW) Application v2.2.0
+
+### Release Notes
+
+The Earth Prediction Innovation Center (EPIC) and the Unified Forecast System (UFS) community are proud to announce the public release of the Short-Range Weather Application (SRW App) version 2.2.0. This release is an update to the version 2.1.0 release from November 2022 and reflects a number of changes currently available in the SRW App develop branch. The Application is designed for short-range (up to two days) regional forecasts located anywhere on the globe. The new release includes the following updates:
+
+* Bug fixes since the v2.1.0 release
+* Addition of the supported FV3_RAP physics suite (PR [#811](https://github.com/ufs-community/ufs-srweather-app/pull/811)) and support for the RRFS_NA_13km predefined grid
+* Addition of FV3_GFS_v17_p8 physics suite (PR [#574](https://github.com/ufs-community/ufs-srweather-app/pull/574))
+* Updates to [CCPP](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.2.0/Reference/Glossary.html#term-CCPP) that target the top of the main branch (which is ahead of CCPP v6.0.0). View a [detailed summary of CCPP updates](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.2.0/BackgroundInfo/CCPPUpdates.html#ccppupdates) that came in ahead of the SRW App v2.2.0 release.
+* Expansion of [Level 1 platforms](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) to include Derecho, Hercules, and Gaea C5 (PRs [#894](https://github.com/ufs-community/ufs-srweather-app/pull/894), [#898](https://github.com/ufs-community/ufs-srweather-app/pull/898), [#911](https://github.com/ufs-community/ufs-srweather-app/pull/911))
+* Transition to spack-stack modulefiles for most supported platforms to align with the UFS WM shift to spack-stack (PRs [#913](https://github.com/ufs-community/ufs-srweather-app/pull/913) and [#941](https://github.com/ufs-community/ufs-srweather-app/pull/941))
+* Overhaul of WE2E testing suite (see, e.g., PRs [#686](https://github.com/ufs-community/ufs-srweather-app/pull/686), [#732](https://github.com/ufs-community/ufs-srweather-app/pull/732), [#864](https://github.com/ufs-community/ufs-srweather-app/pull/864), [#871](https://github.com/ufs-community/ufs-srweather-app/pull/871))
+* Improvements to the CI/CD automated testing pipeline (see, e.g., PRs [#707](https://github.com/ufs-community/ufs-srweather-app/pull/707) and [#847](https://github.com/ufs-community/ufs-srweather-app/pull/847))
+* Incorporation of additional METplus verification capabilities (PRs [#552](https://github.com/ufs-community/ufs-srweather-app/pull/552), [#614](https://github.com/ufs-community/ufs-srweather-app/pull/614), [#757](https://github.com/ufs-community/ufs-srweather-app/pull/757), [#853](https://github.com/ufs-community/ufs-srweather-app/pull/853))
+* Integration of the Unified Workflow’s templater tool (PR [#793](https://github.com/ufs-community/ufs-srweather-app/pull/793))
+* Ability to create a user-defined custom workflow (PR [#676]((https://github.com/ufs-community/ufs-srweather-app/pull/676))
+* Option to use a custom vertical coordinate file with different distribution of vertical layers (PR [#813](https://github.com/ufs-community/ufs-srweather-app/pull/813)) and [documentation on how to use this feature](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.2.0/CustomizingTheWorkflow/LAMGrids.html#changing-the-number-of-vertical-levels) (PR [#888](https://github.com/ufs-community/ufs-srweather-app/pull/888))
+* Incorporation of plotting tasks into the workflow (PR [#482](https://github.com/ufs-community/ufs-srweather-app/pull/482)); addition of ability to plot on both CONUS and smaller regional grid (PR [#560](https://github.com/ufs-community/ufs-srweather-app/pull/560))
+* Addition of a sample verification case (PR [#500]((https://github.com/ufs-community/ufs-srweather-app/pull/500)) with [documentation](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.2.0/BuildingRunningTesting/VXCases.html)
+* A new [tutorial chapter](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.2.0/BuildingRunningTesting/Tutorial.html) in the documentation (PR [#584](https://github.com/ufs-community/ufs-srweather-app/pull/584))
+* Incorporation of [UFS Case Studies](https://github.com/dtcenter/ufs-case-studies) within the WE2E framework (PRs [#736](https://github.com/ufs-community/ufs-srweather-app/pull/736) and [#822](https://github.com/ufs-community/ufs-srweather-app/pull/822))
+* Air Quality Modeling (AQM) capabilities (unsupported but available; see PR [#613](https://github.com/ufs-community/ufs-srweather-app/pull/613))
+* Miscellaneous documentation updates to reflect the changes above
+
+The [v2.2.0 User's Guide](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.2.0/) has been updated to reflect these improvements to the Application, and numerous test cases with all associated data files are also available to the public in the [SRW App data bucket](https://registry.opendata.aws/noaa-ufs-shortrangeweather/)). Interested users can get support by submitting a question through the [GitHub Discussions Q & A page](https://github.com/ufs-community/ufs-srweather-app/discussions/categories/q-a).
+
 ## 17 November 2022: Short-Range Weather (SRW) Application v2.1.0
 
 ### Release Notes

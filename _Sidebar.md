@@ -28,7 +28,6 @@
 
 #### Applications & Workflows
  * [[UFS Medium Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
- * [[Regional Workflow|https://github.com/ufs-community/regional_workflow/wiki]]
  * [[Global Workflow|https://github.com/NOAA-EMC/global-workflow/wiki]]
 
 #### Models

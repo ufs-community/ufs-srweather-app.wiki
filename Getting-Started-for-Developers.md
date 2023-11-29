@@ -46,6 +46,40 @@ Development of the UFS Short-Range Weather App and its subcomponents, such as th
    Checking status of externals: aqm-utils, ufs-weather-model, arl_nexus, ufs_utils, workflow-tools, upp, 
    Checking out externals: aqm-utils, ufs_utils, upp, arl_nexus, ufs-weather-model, workflow-tools,
    ```
+5. After running ``manage_externals``, a copy of the ``ufs-weather-model`` repository specified in ``Externals.cfg`` has been created on your local machine. To begin a new development effort, you will need to start with the latest version of the repository development branch.  For the ``ufs-weather-model`` repository, this is the “develop” branch.  From this branch, you will create a new branch, and add your development there:
+   ```shell
+    cd sorc/ufs-weather-model
+    git branch -a
+       * (HEAD detached at 788897d5)
+         develop
+         remotes/origin/HEAD -> origin/develop
+         remotes/origin/develop
+         remotes/origin/release/public-v1
+    git checkout develop
+    ```
+    Update your remotes as you did for the ``ufs-srweather-app``.  By default, “origin” is the name for the repository from which this local copy was cloned. Rename this to “upstream” and add a new remote for your own fork, for development:
+    ```shell
+    git remote rename origin upstream
+    git remote add origin https://github.com/<your_github_username>/ufs-weather-model
+    git remote -v
+       origin  https://github.com/<your_github_username>/ufs-weather-model (fetch)
+       origin  https://github.com/<your_github_username>/ufs-weather-model (push)
+       upstream        https://github.com/ufs-community/ufs-weather-model (fetch)
+       upstream        https://github.com/ufs-community/ufs-weather-model (push)
+    ```
+    Check that you are on the develop branch:
+    ```shell
+    git branch -a
+        * develop
+          remotes/upstream/HEAD -> upstream/develop
+          remotes/upstream/develop
+          remotes/upstream/release/public-v1
+    ```
+    Create a new branch for your local development:
+    ```shell
+    git checkout -b feature/my_new_code
+    git push origin feature/my_new_code
+    ```
 You are ready to begin development by modifying or adding files.
 
 Guidelines for code development in the ``ufs-srweather-app`` repository is [here](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide).

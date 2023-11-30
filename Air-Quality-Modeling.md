@@ -11,7 +11,7 @@ This page is for the `aqm_dev` branch based on the production/AQM.v7 implementat
 ```
    ./app_build.sh -p=[machine] -a=ATMAQ --extrn
 ```
-where `[machine]` is `wcoss2`, or `hera`.
+where `[machine]` is `wcoss2`, `hera`, or `orion`.
 
 
 3. Set up the user-specific configuration:
@@ -19,7 +19,7 @@ where `[machine]` is `wcoss2`, or `hera`.
    cd ../ush
    cp config.aqm.retro.[machine].yaml config.yaml
 ```
-where `[machine]` is `wcoss2`, or `hera`.
+where `[machine]` is `wcoss2`, `hera`, or `orion`.
 
 > Set the following parameters in `config.yaml` for the automatic initial-submission and re-submission by `cron`:
 ```
@@ -37,14 +37,14 @@ This means that `cron` will submit the launch script every 3 minutes. Note that 
    module load wflow_wcoss2
 ```
 
-- On Hera:
+- On Hera/Orion:
 ```
    module purge
    module use ../modulefiles
    module load wflow_[machine]
    conda activate reginoal_workflow
 ```
-where `[machine]` is `hera`.
+where `[machine]` is `hera` or `orion`.
 
 5. Generate the workflow:
 ```

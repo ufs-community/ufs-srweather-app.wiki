@@ -9,19 +9,19 @@ Four levels of support have been defined for the UFS Short Range Weather (SRW) A
 
 Pre-configured platforms are platforms where all of the required software libraries for building community releases of UFS models and applications are available in a central place via HPC-Stack or spack-stack. Applications and models are expected to build and run out of the box. Users must have access to these systems in order to use them.
 
-| Platform            | Compilers used          | HPC-Stack/spack-stack Installation | System Documentation                                                |
+| Platform            | Compiler/Compiler suite | HPC-Stack/spack-stack Installation | System Documentation                                                |
 |---------------------|-------------------------|------------------------------------|-----------------------------------|
-| Cheyenne            | Intel 19.1.1  | /glade/work/epicufsrt/contrib/hpc-stack/intel2022.1_ncdf492/modulefiles/stack | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
-| Cheyenne            | GNU 10.1.0     | /glade/work/epicufsrt/contrib/hpc-stack/gnu11.2.0_ncdf492/modulefiles/stack    | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
-| Derecho             |  | /glade/work/epicufsrt/contrib/derecho/hpc-stack/intel-classic-2023.0.0/modulefiles/stack | https://arc.ucar.edu/knowledge_base/74317833 |
-| Hera (Intel)        | Intel 18.0.5.274  | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
-| Hera (GNU) |  | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
-| Hercules | Intel 18.0.5 | /work/noaa/epic/role-epic/spack-stack/hercules/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page |
-| Jet (x-jet)         | Intel 18.0.5.274  | /mnt/lfs4/HFIP/hfv3gfs/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
-| Orion               | Intel 18.0.5  | /work/noaa/epic/role-epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       
-| Gaea (c3/c4) | Intel-18.0.6.288 | /lustre/f2/dev/wpo/role.epic/contrib/spack-stack/spack-stack-1.4.1-c4/envs/unified-env/install/modulefiles/Core | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
-| Gaea (c5) | Intel-18.0.6.288 | /lustre/f2/dev/role.epic/contrib/C5/hpc-stack/intel-classic-2023.1.0/modulefiles/stack | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
-| NOAA Cloud  | Intel-oneapi   | /contrib/EPIC/spack-stack/spack-stack-1.4.1/envs/unified-dev/install/modulefiles/Core | https://clouddocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page     |
+| Cheyenne            | Intel 2022.1  | /glade/work/epicufsrt/contrib/hpc-stack/intel2022.1_ncdf492/modulefiles/stack | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
+| Cheyenne            | GNU 11.2.0     | /glade/work/epicufsrt/contrib/hpc-stack/gnu11.2.0_ncdf492/modulefiles/stack    | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
+| Derecho             | Intel Classic 2023.0.0 | /glade/work/epicufsrt/contrib/derecho/hpc-stack/intel-classic-2023.0.0/modulefiles/stack | https://arc.ucar.edu/knowledge_base/74317833 |
+| Hera (Intel)        | Intel 2021.5.0  | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
+| Hera (GNU) | GNU 9.2.0 | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
+| Hercules | Intel 2021.7.1 | /work/noaa/epic/role-epic/spack-stack/hercules/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page |
+| Jet (x-jet)         | Intel 2021.5.0  | /mnt/lfs4/HFIP/hfv3gfs/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start                |
+| Orion               | Intel 2022.0.2  | /work/noaa/epic/role-epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page          |                                                       
+| Gaea (c4) | Intel 2022.0.2 | /lustre/f2/dev/wpo/role.epic/contrib/spack-stack/spack-stack-1.4.1-c4/envs/unified-env/install/modulefiles/Core | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
+| Gaea (c5) | Intel 2023.1.0 | /lustre/f2/dev/wpo/role.epic/contrib/spack-stack/c5/spack-stack-1.4.1/envs/unified-env-intel-2023.1.0/install/modulefiles/Core | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
+| NOAA Cloud  | Intel oneAPI   | /contrib/EPIC/spack-stack/spack-stack-1.4.1/envs/unified-dev/install/modulefiles/Core | https://clouddocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page     |
 
 ## Support Level 2:  Configurable Platforms
 
@@ -37,9 +37,9 @@ On limited-test platforms, the required libraries build and the model builds, bu
  
 | Platform                          | Compilers used                      |
 |-----------------------------------|-------------------------------------|
-| MacOS Big Sur 11.6.4              | GNU compiler suite v11.2.0          |
-| MacOS Catalina 10.15.7            | GNU compiler suite v11.2.0          |
-| Linux CentOS 7                    | Intel compilers 19.1.0.166          |
+| MacOS/x86_64 Monterey 12.6.3      | GNU compiler suite v12.3.0          |
+| MacOS/arm64 Ventura 13.0.1        | GNU compiler suite v12.3.0          |
+| Linux CentOS 7                    | Intel compilers 2021.5              |
 | Linux Ubuntu 20.04                | GNU compiler suite 10.3.0           |
 
 

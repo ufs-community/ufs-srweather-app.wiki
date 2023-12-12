@@ -35,20 +35,7 @@ Users can also get expert help through the UFS Community Forums.
 
 ## Information for Code Developers and Reviewers
 
-A description of how to contribute, test, and review code for the `ufs-srweather-app` repository can be found [here](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide). (Ctrl-click to open in a new tab or window.)
-
-Developers wanting to move development from forks of the old regional_workflow repository can find information [on this page](https://github.com/ufs-community/ufs-srweather-app/wiki/Procedure-for-merging-branches-from-old-regional_workflow-repository-to-ufs-srweather-app#Procedure-for-user-forks).
-
-## The ufs-srweather-app Hierarchical Repository Structure
-
-| Hierarchy of repositories        |      Authoritative repo URL      | Hash  |
-| :--- | :--- | :--- |
-|ufs-srweather-app        |              [https://github.com/ufs-community/ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)|   |
-|\|── ush                |      |     |
-|      └── python_utils/workflow-tools|           [https://github.com/ufs-community/workflow-tools](https://github.com/ufs-community/workflow-tools)|e1b3b6f24ab9e5f3f4e172778d7ad7576d886d85|
-|\|── sorc                |      |     |
-|      └── AQM-utils|           [https://github.com/NOAA-EMC/AQM-utils](https://github.com/NOAA-EMC/AQM-utils)|694a139ac1925cd76a8bb343acb3552b06ffa062|
-|      └── arl_nexus|           [https://github.com/noaa-oar-arl/NEXUS](https://github.com/noaa-oar-arl/NEXUS)|6a7a99403edf903a62143b6f2fb5425f578aab9b|
-|      └── UFS_UTILS|           [https://github.com/ufs-community/UFS_UTILS](https://github.com/ufs-community/UFS_UTILS)|6a7d534512f33e9fbe789d67a2f95e72422427a9|
-|      └── ufs-weather-model|           [https://github.com/ufs-community/ufs-weather-model](https://github.com/ufs-community/ufs-weather-model)|788897d5947b2f3be21c5210bbe2630612c164da|
-|      └── UPP|           [https://github.com/NOAA-EMC/UPP](https://github.com/NOAA-EMC/UPP)|baa77515f182eb6d6f2f8b57bd1e0ffb742761e8|
+- The [SRW Hierarchical Repository Structure](https://github.com/ufs-community/ufs-srweather-app/wiki/SRW-Hierarchical-Repository-Structure-and-Code-Contribution-Information) page provides information on the SRW App structure, its submodules, and points of contact for each. 
+- The [Code Contributor's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide) describes how to contribute and test code for the `ufs-srweather-app` repository. 
+- The [Code Manager's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide) provides information on how to review pull requests (PRs). 
+- Developers wanting to move development from forks of the old `regional_workflow` repository can find information [on this page](https://github.com/ufs-community/ufs-srweather-app/wiki/Procedure-for-merging-branches-from-old-regional_workflow-repository-to-ufs-srweather-app#Procedure-for-user-forks).

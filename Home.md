@@ -9,7 +9,7 @@ This wiki includes a Getting Started section below with recommendations for new 
 ## Contact Us
 
 - **Lead Code Manager:** Michael Lueken (michael.lueken@noaa.gov)
-- **User Support:** Gillian Petro (post in questions under [Discussions](https://github.com/ufs-community/ufs-srweather-app/discussions/categories/q-a) or email support.epic@noaa.gov)
+- **User Support:** Gillian Petro (post questions under [Discussions](https://github.com/ufs-community/ufs-srweather-app/discussions/categories/q-a) or email support.epic@noaa.gov)
 
 ## Getting Started
 

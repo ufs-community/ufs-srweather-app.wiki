@@ -13,6 +13,7 @@
  * [Getting Started for Developers](Getting-Started-for-Developers)
  * [Contributor's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide)
  * [Code Reviewer's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide)
+ * [Repository Structure and Submodules](https://github.com/ufs-community/ufs-srweather-app/wiki/SRW-Hierarchical-Repository-Structure-and-Code-Contribution-Information)
 
 ### [Air Quality Modeling (aqm_dev)](https://github.com/ufs-community/ufs-srweather-app/wiki/Air-Quality-Modeling)
 

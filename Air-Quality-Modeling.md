@@ -1,4 +1,4 @@
-This page is for the `aqm_dev` branch based on the production/AQM.v7 implementation. This is available on `WCOSS2`, `Hera`, and `Orion` as of 11/30/2023.
+This page is for the `aqm_dev` branch based on the production/AQM.v7 implementation. This is available on `WCOSS2`, `Hera`, `Orion`, and `Hercules` as of 12/17/2023.
 
 ### Quick Start Guide
 1. Clone the "**aqm_dev**" branch of the authoritative repository: 
@@ -11,7 +11,7 @@ This page is for the `aqm_dev` branch based on the production/AQM.v7 implementat
 ```
    ./app_build.sh -p=[machine] -a=ATMAQ --extrn
 ```
-where `[machine]` is `wcoss2`, `hera`, or `orion`.
+where `[machine]` is `wcoss2`, `hera`, `orion`, or `hercules`.
 
 
 3. Set up the user-specific configuration:
@@ -19,7 +19,7 @@ where `[machine]` is `wcoss2`, `hera`, or `orion`.
    cd ../ush
    cp config.aqm.retro.[machine].yaml config.yaml
 ```
-where `[machine]` is `wcoss2`, `hera`, or `orion`.
+where `[machine]` is `wcoss2`, `hera`, `orion`, or `hercules`.
 
 > Set the following parameters in `config.yaml` for the automatic initial-submission and re-submission by `cron`:
 ```
@@ -37,14 +37,14 @@ This means that `cron` will submit the launch script every 3 minutes. Note that 
    module load wflow_wcoss2
 ```
 
-- On Hera/Orion:
+- On Hera/Orion/Hercules:
 ```
    module purge
    module use ../modulefiles
    module load wflow_[machine]
    conda activate reginoal_workflow
 ```
-where `[machine]` is `hera` or `orion`.
+where `[machine]` is `hera`, `orion`, `hercules`.
 
 5. Generate the workflow:
 ```

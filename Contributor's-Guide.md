@@ -405,3 +405,5 @@ While the output from the Jenkins page itself isn't available for external view,
 |Hera Intel           |/scratch2/NAGAPE/epic/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#__2/hera     |
 |Hera GNU             |/scratch2/NAGAPE/epic/role.epic/jenkins/workspace/fs-srweather-app_pipeline_PR-#/hera        |
 * where # is the PR number
+
+Users can also go to the [EPIC Health Dashboard](https://noaa-epic-dashboard.s3.amazonaws.com/index.html), click the `Jenkins Artifacts` tab, identify your PR number, pull the `we2e_test_logs-{machine}-{compiler}.tgz` file (where {machine} is the Tier-1 platform that failed and {compiler} is the compiler used for the failed test), untar and ungzip the file, and look through the logs from the test that failed.

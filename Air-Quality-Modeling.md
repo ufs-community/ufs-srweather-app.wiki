@@ -42,7 +42,7 @@ This means that `cron` will submit the launch script every 3 minutes. Note that 
    module purge
    module use ../modulefiles
    module load wflow_[machine]
-   conda activate reginoal_workflow
+   conda activate regional_workflow
 ```
 where `[machine]` is `hera`, `orion`, `hercules`.
 

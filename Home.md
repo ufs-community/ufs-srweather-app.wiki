@@ -13,7 +13,7 @@ This wiki includes a Getting Started section below with recommendations for new 
 
 ## Getting Started
 
-Before running the Short-Range Weather (SRW) Application, users should determine which of the four [levels of support](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Cheyenne). Level 3 & 4 systems include certain personal computers or non-NOAA-affiliated HPC systems. 
+Before running the Short-Range Weather (SRW) Application, users should determine which of the four [levels of support](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Derecho). Level 3 & 4 systems include certain personal computers or non-NOAA-affiliated HPC systems. 
 
 The Quick Start Chapter provided in the [User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/) is an excellent place for new users to begin. It provides details on how to clone the SRW App, build it, and run a forecast. 
 

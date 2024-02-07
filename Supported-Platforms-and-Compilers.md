@@ -5,14 +5,14 @@ Four levels of support have been defined for the UFS Short Range Weather (SRW) A
 * Level 3 (Limited test platforms): Libraries and code builds, limited testing of the model
 * Level 4 (Build only platforms): Libraries and code build, no tests with running the model							
 
+Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Derecho). Level 3 & 4 systems include certain personal computers or non-NOAA-affiliated HPC systems.
+
 ## Support Level 1:  Pre-Configured Platforms
 
 Pre-configured platforms are platforms where all of the required software libraries for building community releases of UFS models and applications are available in a central place via HPC-Stack or spack-stack. Applications and models are expected to build and run out of the box. Users must have access to these systems in order to use them.
 
 | Platform            | Compiler/Compiler suite | HPC-Stack/spack-stack Installation | System Documentation                                                |
 |---------------------|-------------------------|------------------------------------|-----------------------------------|
-| Cheyenne            | Intel 2022.1  | /glade/work/epicufsrt/contrib/hpc-stack/intel2022.1_ncdf492/modulefiles/stack | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
-| Cheyenne            | GNU 11.2.0     | /glade/work/epicufsrt/contrib/hpc-stack/gnu11.2.0_ncdf492/modulefiles/stack    | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
 | Derecho             | Intel Classic 2023.0.0 | /glade/work/epicufsrt/contrib/derecho/hpc-stack/intel-classic-2023.0.0/modulefiles/stack | https://arc.ucar.edu/knowledge_base/74317833 |
 | Hera (Intel)        | Intel 2021.5.0  | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
 | Hera (GNU) | GNU 9.2.0 | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |

@@ -16,6 +16,7 @@
    * Platform-specific settings are handled only through configuration and modulefiles, not in code or scripts.
    * SRW: Components build using the common modules located in the ``modulefiles/srw_common.lua`` file.
    * Regional Workflow: All bash scripts must explicitly be ``#!/bin/bash`` scripts (and not login enabled).
+* Has functionality from another repository been added to the PR (i.e., maintaining manage_externals in the SRW App rather than cloning the manage_externals repository via Git submodules)?  If so, then the PR should be rejected, as this is bad code management practice.
 * Does the contribution follow [NCO Guidelines](https://www.nco.ncep.noaa.gov/idsb/implementation_standards/) for the ``scripts``, ``jobs``, and ``ush`` directories?
 * Does the code break supported capabilities on any supported platforms?
 

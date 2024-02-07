@@ -13,8 +13,6 @@ Pre-configured platforms are platforms where all of the required software librar
 
 | Platform            | Compiler/Compiler suite | HPC-Stack/spack-stack Installation | System Documentation                                                |
 |---------------------|-------------------------|------------------------------------|-----------------------------------|
-| Cheyenne            | Intel 2022.1  | /glade/work/epicufsrt/contrib/hpc-stack/intel2022.1_ncdf492/modulefiles/stack | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
-| Cheyenne            | GNU 11.2.0     | /glade/work/epicufsrt/contrib/hpc-stack/gnu11.2.0_ncdf492/modulefiles/stack    | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
 | Derecho             | Intel Classic 2023.0.0 | /glade/work/epicufsrt/contrib/derecho/hpc-stack/intel-classic-2023.0.0/modulefiles/stack | https://arc.ucar.edu/knowledge_base/74317833 |
 | Hera (Intel)        | Intel 2021.5.0  | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |
 | Hera (GNU) | GNU 9.2.0 | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php                     |

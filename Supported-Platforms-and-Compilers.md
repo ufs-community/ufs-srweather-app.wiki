@@ -5,6 +5,8 @@ Four levels of support have been defined for the UFS Short Range Weather (SRW) A
 * Level 3 (Limited test platforms): Libraries and code builds, limited testing of the model
 * Level 4 (Build only platforms): Libraries and code build, no tests with running the model							
 
+Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Derecho). Level 3 & 4 systems include certain personal computers or non-NOAA-affiliated HPC systems.
+
 ## Support Level 1:  Pre-Configured Platforms
 
 Pre-configured platforms are platforms where all of the required software libraries for building community releases of UFS models and applications are available in a central place via HPC-Stack or spack-stack. Applications and models are expected to build and run out of the box. Users must have access to these systems in order to use them.

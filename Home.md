@@ -36,6 +36,6 @@ Users can also get expert help through the UFS Community Forums.
 ## Information for Code Developers and Reviewers
 
 - The [SRW Hierarchical Repository Structure](https://github.com/ufs-community/ufs-srweather-app/wiki/SRW-Hierarchical-Repository-Structure-and-Code-Contribution-Information) page provides information on the SRW App structure, its submodules, and points of contact for each. 
-- The [Code Contributor's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide) describes how to contribute and test code for the `ufs-srweather-app` repository. 
+- The [Code Contributor's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html) describes how to contribute and test code for the `ufs-srweather-app` repository. 
 - The [Code Manager's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide) provides information on how to review pull requests (PRs). 
 - Developers wanting to move development from forks of the old `regional_workflow` repository can find information [on this page](https://github.com/ufs-community/ufs-srweather-app/wiki/Procedure-for-merging-branches-from-old-regional_workflow-repository-to-ufs-srweather-app#Procedure-for-user-forks).

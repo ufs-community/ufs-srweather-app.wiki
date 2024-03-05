@@ -1,6 +1,6 @@
 ### [Home](Home)
-* [SRW App User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/)
-* [Contributor's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide)
+* [SRW App User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/UsersGuide/index.html)
+* [Contributor's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html)
 * [Code Reviewer's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide)
 
 ### [[Supported Platforms and Compilers|https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers]]
@@ -12,7 +12,7 @@
 ### Developer Information
  * [Getting Started for Developers](Getting-Started-for-Developers)
  * [Repository Structure and Submodules](https://github.com/ufs-community/ufs-srweather-app/wiki/SRW-Hierarchical-Repository-Structure-and-Code-Contribution-Information)
- * [Contributor's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide)
+ * [Contributor's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html)
  * [Code Reviewer's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide)
 
 ### [Air Quality Modeling (aqm_dev)](https://github.com/ufs-community/ufs-srweather-app/wiki/Air-Quality-Modeling)
@@ -28,13 +28,13 @@
  * [[UFS|https://github.com/ufs-community/ufs/wiki]]
 
 #### Applications & Workflows
- * [[UFS Medium Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
+ * [[UFS Medium-Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
  * [[Global Workflow|https://github.com/NOAA-EMC/global-workflow/wiki]]
 
 #### Models
  * [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]
  * [[UFS Subseasonal to Seasonal Model|https://github.com/ufs-community/ufs-s2s-model/wiki]]
- * [[UFS Hurricane Analysis and Forecast System Model|https://github.com/ufs-community/HAFS]]
+ * [[UFS Hurricane Analysis and Forecast System Model|https://github.com/hafs-community/HAFS/wiki]]
 
 #### Utilities
  * [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack) - builds bundled library dependencies using a script-based method

@@ -39,3 +39,6 @@ Users can also get expert help through the UFS Community Forums.
 - The [Code Contributor's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html) describes how to contribute and test code for the `ufs-srweather-app` repository. 
 - The [Code Manager's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide) provides information on how to review pull requests (PRs). 
 - Developers wanting to move development from forks of the old `regional_workflow` repository can find information [on this page](https://github.com/ufs-community/ufs-srweather-app/wiki/Procedure-for-merging-branches-from-old-regional_workflow-repository-to-ufs-srweather-app#Procedure-for-user-forks).
+
+## Releases
+The latest public release of the SRW App is [v2.2.0](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0). See the [Releases](https://github.com/ufs-community/ufs-srweather-app/releases) page for more information on current and past releases.

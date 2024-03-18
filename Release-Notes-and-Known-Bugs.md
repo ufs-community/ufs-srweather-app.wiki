@@ -1,3 +1,5 @@
+# NOTE: This page is deprecated. All release information, including known issues and bugs, is provided on the [Releases](https://github.com/ufs-community/ufs-srweather-app/releases) page. 
+
 ## 31 October 2023: Short-Range Weather (SRW) Application v2.2.0
 
 ### Release Notes

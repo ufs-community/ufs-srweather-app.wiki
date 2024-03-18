@@ -2,19 +2,19 @@
 
 Development of the UFS Short-Range Weather App and its subcomponents, such as the `ufs-weather-model`, is typically done on a user's fork. A fork is a copy of the authoritative repository and allows the user to make code changes without affecting the original repository. To set up for development work, a user will need to:
 
-1. [Create a GitHub account](https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work)
+1. [Create a GitHub account](https://epic.noaa.gov/wp-content/uploads/2023/11/Registration-and-Posting-on-the-UFS-Community-GitHub-Repository.pdf)
 
-2. Create fork(s) via GitHub. It is good practice to create a fork of the repository where you are doing development work, as well as any parent repository. For example, if you are modifying the `ufs-weather-model` repository, create a fork of the `ufs-weather-model` and the `ufs-srweather-app` repositories:
+2. [Create fork(s)](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project#forking-a-repository) via GitHub. It is good practice to create a fork of the repository where you are doing development work, as well as any parent repository. For example, if you are modifying the `ufs-weather-model` repository, create a fork of the `ufs-weather-model` and the `ufs-srweather-app` repositories:
 
-   * Login to your GitHub account
+   * Log in to your GitHub account
    * Go to the authoritative repository website (e.g., https://github.com/ufs-community/ufs-srweather-app or https://github.com/ufs-community/ufs-weather-model)
-   * Click on "fork" in the top right corner. You will see the repository in your GitHub account.
+   * Click on "fork" in the top right corner. You will see the repository in your GitHub account under "Your repositories."
 
-3.  Clone your fork of the ``ufs-srweather-app`` repository:
+3.  [Clone your fork](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project) of the ``ufs-srweather-app`` repository:
     ```shell
      git clone https://github.com/<your_github_username>/ufs-srweather-app.git
      ```
-    Add the authoritative repository as a "[remote](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)" named ``upstream`` to keep track of changes made to this repository:
+    Add the authoritative repository as a "[remote](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)" named ``upstream`` to keep track of changes made to the original repository:
     ```shell
     git remote add upstream https://github.com/ufs-community/ufs-srweather-app.git
     ```
@@ -35,7 +35,7 @@ Development of the UFS Short-Range Weather App and its subcomponents, such as th
       remotes/origin/develop
       remotes/origin/release/public-v1
     ```
-    If you will be making changes in the ``ufs-srweather-app`` repository, make a new branch for your local development:
+    If you will be making changes in the ``ufs-srweather-app`` repository, [make a new branch](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project#creating-a-branch-to-work-on) for your local development:
     ```shell
     git checkout -b feature/my_new_work
     git push origin feature/my_new_work
@@ -46,7 +46,7 @@ Development of the UFS Short-Range Weather App and its subcomponents, such as th
    Checking status of externals: aqm-utils, ufs-weather-model, arl_nexus, ufs_utils, workflow-tools, upp, 
    Checking out externals: aqm-utils, ufs_utils, upp, arl_nexus, ufs-weather-model, workflow-tools,
    ```
-5. After running ``manage_externals``, a copy of the ``ufs-weather-model`` repository specified in ``Externals.cfg`` has been created on your local machine. To begin a new development effort, you will need to start with the latest version of the repository development branch.  For the ``ufs-weather-model`` repository, this is the “develop” branch.  From this branch, you will create a new branch, and add your development there:
+5. After running ``manage_externals``, a copy of the ``ufs-weather-model`` repository specified in ``Externals.cfg`` has been created on your local machine within your `ufs-srweather-app` clone. To begin a new development effort, you will need to start with the latest version of the repository development branch.  For the ``ufs-weather-model`` repository, this is the `develop` branch.  From this branch, you will create a new branch, and add your development there:
    ```shell
     cd sorc/ufs-weather-model
     git branch -a
@@ -82,6 +82,6 @@ Development of the UFS Short-Range Weather App and its subcomponents, such as th
     ```
 You are ready to begin development by modifying or adding files.
 
-Guidelines for code development in the ``ufs-srweather-app`` repository is [here](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide).
+Guidelines for code development in the ``ufs-srweather-app`` repository is available in the [SRW App Contributor's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html).
 
-Information about code development in the UFS Weather Model is [here](https://github.com/ufs-community/ufs-weather-model/wiki/Developing-Code).
+Information about code development in the UFS Weather Model is [available here](https://github.com/ufs-community/ufs-weather-model/wiki/Developing-Code).

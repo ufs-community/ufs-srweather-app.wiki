@@ -67,7 +67,7 @@ Development of the UFS Short-Range Weather App and its subcomponents, such as th
        upstream        https://github.com/ufs-community/ufs-weather-model (fetch)
        upstream        https://github.com/ufs-community/ufs-weather-model (push)
     ```
-    Check that you are on the develop branch:
+    Check that you are on the `develop` branch:
     ```shell
     git branch -a
         * develop

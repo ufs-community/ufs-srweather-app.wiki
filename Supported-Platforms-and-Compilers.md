@@ -1,6 +1,6 @@
 Four levels of support have been defined for the UFS Short Range Weather (SRW) App. The four testing level definitions are:
 
-* Level 1 (Pre-configured): Libraries built and available in central location, code builds, full testing of model
+* Level 1 (Preconfigured): Libraries built and available in central location, code builds, full testing of model
 * Level 2 (Configurable): Libraries and code builds (but no central location for the libraries), full testing of model
 * Level 3 (Limited test platforms): Libraries and code builds, limited testing of the model
 * Level 4 (Build only platforms): Libraries and code build, no tests with running the model							

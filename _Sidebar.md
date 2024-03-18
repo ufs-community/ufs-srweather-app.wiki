@@ -5,9 +5,11 @@
 
 ### [[Supported Platforms and Compilers|https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers]]
 
-### [Announcements](Announcements)
+### [Getting Started](https://github.com/ufs-community/ufs-srweather-app/wiki#getting-started)
 
-### [Release Notes and Known Bugs](Release-Notes-and-Known-Bugs)
+### [Releases](https://github.com/ufs-community/ufs-srweather-app/releases)
+
+### [Announcements](Announcements)
 
 ### Developer Information
  * [Getting Started for Developers](Getting-Started-for-Developers)

@@ -19,8 +19,6 @@
 
 ### [Air Quality Modeling (aqm_dev)](https://github.com/ufs-community/ufs-srweather-app/wiki/Air-Quality-Modeling)
 
-### [[Graduate Student Test|https://ufscommunity.org/science/gst/]]
-
 ### Other platform notes
  * [[Stable Tag of Regional Workflow for EMC]]
  * [[Getting Started on Stampede|https://github.com/ywangwof/ufs-srweather-app/wiki/Getting-Started-on-Stampede]]
@@ -30,6 +28,7 @@
  * [[UFS|https://github.com/ufs-community/ufs/wiki]]
 
 #### Applications & Workflows
+ * [[UFS offline Land Data Assimilation (DA) System|https://github.com/ufs-community/land-DA_workflow/wiki]]
  * [[UFS Medium-Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
  * [[Global Workflow|https://github.com/NOAA-EMC/global-workflow/wiki]]
 
@@ -39,5 +38,5 @@
  * [[UFS Hurricane Analysis and Forecast System Model|https://github.com/hafs-community/HAFS/wiki]]
 
 #### Utilities
- * [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack) - builds bundled library dependencies using a script-based method
  * [spack-stack](https://github.com/NOAA-EMC/spack-stack) - builds bundled library dependencies using a Spack-based package installation method
+ * [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack) - builds bundled library dependencies using a script-based method - soon to be deprecated

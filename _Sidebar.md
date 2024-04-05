@@ -7,6 +7,8 @@
 
 ### [Getting Started](https://github.com/ufs-community/ufs-srweather-app/wiki#getting-started)
 
+### [Known Issues](https://github.com/ufs-community/ufs-srweather-app/wiki/Known-Issues)
+
 ### [Releases](https://github.com/ufs-community/ufs-srweather-app/releases)
 
 ### [Announcements](Announcements)

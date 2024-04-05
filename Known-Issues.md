@@ -22,3 +22,4 @@ This page documents known issues (and their workarounds, if any) on the SRW App 
   conda deactivate
   module unload wflow_hera
   ```
+* Hercules and Gaea do not automatically load a version of python in their default environments. Users will need to run `module load python` on those machines or use `module restore` if they previously updated their default environment to include python.

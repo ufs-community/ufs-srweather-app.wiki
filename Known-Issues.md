@@ -7,6 +7,8 @@ This page documents known issues (and their workarounds, if any) on the SRW App 
 ## Known Issues
 * See [Issues](https://github.com/ufs-community/ufs-srweather-app/issues) that have a `bug` label for details on specific bugs. 
 
+* Hercules and Gaea do not automatically load a version of Python in their default environments. Users will need to run `module load python` on those machines or use `module restore` if they previously updated their default environment to include python.
+
 * If users attempt to build the SRW App code while the SRW workflow module is loaded, the SRW executables may fail to build, showing "undefined reference" errors, such as:
   ```
   [ 14%] Building C object sorc/fre-nctools.fd/shared_lib/CMakeFiles/shared_lib.dir/tool_util.c.o
@@ -22,4 +24,3 @@ This page documents known issues (and their workarounds, if any) on the SRW App 
   conda deactivate
   module unload wflow_hera
   ```
-* Hercules and Gaea do not automatically load a version of python in their default environments. Users will need to run `module load python` on those machines or use `module restore` if they previously updated their default environment to include python.

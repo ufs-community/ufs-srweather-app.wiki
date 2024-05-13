@@ -1,7 +1,9 @@
 # Guidelines for Code Managers and Reviewers
 
 ## Important Note
-**For all reviewers** - only approve a pull request if are fine with the changes as they are.  If changes are desired or required, please don't toggle the Approve option in the review.
+**For all reviewers** - Reviewers should only approve a pull request if they are content with the proposed code changes as-is.  If changes are desired or required, please do not toggle the _Approve_ option in the review.
+
+The Joint Effort for Data assimilation Integration (JEDI) provides an [overview of code reviews](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/working-practices/reviewing-code.html), including their purpose, benefits, and what to look for when reviewing code. SRW-specific code review standards are described below. 
 
 ## General
 * Is the developer's branch updated to HEAD of ``develop``?
@@ -11,7 +13,7 @@
 * Is required documentation included in the PR? 
 
 ## Code
-* Does the code contribution follow the Code and Configuration Standards laid out in the Contributor's Guide wiki? For example: 
+* Does the code contribution follow the [Code and Configuration Standards](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/code-configuration-standards.html) laid out in the Contributor's Guide? For example: 
    * Externals point to appropriate hash of authoritative repositories.
    * Platform-specific settings are handled only through configuration and modulefiles, not in code or scripts.
    * Components build using the common modules located in the ``modulefiles/srw_common.lua`` file.
@@ -22,10 +24,10 @@
 
 ## Testing
 * Has the PR been sufficiently tested? 
-   * Was at least one end-to-end test run on at least one supported platform? 
+   * Was at least one workflow end-to-end (WE2E) test run on at least one supported platform? 
    * Has all new functionality been tested explicitly? 
    * Which platform(s) did the user test on?/Which platforms still require testing?
-   * Did the user run the fundamental test suite? (Code manager discretion: in minor PRs, running a subset of tests may be acceptable.) 
+   * Did the user run the fundamental test suite on at least one supported platform? (Code manager discretion: in minor PRs, running a subset of tests may be acceptable.) 
    * Which (if any) comprehensive tests were run? (Code manager discretion whether to require some/all comprehensive tests.)
 
 ## Testing requirements before merging a PR into develop

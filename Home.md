@@ -1,6 +1,6 @@
 # Welcome to the UFS Short-Range Weather (SRW) Application Wiki!
 
-#### See the [SRW App v2.2.0 release page](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0) for information on the most recent SRW App release, which took place on October 31, 2023. It corresponds to the [ufs-srw-v2.2.0](https://github.com/ufs-community/ufs-srweather-app/tree/ufs-srw-v2.2.0) tag (e2ea410) off of the [release/public-v2.2.0](https://github.com/ufs-community/ufs-srweather-app/tree/release/public-v2.2.0) branch. For a guide to building and running the SRW App v2.2.0, view the [SRW App User's Guide](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.2.0/). Visit the [NOAA EPIC website](https://epic.noaa.gov/ufs-short-range-weather-application-v2-2-0-release/) for more information about the release.
+#### See the [SRW App v2.2.0 release page](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0) for information on the most recent SRW App release, which took place on October 31, 2023. It corresponds to the [ufs-srw-v2.2.0](https://github.com/ufs-community/ufs-srweather-app/tree/ufs-srw-v2.2.0) tag (e2ea410) off of the [release/public-v2.2.0](https://github.com/ufs-community/ufs-srweather-app/tree/release/public-v2.2.0) branch. For a guide to building and running the SRW App v2.2.0, view the [SRW App v2.2.0 User's Guide](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.2.0/). Visit the [NOAA EPIC website](https://epic.noaa.gov/ufs-short-range-weather-application-v2-2-0-release/) for more information about the release.
 
 This repository contains the model code and external links needed to build the UFS Short-Range Weather Application, which focuses on predictions of atmospheric behavior from less than an hour to about two days. The application includes a user-friendly workflow, with pre-processing (preparation of inputs), a forecast model, and post-processing. The forecast model used in this application is the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki).
 
@@ -15,19 +15,19 @@ This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-srwe
 
 Before running the Short-Range Weather (SRW) Application, users should determine which of the four [levels of support](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Derecho). Level 3 & 4 systems include certain personal computers or non-NOAA-affiliated HPC systems. 
 
-The Quick Start Chapter provided in the [User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/) is an excellent place for new users to begin. It provides details on how to clone the SRW App, build it, and run a forecast. 
+The [Quick Start Chapter](https://ufs-srweather-app.readthedocs.io/en/develop/UsersGuide/BuildingRunningTesting/Quickstart.html) provided in the [User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/) is an excellent place for new users to begin. It provides details on how to clone the SRW App, build it, and run a forecast. 
 
 ## Documentation and User Support
 The SRW App User's Guide has the most comprehensive information on the SRW App, including links to more thorough technical documentation for its components. Users may need different versions of the User's Guide depending on their goals:
 
 | Version | Description |
 | :---    | :--- |
-| [Develop Branch/Latest](https://ufs-srweather-app.readthedocs.io/en/develop) | Documentation for the head of the development branch. This may have gaps and errors. |
+| [Develop Branch](https://ufs-srweather-app.readthedocs.io/en/develop) | Documentation for the head of the development branch. This may have gaps and errors. |
 | [Release v2.2.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.2.0/) | Documentation for the most recent release (v2.2.0). |
 | [Release v2.1.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.1.0/) | Documentation for the v2.1.0 release. |
-| [Release v2.0.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2/) | Documentation for the v2.0.0 release. |
-| [Release v1.0.1](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1) | Documentation for the v1.0.1 release. |
-| [Release v1.0.0](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0) | Documentation for the v1.0.0 release. |
+| [Release v2.0.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2/) | Documentation for the v2.0.0 release (no longer supported). |
+| [Release v1.0.1](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1) | Documentation for the v1.0.1 release (no longer supported). |
+| [Release v1.0.0](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.0) | Documentation for the v1.0.0 release (no longer supported). |
 
 Users can also get expert help through the UFS Community Forums.
 
@@ -35,7 +35,7 @@ Users can also get expert help through the UFS Community Forums.
 
 ## Information for Code Developers and Reviewers
 
-- The [SRW Hierarchical Repository Structure](https://github.com/ufs-community/ufs-srweather-app/wiki/SRW-Hierarchical-Repository-Structure-and-Code-Contribution-Information) page provides information on the SRW App structure, its submodules, and points of contact for each. 
+- The [SRW App Hierarchical Repository Structure](https://github.com/ufs-community/ufs-srweather-app/wiki/SRW-Hierarchical-Repository-Structure-and-Code-Contribution-Information) page provides information on the SRW App structure, its submodules, and points of contact for each. 
 - The [Code Contributor's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html) describes how to contribute and test code for the `ufs-srweather-app` repository. Among other topics, it includes: 
   - A chapter on [Working with Git Submodules](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/git-submodules.html) 
   - An [overview of the PR process](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/contributing.html#fork-and-pr-overview)

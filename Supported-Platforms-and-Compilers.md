@@ -11,16 +11,16 @@ Generally, Level 1 & 2 systems are restricted to those with access through NOAA 
 
 Pre-configured platforms are platforms where all of the required software libraries for building community releases of UFS models and applications are available in a central place via spack-stack (or its predecessor, HPC-Stack). Applications and models are expected to build and run out of the box. Users must have access to these systems in order to use them.
 
-| Platform            | Compiler/Compiler suite | HPC-Stack/spack-stack Installation | System Documentation                                                |
+| Platform            | Compiler/Compiler suite | spack-stack Installation | System Documentation                                                |
 |---------------------|-------------------------|------------------------------------|-----------------------------------|
-| Derecho             | Intel Classic 2023.0.0 | /glade/work/epicufsrt/contrib/derecho/hpc-stack/intel-classic-2023.0.0/modulefiles/stack | https://arc.ucar.edu/knowledge_base/74317833 |
-| Gaea (C5) | Intel 2023.1.0 | /lustre/f2/dev/wpo/role.epic/contrib/spack-stack/c5/spack-stack-1.4.1/envs/unified-env-intel-2023.1.0/install/modulefiles/Core | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs* |
-| Hera (Intel)        | Intel 2021.5.0  | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php*                   |
-| Hera (GNU) | GNU 9.2.0 | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php*                   |
-| Hercules | Intel 2021.7.1 | /work/noaa/epic/role-epic/spack-stack/hercules/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page* |
-| Jet (x-jet)         | Intel 2021.5.0  | /mnt/lfs4/HFIP/hfv3gfs/role.epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start*              |
-| Orion               | Intel 2022.0.2  | /work/noaa/epic/role-epic/spack-stack/spack-stack-1.4.1/envs/unified-env/install/modulefiles/Core | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page*        |                                                       
-| NOAA Cloud  | Intel oneAPI   | /contrib/EPIC/spack-stack/spack-stack-1.4.1/envs/unified-dev/install/modulefiles/Core | https://clouddocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page*   |
+| Derecho             | Intel 2021.10.0 | /glade/work/epicufsrt/contrib/spack-stack/derecho/spack-stack-1.5.1/envs/unified-env/install/modulefiles/Core | https://arc.ucar.edu/knowledge_base/74317833 |
+| Gaea (C5) | Intel 2023.1.0 | /ncrc/proj/epic/spack-stack/spack-stack-1.5.1/envs/unified-env/install/modulefiles/Core | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs* |
+| Hera (Intel)        | Intel 2021.5.0  | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.5.1/envs/unified-env-rocky8/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php*                   |
+| Hera (GNU) | GNU 9.2.0 | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.5.1/envs/unified-env-rocky8/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php*                   |
+| Hercules | Intel 2021.9.0 | /work/noaa/epic/role-epic/spack-stack/hercules/spack-stack-1.5.1/envs/unified-env/install/modulefiles/Core | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page* |
+| Jet (x-jet)         | Intel 2021.5.0  | /mnt/lfs4/HFIP/hfv3gfs/role.epic/spack-stack/spack-stack-1.5.1/envs/unified-env-rocky8/install/modulefiles/Core | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start*              |
+| Orion               | Intel 2022.0.2  | /work/noaa/epic/role-epic/spack-stack/orion/spack-stack-1.5.1/envs/unified-env/install/modulefiles/Core | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page*        |                                                       
+| NOAA Cloud  | Intel oneAPI   | /contrib/spack-stack/spack-stack-1.5.1/envs/unified-env/install/modulefiles/Core | https://clouddocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page*   |
 
 \* Requires NOAA CAC or username/password access
 

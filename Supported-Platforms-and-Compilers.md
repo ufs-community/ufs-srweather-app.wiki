@@ -36,12 +36,12 @@ Configurable platforms are platforms where HPC-Stack or spack-stack are not avai
 
 On limited-test platforms, the required libraries build and the model builds, but only limited testing has been done with running the model.
  
-| Platform                          | Compilers used                      |
-|-----------------------------------|-------------------------------------|
-| MacOS/x86_64 Monterey 12.6.3      | GNU compiler suite v12.3.0          |
-| MacOS/arm64 Ventura 13.0.1        | GNU compiler suite v12.3.0          |
-| Linux CentOS 7                    | Intel compilers 2021.5              |
-| Linux Ubuntu 20.04                | GNU compiler suite 10.3.0           |
+| Platform                          | Compilers used                      | MPI |
+|-----------------------------------|-------------------------------------|-----|
+| MacOS/x86_64 Monterey 12.6.3      | GNU compiler suite v12.3.0          | openmpi/1.4.5 |
+| MacOS/arm64 Ventura 13.0.1        | GNU compiler suite v12.3.0          | openmpi/1.4.5 |
+| Linux CentOS 7                    | Intel compilers 2021.5              | impi/2021.3.0 |
+| Linux Ubuntu 20.04                | GNU compiler suite 10.3.0           | |
 
 
 ## Support Level 4:  Build Only Platforms

@@ -9,7 +9,7 @@ Generally, Level 1 & 2 systems are restricted to those with access through NOAA 
 
 ## Support Level 1:  Pre-Configured Platforms
 
-Pre-configured platforms are platforms where all of the required software libraries for building community releases of UFS models and applications are available in a central place via spack-stack (or its predecessor, HPC-Stack). Applications and models are expected to build and run out of the box. Users must have access to these systems in order to use them.
+Pre-configured platforms are platforms where all of the required software libraries for building community releases of UFS models and applications are available in a central place via spack-stack. Applications and models are expected to build and run out of the box. Users must have access to these systems in order to use them.
 
 | Platform            | Compiler/Compiler suite | spack-stack Installation | System Documentation                                                |
 |---------------------|-------------------------|------------------------------------|-----------------------------------|

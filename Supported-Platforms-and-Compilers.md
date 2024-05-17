@@ -14,7 +14,7 @@ Pre-configured platforms are platforms where all of the required software librar
 | Platform            | Compiler/Compiler suite | spack-stack Installation | System Documentation                                                |
 |---------------------|-------------------------|------------------------------------|-----------------------------------|
 | Derecho             | Intel 2021.10.0 | /glade/work/epicufsrt/contrib/spack-stack/derecho/spack-stack-1.5.1/envs/unified-env/install/modulefiles/Core | https://arc.ucar.edu/knowledge_base/74317833 |
-| Gaea (C5) | Intel 2023.1.0 | /ncrc/proj/epic/spack-stack/spack-stack-1.5.1/envs/unified-env/install/modulefiles/Core | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs* |
+| Gaea (C5) | Intel Classic 2023.1.0 | /ncrc/proj/epic/spack-stack/spack-stack-1.5.1/envs/unified-env/install/modulefiles/Core | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs* |
 | Hera (Intel)        | Intel 2021.5.0  | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.5.1/envs/unified-env-rocky8/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php*                   |
 | Hera (GNU) | GNU 9.2.0 | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.5.1/envs/unified-env-rocky8/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php*                   |
 | Hercules | Intel 2021.9.0 | /work/noaa/epic/role-epic/spack-stack/hercules/spack-stack-1.5.1/envs/unified-env/install/modulefiles/Core | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page* |

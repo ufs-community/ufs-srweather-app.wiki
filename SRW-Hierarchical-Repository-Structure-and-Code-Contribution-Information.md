@@ -7,8 +7,8 @@ This map of the Unified Forecast System (UFS) Short-Range Weather (SRW) Applicat
 ### `ufs-srweather-app` and submodules
 #### [ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)
 This repository contains model code and external links needed to build the UFS SRW Application, which focuses on predictions of atmospheric behavior from less than an hour to about two days.
-- **Submodules:** [ufs-weather-model](#ufs-weather-model), [ufs_utils](#ufs_utils), [UPP](#UPP), [NEXUS](#NEXUS), [aqm-utils](#aqm-utils), [workflow-tools](#workflow-tools) 
-- **Code Contribution:** `ufs-srweather-app` follows the Gitflow development process. The [Contributor’s Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Contributor's-Guide) contains detailed information on forking the repository, opening an issue, and submitting a pull request for contributing to the `ufs-srweather-app` repository.
+- **Submodules:** [ufs-weather-model](#ufs-weather-model), [UFS_UTILS](#ufs_utils), [UPP](#UPP), [NEXUS](#NEXUS), [aqm-utils](#aqm-utils)
+- **Code Contribution:** `ufs-srweather-app` follows the Gitflow development process. The [Contributor’s Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html) contains detailed information on forking the repository, opening an issue, and submitting a pull request for contributing to the `ufs-srweather-app` repository.
 - **Point of Contact**
   For general questions or troubleshooting help, please open a [GitHub Discussion](https://github.com/ufs-community/ufs-srweather-app/discussions/categories/q-a). To report a verifiable bug in the code, file a [GitHub Issue](https://github.com/ufs-community/ufs-srweather-app/issues/new/choose). Code Manager: Michael Lueken (michael.lueken@noaa.gov)
 
@@ -16,23 +16,23 @@ This repository contains model code and external links needed to build the UFS S
 The `ufs-weather-model` repository contains the model code and external links needed to build the UFS atmospheric model and associated components.
 
 - **Parent:** [ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)
-- **Submodules:** [AQM](#AQM), [CDEPS](#CDEPS), [CICE](#CICE), [CMakeModules](#CMakeModules), [CMEPS](#CMEPS), [FV3ATM](#FV3ATM), [GOCART](#GOCART), [HYCOM](#HYCOM), [MOM6](#MOM6), [NOAHMP](#NOAHMP), [WW3](#WW3), [stochastic_physics](#stochastic_physics), 
+- **Submodules:** [AQM](#AQM), [CDEPS](#CDEPS), [CICE](#CICE), [CMakeModules](#CMakeModules), [CMEPS](#CMEPS), [FV3ATM](#FV3ATM), [GOCART](#GOCART), [HYCOM](#HYCOM), [MOM6](#MOM6), [NOAHMP](#NOAHMP), [WW3](#WW3), [stochastic_physics](#stochastic_physics) 
 - **Code Contribution:** Information on the commit queue and checking out the latest code can be found on the [UFS Weather Model wiki](https://github.com/ufs-community/ufs-weather-model/wiki#developer-information).
-- **Point of Contact:** For general questions or troubleshooting help, please open a [GitHub Discussion](https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a). To report a verifiable bug in the code, file a [GitHub Issue](https://github.com/ufs-community/ufs-weather-model/issues/new/choose). Code Manager: Jong Kim (jong.kim@noaa.gov)
+- **Point of Contact:** For general questions or troubleshooting help, please open a [GitHub Discussion](https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a). To report a verifiable bug in the code, file a [GitHub Issue](https://github.com/ufs-community/ufs-weather-model/issues/new/choose). Community Code Manager: Jong Kim (jong.kim@noaa.gov)
 
-#### [ufs_utils](https://github.com/ufs-community/UFS_UTILS)
+#### [UFS_UTILS](https://github.com/ufs-community/UFS_UTILS)
 `UFS_UTILS` contains preprocessing utilities for the UFS. 
 - **Parent:** [ufs-srweather-app](#ufs-srweather-app)
 - **Submodules:** [ccpp-physics@3a306a4](#ccpp-physics)
-- **Code Contribution:** `ufs_utils` follows the Gitflow development process. The [UFS-UTILS wiki](https://github.com/ufs-community/UFS_UTILS/wiki/3.-Checking-out-code-and-making-changes) provides detailed information on forking the repository, opening an issue, and submitting a pull request for contributing to the `ufs_utils` repository.
+- **Code Contribution:** `UFS_UTILS` follows the Gitflow development process. The [UFS_UTILS wiki](https://github.com/ufs-community/UFS_UTILS/wiki/3.-Checking-out-code-and-making-changes) provides detailed information on forking the repository, opening an issue, and submitting a pull request for contributing to the `UFS_UTILS` repository.
 - **Point of Contact:** For general questions or debugging help, please open a [GitHub Issue](https://github.com/ufs-community/UFS_UTILS/issues). Code managers: George Gayno (george.gayno@noaa.gov); Jeff Beck (jeff.beck@noaa.gov); Larissa Reames (larissa.reames@noaa.gov)
 
 #### [UPP](https://github.com/NOAA-EMC/UPP)
 The Unified Post Processor is a software package designed to generate useful products from raw model output.
 
-- **Parent:** [ufs-srweather-app](#ufs-srweather-app), [FV3ATM](https://github.com/NOAA-EMC/fv3atm)
+- **Parent:** [ufs-srweather-app](#ufs-srweather-app), [fv3atm](https://github.com/NOAA-EMC/fv3atm)
 - **Code Contribution:** The [UPP Code Development Guidelines](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development) contain detailed information on forking the repository, opening an issue, and submitting a pull request for contributing to the UPP repository.
-- **Point of Contact:** Visit the current [list of code managers](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development) on the UPP wiki.
+- **Point of Contact:** View the current [list of code managers](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development#code-managers) on the UPP wiki.
 
 #### [NEXUS](https://github.com/noaa-oar-arl/NEXUS)
 The NOAA Emission and eXchange Unified System (NEXUS) is an emissions processing system developed at the NOAA Air Resources Laboratory (ARL) for use with regional and global UFS atmospheric composition models.
@@ -48,13 +48,6 @@ AQM Utilities (AQM-utils) includes the utility executables and python scripts to
 - **Parent:** [ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)
 - **Code Contribution:** Issues can be opened [here](https://github.com/NOAA-EMC/AQM-utils/issues).
 - **Point of Contact:** Chan-Hoo Jeon (chan-hoo.jeon@noaa.gov)
-
-#### [workflow-tools](https://github.com/ufs-community/workflow-tools)
-Unified Workflow tools for use with UFS applications and beyond.
-
-- **Parent:** [ufs-srweather-app](#ufs-srweather-app)
-- **Code Contribution:** The [Unifed Workflow Contributor’s Guide](https://unified-workflow.readthedocs.io/en/latest/Contributors_Guide/index.html) contains detailed information on forking the repository, opening an issue, creating a feature branch, and submitting a pull request to contribute to the `workflow-tools` repository.
-- **Point of Contact:** Christina Holt (christina.holt@noaa.gov)
 
 ### `ufs-weather-model` submodules
 #### [FV3ATM](https://github.com/NOAA-EMC/fv3atm)

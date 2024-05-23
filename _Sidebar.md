@@ -31,13 +31,13 @@
 
 #### Applications & Workflows
  * [[UFS offline Land Data Assimilation (DA) System|https://github.com/ufs-community/land-DA_workflow/wiki]]
- * [[UFS Medium-Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
  * [[Global Workflow|https://github.com/NOAA-EMC/global-workflow/wiki]]
+ * [[UFS Hurricane Analysis and Forecast System|https://github.com/hafs-community/HAFS/wiki]]
+ * [[UFS Medium-Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]] (no longer supported)
 
 #### Models
  * [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]
  * [[UFS Subseasonal to Seasonal Model|https://github.com/ufs-community/ufs-s2s-model/wiki]]
- * [[UFS Hurricane Analysis and Forecast System Model|https://github.com/hafs-community/HAFS/wiki]]
 
 #### Utilities
  * [spack-stack](https://github.com/NOAA-EMC/spack-stack) - builds bundled library dependencies using a Spack-based package installation method

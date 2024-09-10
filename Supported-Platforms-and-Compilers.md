@@ -14,13 +14,13 @@ Pre-configured platforms are platforms where all of the required software librar
 | Platform            | Compiler/Compiler suite | spack-stack Installation | System Documentation                                                |
 |---------------------|-------------------------|------------------------------------|-----------------------------------|
 | Derecho             | Intel 2021.10.0 | /glade/work/epicufsrt/contrib/spack-stack/derecho/spack-stack-1.6.0/envs/unified-env/install/modulefiles/Core | https://arc.ucar.edu/knowledge_base/74317833 |
-| Gaea (C5) | Intel Classic 2023.1.0 | /ncrc/proj/epic/spack-stack/spack-stack-1.6.0/envs/unified-env/install/modulefiles/Core | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs* |
-| Hera (Intel)        | Intel 2021.5.0  | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.6.0/envs/unified-env-rocky8/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php*                   |
-| Hera (GNU) | GNU 13.3.0 | /scratch2/NCEPDEV/stmp1/role.epic/spack-stack/spack-stack-1.6.0_gnu13/envs/ufs-wm-srw-rocky8/install/modulefiles/Core | https://heradocs.rdhpcs.noaa.gov/wiki/index.php*                   |
-| Hercules | Intel 2021.9.0 | /work/noaa/epic/role-epic/spack-stack/hercules/spack-stack-1.6.0/envs/unified-env/install/modulefiles/Core | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page* |
-| Jet (x-jet)         | Intel 2021.5.0  | /mnt/lfs4/HFIP/hfv3gfs/role.epic/spack-stack/spack-stack-1.6.0/envs/unified-env-rocky8/install/modulefiles/Core | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start*              |
-| Orion               | Intel 2021.9.0  | /work/noaa/epic/role-epic/spack-stack/orion/spack-stack-1.6.0/envs/unified-env-rocky9/install/modulefiles/Core | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page*        |                                                       
-| NOAA Cloud  | Intel oneAPI   | /contrib/spack-stack/spack-stack-1.6.0/envs/unified-env/install/modulefiles/Core | https://clouddocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page*   |
+| Gaea (C5) | Intel Classic 2023.1.0 | /ncrc/proj/epic/spack-stack/spack-stack-1.6.0/envs/unified-env/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/gaea_user_guide.html |
+| Hera (Intel)        | Intel 2021.5.0  | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.6.0/envs/unified-env-rocky8/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/hera_user_guide.html |
+| Hera (GNU) | GNU 13.3.0 | /scratch2/NCEPDEV/stmp1/role.epic/spack-stack/spack-stack-1.6.0_gnu13/envs/ufs-wm-srw-rocky8/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/hera_user_guide.html |
+| Hercules | Intel 2021.9.0 | /work/noaa/epic/role-epic/spack-stack/hercules/spack-stack-1.6.0/envs/unified-env/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/MSU-HPC_user_guide.html |
+| Jet (x-jet)         | Intel 2021.5.0  | /mnt/lfs4/HFIP/hfv3gfs/role.epic/spack-stack/spack-stack-1.6.0/envs/unified-env-rocky8/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/jet_user_guide.html |
+| Orion               | Intel 2021.9.0  | /work/noaa/epic/role-epic/spack-stack/orion/spack-stack-1.6.0/envs/unified-env-rocky9/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/MSU-HPC_user_guide.html |                                                       
+| NOAA Cloud  | Intel oneAPI   | /contrib/spack-stack/spack-stack-1.6.0/envs/unified-env/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/cloud_user_guide.html |
 
 \* Requires NOAA CAC or username/password access
 

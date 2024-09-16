@@ -7,7 +7,7 @@ This page documents known issues (and their workarounds, if any) on the SRW App 
 ## Known Issues
 * See [Issues](https://github.com/ufs-community/ufs-srweather-app/issues) that have a `bug` label for details on specific bugs. 
 
-* Hercules and Gaea do not automatically load a version of Python in their default environments. Users will need to run `module load python` on those machines or use `module restore` if they previously updated their default environment to include python.
+* Hercules and Gaea do not automatically load a version of Python in their default environments. Users will need to run `module load python` on those machines or use `module restore` if they previously updated their default environment to include Python.
 
 * If users attempt to build the SRW App code while the SRW workflow module is loaded, the SRW executables may fail to build, showing "undefined reference" errors, such as:
   ```

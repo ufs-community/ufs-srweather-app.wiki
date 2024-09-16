@@ -1,6 +1,6 @@
 ## Getting started for developers
 
-Development of the UFS Short-Range Weather App and its subcomponents, such as the `ufs-weather-model`, is typically done on a user's fork. A fork is a copy of the authoritative repository and allows the user to make code changes without affecting the original repository. To set up for development work, a user will need to:
+Development of the UFS Short-Range Weather (SRW) Application (App) and its components, such as the `ufs-weather-model`, is typically done on a user's fork. A fork is a copy of the authoritative repository and allows the user to make code changes without affecting the original repository. To set up for development work, a user will need to:
 
 1. [Create a GitHub account](https://epic.noaa.gov/wp-content/uploads/2023/11/Registration-and-Posting-on-the-UFS-Community-GitHub-Repository.pdf)
 

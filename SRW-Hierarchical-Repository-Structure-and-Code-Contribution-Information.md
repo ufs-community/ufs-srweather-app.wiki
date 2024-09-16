@@ -1,5 +1,5 @@
 ## Hierarchical Repository Structure of the Short-Range Weather App and Its Submodules
-This map of the Unified Forecast System (UFS) Short-Range Weather (SRW) Application (App) and its submodules is up to date as of 05/22/2023; it is recommended that developers using the SRW App check the `Externals.cfg` file or the `.gitmodule` file in the root directory for the most recent submodules and their current hashes/branches. 
+This map of the Unified Forecast System (UFS) Short-Range Weather (SRW) Application (App) and its submodules is up to date as of 09/16/2024; it is recommended that developers using the SRW App check the `Externals.cfg` file or the `.gitmodules` file in the root directory for the most recent submodules and their current hashes/branches. 
 
 <img src='OtherImages/SRW-Hierarchical-Repo-Structure.png' width='75%'>
 
@@ -40,18 +40,18 @@ The NOAA Emission and eXchange Unified System (NEXUS) is an emissions processing
 - **Parent:** [ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)
 - **Submodules:** [HEMCO](https://github.com/geoschem/HEMCO)
 - **Code Contribution:** Issues can be opened [here](https://github.com/noaa-oar-arl/NEXUS/issues).
-- **Point of Contact:** Raffaele Montuoro: raffaele.montuoro@noaa.gov; Barry Baker (barry.baker@noaa.gov)
+- **Points of Contact:** Raffaele Montuoro (raffaele.montuoro@noaa.gov); Barry Baker (barry.baker@noaa.gov)
 
 #### [aqm-utils](https://github.com/NOAA-EMC/AQM-utils)
 AQM Utilities (AQM-utils) includes the utility executables and Python scripts to run SRW-AQM (Online-CMAQ).
 
 - **Parent:** [ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)
 - **Code Contribution:** Issues can be opened [here](https://github.com/NOAA-EMC/AQM-utils/issues).
-- **Point of Contact:** Chan-Hoo Jeon (chan-hoo.jeon@noaa.gov)
+- **Point of Contact:** Brian Curtis (brian.curtis@noaa.gov)
 
 ### `ufs-weather-model` submodules
 #### [fv3atm](https://github.com/NOAA-EMC/fv3atm)
-Contains a driver and key subcomponents of the atmospheric component of NOAA’s UFS Weather Model.
+Contains a driver and key subcomponents of NOAA’s UFS Weather Model atmospheric component.
 
 - **Parent:** [ufs-weather-model](#ufs-weather-model)
 - **Submodules:** [ccpp-physics](#ccpp-physics)
@@ -79,7 +79,7 @@ Common CMake modulefiles used by Spack and CMake to find dependencies
 Community Mediator for Earth Prediction Systems is a [mediator](https://ufs-weather-model.readthedocs.io/en/latest/Glossary.html#term-Mediator) component for coupling Earth system model components.
 
 - **Parent:** [ufs-weather-model](#ufs-weather-model)
-- **Code Contribution:** Issues can be opened [here](https://github.com/NOAA-EMC/CMEPS/issues).
+- **Code Contribution:** Issues can be opened [here](https://github.com/NOAA-EMC/CMEPS/issues). This repository is forked from the [authoritative ESCOMP/CMEPS repository](https://github.com/ESCOMP/CMEPS). Issues for the authoritative repository can be opened [here](https://github.com/ESCOMP/CMEPS/issues).
 
 #### [HYCOM](https://github.com/NOAA-EMC/HYCOM-src)
 Hybrid Coordinate Ocean Model source code.

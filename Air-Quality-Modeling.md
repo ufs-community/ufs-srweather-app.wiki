@@ -1,4 +1,4 @@
-This page is for the `aqm_dev` branch based on the production/AQM.v7 implementation. This is available on `WCOSS2`, `Hera`, `Orion`, and `Hercules` as of 12/17/2023.
+This page is for the `aqm_dev` branch based on the production/AQM.v7 implementation. This is available on `WCOSS2`, `Hera`, `Orion`, and `Hercules` as of 12/17/2023. Note that instructions on Hera/Orion/Hercules may not work as indicated below due to platform updates that have occurred since December 2023. 
 
 ### Quick Start Guide
 1. Clone the "**aqm_dev**" branch of the authoritative repository: 

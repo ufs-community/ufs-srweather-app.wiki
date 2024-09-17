@@ -41,4 +41,3 @@
 
 #### Utilities
  * [spack-stack](https://github.com/NOAA-EMC/spack-stack) - builds bundled library dependencies using a Spack-based package installation method
- * [HPC-Stack](https://github.com/NOAA-EMC/hpc-stack) - builds bundled library dependencies using a script-based method - soon to be deprecated

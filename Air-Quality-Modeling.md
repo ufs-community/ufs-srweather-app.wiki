@@ -8,11 +8,19 @@ This page is for the `main_aqm` branch to support Air Quality Modeling. This is 
    ```
 
 2. Build the app:
+   - Coupled Air Quality Modeling:
    ```
-   ./app_build.sh -p=[machine] -a=ATMAQ --extrn
+   ./manage_externals/checkout_externals -e Externals_aqm.cfg
+   ./app_build.sh -a=ATMAQ
    ```
-   where `[machine]` is `wcoss2`, `hera`, `orion`, or `hercules`.
+   where `[machine]` is `hera`, `orion`, or `hercules`.
 
+   - uncoupled Smoke and Dust:
+   ```
+   ./manage_externals/checkout_externals -e Externals_smoke_dust.cfg
+   ./app_build.sh
+   ```
+   where `[machine]` is `hera`, `orion`, or `hercules`.
 
 3. Set up the user-specific configuration:
    ```

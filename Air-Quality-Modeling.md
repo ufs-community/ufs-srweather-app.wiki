@@ -13,21 +13,19 @@ This page is for the `main_aqm` branch to support Air Quality Modeling. This is 
    ./manage_externals/checkout_externals -e Externals_aqm.cfg
    ./app_build.sh -a=ATMAQ
    ```
-   where `[machine]` is `hera`, `orion`, or `hercules`.
 
    - uncoupled Smoke and Dust:
    ```
    ./manage_externals/checkout_externals -e Externals_smoke_dust.cfg
    ./app_build.sh
    ```
-   where `[machine]` is `hera`, `orion`, or `hercules`.
 
 3. Set up the user-specific configuration:
    ```
-   cd ../ush
-   cp config.aqm.retro.[machine].yaml config.yaml
+   cd ../parm
+   cp config.[application].yaml config.yaml
    ```
-   where `[machine]` is `wcoss2`, `hera`, `orion`, or `hercules`.
+   where `[application]` is `aqm` for air quality modeling, or`smoke_dust` for smoke/dust modeling.
 
    Set the following parameters in `config.yaml` for the automatic initial-submission and re-submission by `cron`:
    ```
@@ -38,21 +36,15 @@ This page is for the `main_aqm` branch to support Air Quality Modeling. This is 
    This means that `cron` will submit the launch script every 3 minutes. Note that you should create your crontab with "crontab -e" first if this is your first time to use `cron`.
 
 4. Load the python environment for the workflow:
-- On WCOSS2:
-   ```
-   source ../versions/run.ver
-   module use ../modulefiles
-   module load wflow_wcoss2
-   ```
 
-- On Hera/Orion/Hercules:
+- On Hera:
    ```
    module purge
    module use ../modulefiles
    module load wflow_[machine]
    conda activate regional_workflow
    ```
-   where `[machine]` is `hera`, `orion`, `hercules`.
+   where `[machine]` is `hera`.
 
 5. Generate the workflow:
    ```

@@ -1,9 +1,9 @@
-This page is for the `aqm_dev` branch based on the production/AQM.v7 implementation. This is available on `WCOSS2`, `Hera`, `Orion`, and `Hercules` as of 12/17/2023. Note that instructions on Hera/Orion/Hercules may not work as indicated below due to platform updates that have occurred since December 2023. 
+This page is for the `main_aqm` branch to support Air Quality Modeling. This is available on `Hera` as of 10/01/2024. 
 
 ### Quick Start Guide
-1. Clone the "**aqm_dev**" branch of the authoritative repository: 
+1. Clone the "**main_aqm**" branch of the authoritative repository: 
    ```
-   git clone -b aqm_dev https://github.com/ufs-community/ufs-srweather-app.git
+   git clone -b main_aqm https://github.com/ufs-community/ufs-srweather-app.git
    cd ufs-srweather-app/sorc
    ```
 

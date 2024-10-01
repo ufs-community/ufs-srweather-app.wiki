@@ -8,13 +8,13 @@ This page is for the `main_aqm` branch to support Air Quality Modeling. This is 
    ```
 
 2. Build the app:
-   - Coupled Air Quality Modeling:
+   - Air Quality Modeling (coupled):
    ```
    ./manage_externals/checkout_externals -e Externals_aqm.cfg
    ./app_build.sh -a=ATMAQ
    ```
 
-   - uncoupled Smoke and Dust:
+   - Smoke and Dust (uncoupled):
    ```
    ./manage_externals/checkout_externals -e Externals_smoke_dust.cfg
    ./app_build.sh

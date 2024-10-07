@@ -20,7 +20,7 @@ Pre-configured platforms are platforms where all of the required software librar
 | Hercules | Intel 2021.9.0 | /work/noaa/epic/role-epic/spack-stack/hercules/spack-stack-1.6.0/envs/unified-env/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/MSU-HPC_user_guide.html |
 | Jet (x-jet)         | Intel 2021.5.0  | /contrib/spack-stack/spack-stack-1.6.0/envs/unified-env-rocky8/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/jet_user_guide.html |
 | Orion               | Intel 2021.9.0  | /work/noaa/epic/role-epic/spack-stack/orion/spack-stack-1.6.0/envs/unified-env-rocky9/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/MSU-HPC_user_guide.html |                                                       
-| NOAA Cloud  | Intel oneAPI   | /contrib/spack-stack/spack-stack-1.6.0/envs/unified-env/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/cloud_user_guide.html |
+| NOAA Cloud  | Intel oneAPI   | /contrib/spack-stack-rocky8/spack-stack-1.6.0/envs/ue-intel/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/cloud_user_guide.html |
 
 \* Requires NOAA CAC or username/password access
 

@@ -40,9 +40,9 @@ This page is for the `main_aqm` branch to support Air Quality Modeling. This is 
 - On Hera:
    ```
    module purge
+   source ../versions/run.ver_[machine]
    module use ../modulefiles
    module load wflow_[machine]
-   conda activate regional_workflow
    ```
    where `[machine]` is `hera`.
 

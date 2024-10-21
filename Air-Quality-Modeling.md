@@ -37,7 +37,7 @@ This page is for the `main_aqm` branch to support Air Quality Modeling (AQM) and
 
 4. Load the python environment for the workflow:
 
-- On Hera:
+- On Hera/Orion/Hercules:
    ```
    module purge
    source ../versions/run.ver_[machine]

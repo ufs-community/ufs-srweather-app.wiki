@@ -1,4 +1,4 @@
-This page is for the `main_aqm` branch to support Air Quality Modeling (AQM) and Smoke and Dust (SD). This is available on `Hera` as of 10/01/2024. 
+This page is for the `main_aqm` branch to support Air Quality Modeling (AQM) and Smoke and Dust (SD). This is available on `Hera`, `Orion`, and `Hercules` as of 10/31/2024. 
 
 ### Quick Start Guide
 1. Clone the "**main_aqm**" branch of the authoritative repository: 

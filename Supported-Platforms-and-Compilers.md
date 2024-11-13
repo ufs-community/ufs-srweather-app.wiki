@@ -1,6 +1,6 @@
 Four levels of support have been defined for the UFS Short-Range Weather (SRW) App. The four testing level definitions are:
 
-* Level 1 (Preconfigured): Libraries built and available in central location, code builds, full testing of model
+* Level 1 (Preconfigured): Libraries built and available in a central location, code builds, full testing of model
 * Level 2 (Configurable): Libraries and code builds (but no central location for the libraries), full testing of model
 * Level 3 (Limited test platforms): Libraries and code builds, limited testing of the model
 * Level 4 (Build only platforms): Libraries and code build, no tests with running the model							
@@ -34,7 +34,7 @@ Configurable platforms are platforms where HPC-Stack or spack-stack are not avai
 
 ## Support Level 3:  Limited Test Platforms
 
-On limited-test platforms, the required libraries build and the model builds, but only limited testing has been done with running the model.
+On limited-test platforms, the required libraries and the model are built, but only limited testing has been done with running the model.
  
 | Platform                          | Compilers used                      | MPI |
 |-----------------------------------|-------------------------------------|-----|
@@ -46,7 +46,7 @@ On limited-test platforms, the required libraries build and the model builds, bu
 
 ## Support Level 4:  Build Only Platforms
 
-On build-only platforms, the required libraries and model build, but there has been no further testing.
+On build-only platforms, the required libraries and model are built, but there has been no further testing.
 | Platform                  | Compilers used                        |
 |---------------------------|---------------------------------------|
 |                           |                                       |

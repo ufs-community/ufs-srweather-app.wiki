@@ -7,9 +7,9 @@ The Joint Effort for Data assimilation Integration (JEDI) provides an [overview 
 
 ## General
 * Is the developer's branch updated to HEAD of ``develop``?
-* Is the branch appropriately named using a `bugfix/`, `feature/`, or `text/` prefix? (If not, remind user.)
-* Is there an open issue that this PR addresses? (Code manager discretion: Ask user to create issue or remind user to do so next time.) 
-* Have appropriate labels been added to the PR? (This is most important if the contributor does not have permissions to add labels.)
+* Is the branch appropriately named using a `bugfix/`, `feature/`, or `text/` prefix? (If not, remind the user.)
+* Is there an open issue that this PR addresses? (Code manager discretion: Ask the user to create an issue or remind the user to do so next time.) 
+* Have appropriate labels been added to the PR? (This is most important if the contributor does not have permission to add labels.)
 * Is required documentation included in the PR? 
 
 ## Code
@@ -40,6 +40,6 @@ The Joint Effort for Data assimilation Integration (JEDI) provides an [overview 
 
 ## Merging
 * Is at least one of the code reviewers a code manager? (If not, request that a code manager review the PR before merging.)
-* If code has changed since the PR was opened, ensure that appropriate tests were re-run.
+* If the code has changed since the PR was opened, ensure that appropriate tests are re-run.
 * Did the code owner conducting the merge check with the PR author to ensure that it is ready for merging (e.g., no last-minute minor fixes coming in)? 
 * Are there any unresolved conversations in the PR?  Please reach out to reviewers who left comments to ensure that they are happy with the changes before merging.

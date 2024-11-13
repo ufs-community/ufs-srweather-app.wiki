@@ -25,7 +25,7 @@ This page is for the `main_aqm` branch to support Air Quality Modeling (AQM) and
    cd ../parm
    cp config.[application].yaml config.yaml
    ```
-   where `[application]` is `aqm` for air quality modeling, or`smoke_dust` for smoke/dust modeling.
+   Where `[application]` is `aqm` for air quality modeling, or`smoke_dust` for smoke/dust modeling.
 
    Set the following parameters in `config.yaml` for the automatic initial-submission and re-submission by `cron`:
    ```
@@ -33,9 +33,9 @@ This page is for the `main_aqm` branch to support Air Quality Modeling (AQM) and
      USE_CRON_TO_RELAUNCH: true
      CRON_RELAUNCH_INTVL_MNTS: 3
    ```
-   This means that `cron` will submit the launch script every 3 minutes. Note that you should create your crontab with "crontab -e" first if this is your first time to use `cron`.
+   This means that `cron` will submit the launch script every 3 minutes. Note that you should create your crontab with "crontab -e" first, if this is your first time using `cron`.
 
-4. Load the python environment for the workflow:
+4. Load the Python environment for the workflow:
 
    ```
    module purge
@@ -43,7 +43,7 @@ This page is for the `main_aqm` branch to support Air Quality Modeling (AQM) and
    module use ../modulefiles
    module load wflow_[machine]
    ```
-   where `[machine]` is `hera`, `orion`, or `hercules`.
+   Where `[machine]` is `hera`, `orion`, or `hercules`.
 
 5. Generate the workflow:
    ```

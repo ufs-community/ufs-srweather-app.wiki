@@ -29,9 +29,8 @@ The SRW-SD capability underwent initial scientific validation. Interactive plots
 
 | ![Surface Dust Concentration](https://github.com/ufs-community/ufs/blob/master/bin/smoke-dust-capability-announcement/sfc_dust_Aug1-10.gif?raw=true) | ![Surface Smoke Concentration](https://github.com/ufs-community/ufs/blob/master/bin/smoke-dust-capability-announcement/sfc_smoke_Aug1-10.gif?raw=true) |
 | --- | --- |
-| *Surface Dust Concentration* | *Surface Smoke Concentration* |
 
-*Simulated hourly near surface smoke and dust concentrations from an experimental SRW-SD forecast spanning August 1-10, 2019.*
+*Simulated hourly near-surface smoke and dust concentrations from an experimental SRW-SD forecast spanning August 1-10, 2019.*
 
 Future development pathways for the SRW-SD capability include full integration with the SRW App as part of a 2025 SRW App release, user-defined modeling domains, customized factor selection to tailor scientific experiments, surface data pre-processing flags for finer-scale controls of data quality, and full end-to-end testing against established baselines.
 

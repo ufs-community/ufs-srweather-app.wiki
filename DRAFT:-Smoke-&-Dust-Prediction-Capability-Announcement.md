@@ -27,7 +27,7 @@ Notable changes associated with the SRW-SD `main_aqm` branch include:
 
 The SRW-SD capability underwent initial scientific validation. Interactive plots from a simulation spanning August 1-10, 2019 forecast were created using the SRW-SD’s prognostic PM2.5 field and in situ measurements of PM2.5 aggregated by the MELODIES MONET [11] model evaluation framework. During this period, fires primarily impacted Washington State. The SRW-SD model only considers PM2.5 emissions from fires, not other sources such as vehicles. As a result, in areas without active fires, low PM2.5 values are output by the model.
 
-| ![Surface Dust Concentration](https://github.com/BenKoziol-NOAA/smoke-dust-gif/blob/main/sfc_dust_Aug1-10.gif?raw=true) | ![Surface Smoke Concentration](https://github.com/BenKoziol-NOAA/smoke-dust-gif/blob/main/sfc_smoke_Aug1-10.gif?raw=true) |
+| ![Surface Dust Concentration](https://github.com/ufs-community/ufs/blob/master/bin/smoke-dust-capability-announcement/sfc_dust_Aug1-10.gif?raw=true) | ![Surface Smoke Concentration](https://github.com/ufs-community/ufs/blob/master/bin/smoke-dust-capability-announcement/sfc_smoke_Aug1-10.gif?raw=true) |
 | --- | --- |
 | *Surface Dust Concentration* | *Surface Smoke Concentration* |
 

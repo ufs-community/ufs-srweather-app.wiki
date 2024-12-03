@@ -1,5 +1,9 @@
 ## Getting started for developers
 
+Guidelines for code development in the ``ufs-srweather-app`` repository are available in the [SRW App Contributor's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html).
+
+Information about code development in the UFS Weather Model is [available here](https://github.com/ufs-community/ufs-weather-model/wiki/Developing-Code).
+
 Development of the UFS Short-Range Weather (SRW) Application (App) and its components, such as the `ufs-weather-model`, is typically done on a user's fork. A fork is a copy of the authoritative repository and allows the user to make code changes without affecting the original repository. To set up for development work, a user will need to:
 
 1. [Create a GitHub account](https://epic.noaa.gov/wp-content/uploads/2023/11/Registration-and-Posting-on-the-UFS-Community-GitHub-Repository.pdf)
@@ -81,7 +85,3 @@ Development of the UFS Short-Range Weather (SRW) Application (App) and its compo
     git push origin feature/my_new_code
     ```
 You are ready to begin development by modifying or adding files.
-
-Guidelines for code development in the ``ufs-srweather-app`` repository are available in the [SRW App Contributor's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html).
-
-Information about code development in the UFS Weather Model is [available here](https://github.com/ufs-community/ufs-weather-model/wiki/Developing-Code).

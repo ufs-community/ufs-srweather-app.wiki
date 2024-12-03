@@ -39,6 +39,7 @@ Users can also get expert help through the UFS Community Forums.
 - The [Code Contributor's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html) describes how to contribute and test code for the `ufs-srweather-app` repository. Among other topics, it includes: 
   - A chapter on [Working with Git Submodules](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/git-submodules.html) 
   - An [overview of the PR process](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/contributing.html#fork-and-pr-overview)
+  - A [documentation chapter](https://ufs-srweather-app.readthedocs.io/en/latest/ContribGuide/documentation.html) that outlines processes and expectations regarding SRW App documentation.  
 - The [Code Manager's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide) provides information on how to review pull requests (PRs). 
 - Developers wanting to move development from forks of the old `regional_workflow` repository can find information [on this page](https://github.com/ufs-community/ufs-srweather-app/wiki/Procedure-for-merging-branches-from-old-regional_workflow-repository-to-ufs-srweather-app#Procedure-for-user-forks).
 

@@ -59,7 +59,7 @@ This page is for the `main_aqm` branch to support Air Quality Modeling (AQM) and
    module use ../modulefiles
    module load wflow_[machine]
    ```
-   Where `[machine]` is `hera`, `orion`, or `hercules`.
+   Where `[machine]` is `hera`, `orion`, `hercules`, or `gaea-c6`.
 
 5. Generate the workflow:
    ```

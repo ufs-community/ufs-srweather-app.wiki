@@ -27,6 +27,13 @@ This page is for the `main_aqm` branch to support Air Quality Modeling (AQM) and
    ```
    Where `[application]` is `aqm` for air quality modeling, or`smoke_dust` for smoke/dust modeling.
 
+   Modify the following parameters in `config.yaml` for user-specific environment:
+   ```
+   user:
+     MACHINE: [hera/orion/hercules/gaea-c6]
+     ACCOUNT: [account name]
+   ```
+
    Set the following parameters in `config.yaml` for the automatic initial-submission and re-submission by `cron`:
    ```
    workflow:

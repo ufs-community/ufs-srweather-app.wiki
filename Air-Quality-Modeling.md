@@ -54,7 +54,7 @@ This page is for the `main_aqm` branch to support Air Quality Modeling (AQM) and
 4. Load the Python environment for the workflow:
 
    ```
-   module purge
+   module purge  (module reset for Gaea-C6)
    source ../versions/run.ver_[machine]
    module use ../modulefiles
    module load wflow_[machine]

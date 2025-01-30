@@ -27,6 +27,22 @@ This page is for the `main_aqm` branch to support Air Quality Modeling (AQM) and
    ```
    Where `[application]` is `aqm` for air quality modeling, or`smoke_dust` for smoke/dust modeling.
 
+   Modify the following parameters in `config.yaml` for user-specific environment as needed:
+   ```
+   user:
+     MACHINE: [hera/orion/hercules/gaea-c6]
+     ACCOUNT: [account name]
+     #  WARMSTART_CYCLE_DIR: '/path/to/warm/start/files'
+   task_get_extrn_ics:
+     EXTRN_MDL_SOURCE_BASEDIR_ICS: /path/to/file/for/hera # hera
+     #  EXTRN_MDL_SOURCE_BASEDIR_ICS: /path/to/file/for/orion/hercules # orion/hercules
+     #  EXTRN_MDL_SOURCE_BASEDIR_ICS: /path/to/file/for/gaea-c6 # gaea-c6
+   task_get_extrn_lbcs:
+     EXTRN_MDL_SOURCE_BASEDIR_LBCS: /path/to/file/for/hera # hera
+     #  EXTRN_MDL_SOURCE_BASEDIR_LBCS: /path/to/file/for/orion/hercules # orion/hercules
+     #  EXTRN_MDL_SOURCE_BASEDIR_LBCS: /path/to/file/for/gaea-c6  # gaea-c6
+   ```
+
    Set the following parameters in `config.yaml` for the automatic initial-submission and re-submission by `cron`:
    ```
    workflow:
@@ -38,12 +54,12 @@ This page is for the `main_aqm` branch to support Air Quality Modeling (AQM) and
 4. Load the Python environment for the workflow:
 
    ```
-   module purge
+   module purge  (module reset for Gaea-C6)
    source ../versions/run.ver_[machine]
    module use ../modulefiles
    module load wflow_[machine]
    ```
-   Where `[machine]` is `hera`, `orion`, or `hercules`.
+   Where `[machine]` is `hera`, `orion`, `hercules`, or `gaea-c6`.
 
 5. Generate the workflow:
    ```

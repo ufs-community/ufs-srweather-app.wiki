@@ -1,4 +1,5 @@
 This page documents known issues (and their workarounds, if any) on the SRW App `develop` branch. All release information, including known issues and bugs, is provided on the [Releases](https://github.com/ufs-community/ufs-srweather-app/releases) page under the release in question. 
+* [SRW App v3.0.0](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v3.0.0)
 * [SRW App v2.2.0](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0)
 * [SRW App v2.1.0](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.1.0)
 

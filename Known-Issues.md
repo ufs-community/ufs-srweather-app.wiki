@@ -1,4 +1,5 @@
 This page documents known issues (and their workarounds, if any) on the SRW App `develop` branch. All release information, including known issues and bugs, is provided on the [Releases](https://github.com/ufs-community/ufs-srweather-app/releases) page under the release in question. 
+* [SRW App v3.0.0](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v3.0.0)
 * [SRW App v2.2.0](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0)
 * [SRW App v2.1.0](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.1.0)
 
@@ -24,3 +25,10 @@ This page documents known issues (and their workarounds, if any) on the SRW App 
   conda deactivate
   module unload wflow_hera
   ```
+* Users have reported issues on `gaeac6` where activating the `conda` environment installed by `devbuild.sh` does not work as expected. The subsequent `mamba env create` calls cannot find the recently installed Python. As a workaround, these lines can be added to the `devbuild.sh` script following `source ${CONDA_BUILD_DIR}/etc/profile.d/conda.sh`:
+```bash
+  # Avoid potential conda path issues on gaeac6
+  if [ "${PLATFORM}" = "gaeac6" ]; then
+    PATH="${CONDA_BUILD_DIR}/bin:${PATH}"
+  fi
+```

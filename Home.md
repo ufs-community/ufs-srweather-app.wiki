@@ -1,6 +1,6 @@
 # Welcome to the UFS Short-Range Weather (SRW) Application Wiki!
 
-#### See the [SRW App v2.2.0 release page](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0) for information on the most recent SRW App release, which took place on October 31, 2023. It corresponds to the [ufs-srw-v2.2.0](https://github.com/ufs-community/ufs-srweather-app/tree/ufs-srw-v2.2.0) tag (e2ea410) of the [release/public-v2.2.0](https://github.com/ufs-community/ufs-srweather-app/tree/release/public-v2.2.0) branch. For a guide to building and running the SRW App v2.2.0, view the [SRW App v2.2.0 User's Guide](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.2.0/). Visit the [NOAA EPIC website](https://epic.noaa.gov/ufs-short-range-weather-application-v2-2-0-release/) for more information about the release.
+#### See the [SRW App v3.0.0 release page](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v3.0.0) for information on the most recent SRW App release, which took place on April 9, 2025. It corresponds to the [ufs-srw-v3.0.0](https://github.com/ufs-community/ufs-srweather-app/tree/release/public-v3.0.0) tag (8e81afd) of the [release/public-v3.0.0](https://github.com/ufs-community/ufs-srweather-app/tree/release/public-v3.0.0) branch. For a guide to building and running the SRW App v3.0.0, view the [SRW App v3.0.0 User's Guide](https://ufs-srweather-app.readthedocs.io/en/release-public-v3.0.0/). Visit the [NOAA EPIC website](https://epic.noaa.gov/ufs-short-range-weather-application-v3-0-0-release/) for more information about the release.
 
 This repository contains the model code and external links needed to build the UFS Short-Range Weather(SRW) Application, which focuses on predictions of atmospheric behavior from less than an hour to about two days. The application includes a user-friendly workflow, with pre-processing (preparation of inputs), a forecast model, and post-processing. The forecast model used in this application is the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki).
 
@@ -9,7 +9,7 @@ This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-srwe
 ## Contact Us
 
 - **Lead Code Manager:** Michael Lueken (michael.lueken@noaa.gov)
-- **User Support:** Gillian Petro (post questions under [Discussions](https://github.com/ufs-community/ufs-srweather-app/discussions/categories/q-a) or email support.epic@noaa.gov)
+- **User Support:** Joshua Kublnick (post questions under [Discussions](https://github.com/ufs-community/ufs-srweather-app/discussions/categories/q-a) or email support.epic@noaa.gov)
 
 ## Getting Started
 
@@ -23,7 +23,8 @@ The SRW App User's Guide has the most comprehensive information on the SRW App, 
 | Version | Description |
 | :---    | :--- |
 | [Develop Branch](https://ufs-srweather-app.readthedocs.io/en/develop) | Documentation for the head of the development branch. This may have gaps and errors. |
-| [Release v2.2.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.2.0/) | Documentation for the most recent release (v2.2.0). |
+| [Release v3.0.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v3.0.0/) | Documentation for the most recent release (v3.0.0). |
+| [Release v2.2.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.2.0/) | Documentation for the v2.2.0 rlease. |
 | [Release v2.1.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2.1.0/) | Documentation for the v2.1.0 release. |
 | [Release v2.0.0](https://ufs-srweather-app.readthedocs.io/en/release-public-v2/) | Documentation for the v2.0.0 release (no longer supported). |
 | [Release v1.0.1](https://ufs-srweather-app.readthedocs.io/en/ufs-v1.0.1) | Documentation for the v1.0.1 release (no longer supported). |
@@ -44,4 +45,4 @@ Users can also get expert help through the UFS Community Forums.
 - Developers wanting to move development from forks of the old `regional_workflow` repository can find information [on this page](https://github.com/ufs-community/ufs-srweather-app/wiki/Procedure-for-merging-branches-from-old-regional_workflow-repository-to-ufs-srweather-app#Procedure-for-user-forks).
 
 ## Releases
-The latest public release of the SRW App is [v2.2.0](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0). See the [Releases](https://github.com/ufs-community/ufs-srweather-app/releases) page for more information on current and past releases.
+The latest public release of the SRW App is [v3.0.0](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v3.0.0). See the [Releases](https://github.com/ufs-community/ufs-srweather-app/releases) page for more information on current and past releases.

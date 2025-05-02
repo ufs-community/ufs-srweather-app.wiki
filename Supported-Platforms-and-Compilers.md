@@ -15,14 +15,16 @@ Pre-configured platforms are platforms where all of the required software librar
 |---------------------|-------------------------|------------------------------------|-----------------------------------|
 | Derecho             | Intel 2021.10.0 | /glade/work/epicufsrt/contrib/spack-stack/derecho/spack-stack-1.6.0/envs/fms-2024.01/install/modulefiles/Core | https://arc.ucar.edu/knowledge_base/74317833 |
 | Gaea (C5) | Intel Classic 2023.2.0 | /ncrc/proj/epic/spack-stack/spack-stack-1.6.0/envs/fms-2024.01/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/gaea_user_guide.html |
+| Gaea (C6) | Intel Classic 2023.2.0 | /ncrc/proj/epic/spack-stack/c6/spack-stack-1.6.0/envs/fms-2024.01/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/gaea_user_guide.html |
 | Hera (Intel)        | Intel 2021.5.0  | /scratch1/NCEPDEV/nems/role.epic/spack-stack/spack-stack-1.6.0/envs/fms-2024.01/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/hera_user_guide.html |
 | Hera (GNU) | GNU 13.3.0 | /scratch2/NCEPDEV/stmp1/role.epic/spack-stack/spack-stack-1.6.0_gnu13/envs/fms-2024.01/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/hera_user_guide.html |
 | Hercules | Intel 2021.9.0 | /work/noaa/epic/role-epic/spack-stack/hercules/spack-stack-1.6.0/envs/fms-2024.01/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/MSU-HPC_user_guide.html |
-| Jet (x-jet)         | Intel 2021.5.0  | /contrib/spack-stack/spack-stack-1.6.0/envs/fms-2024.01/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/jet_user_guide.html |
 | Orion               | Intel 2021.9.0  | /work/noaa/epic/role-epic/spack-stack/orion/spack-stack-1.6.0/envs/fms-2024.01/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/MSU-HPC_user_guide.html |                                                       
 | NOAA Cloud  | Intel oneAPI   | /contrib/spack-stack-rocky8/spack-stack-1.6.0/envs/fms-2024.01/install/modulefiles/Core | https://docs.rdhpcs.noaa.gov/systems/cloud_user_guide.html |
 
 \* Requires NOAA CAC or username/password access
+
+Please note that although Jet modulefiles are still present, Jet is no longer supported by EPIC. 
 
 ## Support Level 2:  Configurable Platforms
 
@@ -38,10 +40,8 @@ On limited-test platforms, the required libraries and the model are built, but o
  
 | Platform                          | Compilers used                      | MPI |
 |-----------------------------------|-------------------------------------|-----|
-| MacOS/x86_64 Monterey 12.6.3      | GNU compiler suite v12.3.0          | openmpi/1.4.5 |
-| MacOS/arm64 Ventura 13.0.1        | GNU compiler suite v12.3.0          | openmpi/1.4.5 |
-| Linux CentOS 7                    | Intel compilers 2021.5              | impi/2021.3.0 |
-| Linux Ubuntu 20.04                | GNU compiler suite 10.3.0           | |
+|                                   |                                     |     |
+
 
 
 ## Support Level 4:  Build Only Platforms

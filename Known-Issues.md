@@ -32,3 +32,4 @@ This page documents known issues (and their workarounds, if any) on the SRW App 
     PATH="${CONDA_BUILD_DIR}/bin:${PATH}"
   fi
 ```
+* Following the update to `spack-stack 1.9.2`, the SRW App will no longer run if `QUILTING: false` is set in an experiment configuration file.  Please ensure that the default setting of `QUILTING: true` in `ush/config_defaults.yaml` is not changed, otherwise your experiment will fail.

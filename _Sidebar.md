@@ -32,7 +32,6 @@
  * [[UFS offline Land Data Assimilation (DA) System|https://github.com/ufs-community/land-DA_workflow/wiki]]
  * [[Global Workflow|https://github.com/NOAA-EMC/global-workflow/wiki]]
  * [[UFS Hurricane Analysis and Forecast System|https://github.com/hafs-community/HAFS/wiki]]
- * [[UFS Medium-Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]] (no longer supported)
 
 #### Models
  * [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]

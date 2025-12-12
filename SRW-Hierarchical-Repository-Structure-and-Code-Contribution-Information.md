@@ -1,5 +1,5 @@
 ## Hierarchical Repository Structure of the Short-Range Weather App and Its Submodules
-This map of the Unified Forecast System (UFS) Short-Range Weather (SRW) Application (App) and its submodules is up to date as of 11/11/2024; it is recommended that developers using the SRW App check the `Externals.cfg` file or the `.gitmodules` file in the root directory for the most recent submodules and their current hashes/branches. 
+This map of the Unified Forecast System (UFS) Short-Range Weather (SRW) Application (App) and its submodules is up to date as of 12/12/2025; it is recommended that developers using the SRW App check the `Externals.cfg` file or the `.gitmodules` file in the root directory for the most recent submodules and their current hashes/branches. 
 
 <img src='OtherImages/SRW-Hierarchical-Repo-Structure.png' width='75%'>
 

@@ -16,7 +16,7 @@ This repository contains model code and external links needed to build the UFS S
 The `ufs-weather-model` repository contains the model code and external links needed to build the UFS atmospheric model and associated components.
 
 - **Parent:** [ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)
-- **Submodules:** [AQM](#AQM), [CDEPS](#CDEPS), [CICE](#CICE), [CMakeModules](#CMakeModules), [CMEPS](#CMEPS), [fv3atm](#fv3atm), [GOCART](#GOCART), [HYCOM](#HYCOM), [MOM6](#MOM6), [NOAHMP](#NOAHMP), [WW3](#WW3), [stochastic_physics](#stochastic_physics) 
+- **Submodules:** [AQM](#AQM), [CDEPS](#CDEPS), [CICE](#CICE), [CMakeModules](#CMakeModules), [CMEPS](#CMEPS), [ufsatm](#ufsatm), [GOCART](#GOCART), [HYCOM](#HYCOM), [MOM6](#MOM6), [NOAHMP](#NOAHMP), [WW3](#WW3), [stochastic_physics](#stochastic_physics) 
 - **Code Contribution:** Information on the commit queue and checking out the latest code can be found on the [UFS Weather Model wiki](https://github.com/ufs-community/ufs-weather-model/wiki#developer-information).
 - **Point of Contact:** For general questions or troubleshooting help, please open a [GitHub Discussion](https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a). To report a verifiable bug in the code, file a [GitHub Issue](https://github.com/ufs-community/ufs-weather-model/issues/new/choose). Community Code Manager: Jong Kim (jong.kim@noaa.gov)
 
@@ -30,7 +30,7 @@ The `ufs-weather-model` repository contains the model code and external links ne
 #### [UPP](https://github.com/NOAA-EMC/UPP)
 The Unified Post Processor is a software package designed to generate useful products from raw model output.
 
-- **Parent:** [ufs-srweather-app](#ufs-srweather-app), [fv3atm](https://github.com/NOAA-EMC/fv3atm)
+- **Parent:** [ufs-srweather-app](#ufs-srweather-app), [ufsatm](https://github.com/NOAA-EMC/ufsatm)
 - **Code Contribution:** The [UPP Code Development Guidelines](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development) contain detailed information on forking the repository, opening an issue, and submitting a pull request for contributing to the UPP repository.
 - **Point of Contact:** View the current [list of code managers](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development#code-managers) on the UPP wiki.
 
@@ -50,12 +50,12 @@ AQM Utilities (AQM-utils) includes the utility executables and Python scripts to
 - **Point of Contact:** Brian Curtis (brian.curtis@noaa.gov)
 
 ### `ufs-weather-model` submodules
-#### [fv3atm](https://github.com/NOAA-EMC/fv3atm)
+#### [ufsatm](https://github.com/NOAA-EMC/ufsatm)
 Contains a driver and key subcomponents of NOAA’s UFS Weather Model atmospheric component.
 
 - **Parent:** [ufs-weather-model](#ufs-weather-model)
 - **Submodules:** [ccpp-physics](#ccpp-physics)
-- **Code Contribution:** Issues can be opened [here](https://github.com/NOAA-EMC/fv3atm/issues).
+- **Code Contribution:** Issues can be opened [here](https://github.com/NOAA-EMC/ufsatm/issues).
 
 #### [WW3](https://github.com/NOAA-EMC/WW3)
 WAVEWATCH III is a community wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics.
@@ -123,25 +123,25 @@ Official Noah-MP land surface model code.
 - **Parent:** [ufs-weather-model](#ufs-weather-model)
 - **Code Contribution:** The repository’s [README.md](https://github.com/NOAA-EMC/noahmp#readme) contains information on creating a fork, branching, and creating a pull request to contribute code to the NOAH-MP repository. This repository is forked from the [authoritative NOAHMP repository](https://github.com/NCAR/noahmp). Issues for the authoritative repository can be opened [here](https://github.com/NCAR/noahmp/issues).
 
-### fv3atm Submodules
+### ufsatm Submodules
 
 #### [atmos_cubed_sphere](https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere)
 Code for the May 2023 release of the Finite Volume Cubed-Sphere Dynamical Core (FV3) from GFDL.
 
-- **Parent:** [fv3atm](#fv3atm)
+- **Parent:** [ufsatm](#ufsatm)
 - **Code Contribution:** Issues can be opened [here](https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere/issues).
 
 #### [ccpp-physics](https://github.com/ufs-community/ccpp-physics)
 The Common Community Physics Package is designed to facilitate the implementation of physics innovations in state-of-the-art atmospheric models.
 
-- **Parent:** [UFS_UTILS](#ufs_utils), [fv3atm](#fv3atm)
+- **Parent:** [UFS_UTILS](#ufs_utils), [ufsatm](#ufsatm)
 - **Code Contribution:** This repository is a ufs-community institutional fork of the [authoritative repository](https://github.com/NCAR/ccpp-physics). The [ccpp-physics wiki](https://github.com/ufs-community/ccpp-physics/wiki) provides information on opening an issue, branching, and regression testing to contribute to the institutional fork.
 - **Points of Contact:** Grant Firl (grant.firl@noaa.gov); Qingfu Liu (qingfu.liu@noaa.gov); Dustin Swales (dustin.swales@noaa.gov); Man Zhang (man.zhang@noaa.gov)
 
 #### [ccpp-framework](https://github.com/NCAR/ccpp-framework)
 This repository contains the Common Community Physics Package (CCPP) Framework, which is the infrastructure that connects CCPP physics schemes with a host model, as well as stand-alone tools for use with CCPP.
 
-- **Parent:** [fv3atm](#fv3atm)
+- **Parent:** [ufsatm](#ufsatm)
 - **Code Contribution:** The [ccpp-framework wiki](https://github.com/NCAR/ccpp-framework/wiki/How-to-ask-a-question,-report-a-bug,-or-ask-for-a-new-feature) provides information on reporting a bug and requesting a feature.
 - **Point of Contact:** Mike Kavulich (kavulich@ucar.edu)
 

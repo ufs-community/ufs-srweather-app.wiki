@@ -136,7 +136,7 @@ The Common Community Physics Package is designed to facilitate the implementatio
 
 - **Parent:** [UFS_UTILS](#ufs_utils), [ufsatm](#ufsatm)
 - **Code Contribution:** This repository is a ufs-community institutional fork of the [authoritative repository](https://github.com/NCAR/ccpp-physics). The [ccpp-physics wiki](https://github.com/ufs-community/ccpp-physics/wiki) provides information on opening an issue, branching, and regression testing to contribute to the institutional fork.
-- **Points of Contact:** Grant Firl (grant.firl@noaa.gov); Qingfu Liu (qingfu.liu@noaa.gov); Dustin Swales (dustin.swales@noaa.gov); Man Zhang (man.zhang@noaa.gov)
+- **Points of Contact:** Mike Kavulich (kavulich@ucar.edu); Ligia Bernardet (ligia.bernardet@noaa.gov); Lulin Xue (xuel@ucar.edu)
 
 #### [ccpp-framework](https://github.com/NCAR/ccpp-framework)
 This repository contains the Common Community Physics Package (CCPP) Framework, which is the infrastructure that connects CCPP physics schemes with a host model, as well as stand-alone tools for use with CCPP.

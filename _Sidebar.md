@@ -21,8 +21,7 @@
 
 ### [Air Quality Modeling (main_aqm)](https://github.com/ufs-community/ufs-srweather-app/wiki/Air-Quality-Modeling)
 
-### Other platform notes
- * [[Stable Tag of Regional Workflow for EMC]]
+
 
 ---
 ### Wiki Links

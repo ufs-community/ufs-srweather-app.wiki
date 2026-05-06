@@ -1,7 +1,7 @@
 ### [Home](Home)
 * [SRW App User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/UsersGuide/index.html)
 * [Contributor's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html)
-* [Code Reviewer's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide)
+* [Code Manager's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide)
 
 ### [[Supported Platforms and Compilers|https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers]]
 

@@ -33,7 +33,6 @@
 
 #### Models
  * [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]
- * [[UFS Subseasonal to Seasonal Model|https://github.com/ufs-community/ufs-s2s-model/wiki]]
 
 #### Utilities
  * [spack-stack](https://github.com/NOAA-EMC/spack-stack) - builds bundled library dependencies using a Spack-based package installation method

@@ -18,8 +18,7 @@
  * [Repository Structure and Submodules](https://github.com/ufs-community/ufs-srweather-app/wiki/SRW-Hierarchical-Repository-Structure-and-Code-Contribution-Information)
  * [Contributor's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html)
  * [Code Reviewer's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide)
-
-### [Air Quality Modeling (main_aqm)](https://github.com/ufs-community/ufs-srweather-app/wiki/Air-Quality-Modeling)
+ * [Air Quality Modeling (main_aqm)](https://github.com/ufs-community/ufs-srweather-app/wiki/Air-Quality-Modeling)
 
 
 

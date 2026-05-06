@@ -32,7 +32,7 @@ The Joint Effort for Data assimilation Integration (JEDI) provides an [overview 
 
 ## Testing Requirements Before Merging a PR into `develop`
 * Following two approvals, please ensure that the Jenkins automated test label, `run_we2e_coverage_tests`, has been added to the PR. 
-* If the Jenkins tests need to be aborted due to failures, please reach out to **Kris Booker** or **Anna Kimball**. Also, Jenkins tests can only be resubmitted through the Jenkins API (removing and adding the label won't resubmit the Jenkins tests).  Please reach out to them to resubmit Jenkins tests for a previously failed and updated PR.
+* If the Jenkins tests need to be aborted due to failures, please reach out to **Kris Booker** (kristopher.booker@noaa.gov). Also, Jenkins tests can only be resubmitted through the Jenkins API (removing and adding the label won't resubmit the Jenkins tests).  Please reach out to them to resubmit Jenkins tests for a previously failed and updated PR.
 
 ## Documentation
 * Did the user update the ``.rst`` documentation files with information related to their PR?

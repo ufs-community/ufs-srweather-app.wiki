@@ -18,14 +18,14 @@ The `ufs-weather-model` repository contains the model code and external links ne
 - **Parent:** [ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)
 - **Submodules:** [AQM](#AQM), [CDEPS](#CDEPS), [CICE](#CICE), [CMakeModules](#CMakeModules), [CMEPS](#CMEPS), [ufsatm](#ufsatm), [GOCART](#GOCART), [HYCOM](#HYCOM), [MOM6](#MOM6), [NOAHMP](#NOAHMP), [WW3](#WW3), [stochastic_physics](#stochastic_physics) 
 - **Code Contribution:** Information on the commit queue and checking out the latest code can be found on the [UFS Weather Model wiki](https://github.com/ufs-community/ufs-weather-model/wiki#developer-information).
-- **Point of Contact:** For general questions or troubleshooting help, please open a [GitHub Discussion](https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a). To report a verifiable bug in the code, file a [GitHub Issue](https://github.com/ufs-community/ufs-weather-model/issues/new/choose). Community Code Manager: Jong Kim (jong.kim@noaa.gov)
+- **Point of Contact:** For general questions or troubleshooting help, please open a [GitHub Discussion](https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a). To report a verifiable bug in the code, file a [GitHub Issue](https://github.com/ufs-community/ufs-weather-model/issues/new/choose). Community Code Managers: Jong Kim (jong.kim@noaa.gov), Fernando Andrade-Maldonado (fernando.andrade-maldonado@noaa.gov), and Gillian Petro (gillian.petro@noaa.gov)
 
 #### [UFS_UTILS](https://github.com/ufs-community/UFS_UTILS)
 `UFS_UTILS` contains preprocessing utilities for the UFS. 
 - **Parent:** [ufs-srweather-app](#ufs-srweather-app)
 - **Submodules:** [ccpp-physics](#ccpp-physics)
 - **Code Contribution:** `UFS_UTILS` follows the Gitflow development process. The [UFS_UTILS wiki](https://github.com/ufs-community/UFS_UTILS/wiki/3.-Checking-out-code-and-making-changes) provides detailed information on forking the repository, opening an issue, and submitting a pull request for contributing to the `UFS_UTILS` repository.
-- **Point of Contact:** For general questions or debugging help, please open a [GitHub Issue](https://github.com/ufs-community/UFS_UTILS/issues). Code managers: George Gayno (george.gayno@noaa.gov); Jeff Beck (jeff.beck@noaa.gov); Larissa Reames (larissa.reames@noaa.gov)
+- **Point of Contact:** For general questions or debugging help, please open a [GitHub Issue](https://github.com/ufs-community/UFS_UTILS/issues). Code managers: Jeff Beck (jeff.beck@noaa.gov), Brian Curtis (brian.curtis@noaa.gov)
 
 #### [UPP](https://github.com/NOAA-EMC/UPP)
 The Unified Post Processor is a software package designed to generate useful products from raw model output.
@@ -56,6 +56,12 @@ Contains a driver and key subcomponents of NOAA’s UFS Weather Model atmospheri
 - **Parent:** [ufs-weather-model](#ufs-weather-model)
 - **Submodules:** [ccpp-physics](#ccpp-physics)
 - **Code Contribution:** Issues can be opened [here](https://github.com/NOAA-EMC/ufsatm/issues).
+
+### [fire_behavior](https://github.com/NOAA-EMC/fire_behavior/tree/emc/develop)
+The Community Fire Behavior model simulates the evolution of wildland fires.
+
+- **Parent** [ufs-weather-model](#ufs-weather-model)
+- **Code Contribution:** Issues can be opened [here](https://github.com/NCAR/fire_behavior/issues)
 
 #### [WW3](https://github.com/NOAA-EMC/WW3)
 WAVEWATCH III is a community wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics.

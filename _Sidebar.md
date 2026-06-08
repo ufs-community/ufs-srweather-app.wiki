@@ -1,7 +1,7 @@
 ### [Home](Home)
 * [SRW App User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/UsersGuide/index.html)
 * [Contributor's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html)
-* [Code Reviewer's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide)
+* [Code Manager's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide)
 
 ### [[Supported Platforms and Compilers|https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers]]
 
@@ -18,11 +18,9 @@
  * [Repository Structure and Submodules](https://github.com/ufs-community/ufs-srweather-app/wiki/SRW-Hierarchical-Repository-Structure-and-Code-Contribution-Information)
  * [Contributor's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/ContribGuide/index.html)
  * [Code Reviewer's Guide](https://github.com/ufs-community/ufs-srweather-app/wiki/Code-Manager's-Guide)
+ * [Air Quality Modeling (main_aqm)](https://github.com/ufs-community/ufs-srweather-app/wiki/Air-Quality-Modeling)
 
-### [Air Quality Modeling (main_aqm)](https://github.com/ufs-community/ufs-srweather-app/wiki/Air-Quality-Modeling)
 
-### Other platform notes
- * [[Stable Tag of Regional Workflow for EMC]]
 
 ---
 ### Wiki Links
@@ -35,7 +33,6 @@
 
 #### Models
  * [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]
- * [[UFS Subseasonal to Seasonal Model|https://github.com/ufs-community/ufs-s2s-model/wiki]]
 
 #### Utilities
  * [spack-stack](https://github.com/NOAA-EMC/spack-stack) - builds bundled library dependencies using a Spack-based package installation method

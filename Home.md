@@ -13,7 +13,7 @@ This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-srwe
 
 ## Getting Started
 
-Before running the SRW App, users should determine which of the four [levels of support](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Derecho). Level 3 & 4 systems include certain personal computers or non-NOAA-affiliated HPC systems. 
+Before running the SRW App, users should determine which of the four [levels of support](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Ursa, Orion, Derecho). Level 3 & 4 systems include certain personal computers or non-NOAA-affiliated HPC systems. 
 
 The [Quick Start Chapter](https://ufs-srweather-app.readthedocs.io/en/develop/UsersGuide/BuildingRunningTesting/Quickstart.html) provided in the [User's Guide](https://ufs-srweather-app.readthedocs.io/en/develop/) is an excellent place for new users to begin. It provides details on how to clone the SRW App, build it, and run a forecast. 
 
@@ -45,4 +45,4 @@ Users can also get expert help through the UFS Community Forums.
 - Developers wanting to move development from forks of the old `regional_workflow` repository can find information [on this page](https://github.com/ufs-community/ufs-srweather-app/wiki/Procedure-for-merging-branches-from-old-regional_workflow-repository-to-ufs-srweather-app#Procedure-for-user-forks).
 
 ## Releases
-The latest public release of the SRW App is [v3.0.0](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v3.0.0). See the [Releases](https://github.com/ufs-community/ufs-srweather-app/releases) page for more information on current and past releases.
+The latest public release of the SRW App is [v3.0.0](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v3.0.0). See the [releases](https://github.com/ufs-community/ufs-srweather-app/releases) page for more information on current and past releases.

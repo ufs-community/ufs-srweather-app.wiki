@@ -1,5 +1,7 @@
 # Welcome to the UFS Short-Range Weather (SRW) Application Wiki!
 
+# The UFS Short-Range Weather (SRW) Application will be deprecated on October 18, 2026.  Please see GitHub Discussion [#1388](https://github.com/ufs-community/ufs-srweather-app/discussions/1388) for more details
+
 #### See the [SRW App v3.0.0 release page](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v3.0.0) for information on the most recent SRW App release, which took place on April 9, 2025. It corresponds to the [ufs-srw-v3.0.0](https://github.com/ufs-community/ufs-srweather-app/tree/release/public-v3.0.0) tag (8e81afd) of the [release/public-v3.0.0](https://github.com/ufs-community/ufs-srweather-app/tree/release/public-v3.0.0) branch. For a guide to building and running the SRW App v3.0.0, view the [SRW App v3.0.0 User's Guide](https://ufs-srweather-app.readthedocs.io/en/release-public-v3.0.0/). Visit the [NOAA EPIC website](https://epic.noaa.gov/ufs-short-range-weather-application-v3-0-0-release/) for more information about the release.
 
 This repository contains the model code and external links needed to build the UFS Short-Range Weather (SRW) Application, which focuses on predictions of atmospheric behavior from less than an hour to about two days. The application includes a user-friendly workflow, with pre-processing (preparation of inputs), a forecast model, and post-processing. The forecast model used in this application is the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki).
